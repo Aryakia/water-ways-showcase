@@ -53,7 +53,8 @@
       "hydrobasinId": "7030034520",
       "geographySourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=12944&v=imprimable",
       "studyIds": [
-        "halbe-2018-duchene-pmb"
+        "halbe-2018-duchene-pmb",
+        "halbe-adamowski-2011-du-chene"
       ],
       "note": "Official named river point at Leclercville from Québec place-name registry; the study identifies this watershed. Point is not a watershed centroid."
     },
@@ -224,7 +225,8 @@
       "hydrobasinId": "7030014930",
       "geographySourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=JCVCH",
       "studyIds": [
-        "chhipi-shrestha-2017-penticton-wec"
+        "chhipi-shrestha-2017-penticton-wec",
+        "chhipi-shrestha-2018-penticton-nzw"
       ],
       "note": "Representative official city coordinate; distinct municipal case in the same contextual level-3 unit as Okanagan Basin; not service boundary. HydroBASINS level 3 is the uniquely enclosing contextual unit verified against the existing layer, not the study boundary."
     },
@@ -292,6 +294,14 @@
     {
       "id": "ashraf-2017-groundwater-stress",
       "reason": "Multiple study basins in Iran, United States and Germany"
+    },
+    {
+      "id": "wu-2021-wef-sask",
+      "reason": "Province does not coincide with existing Saskatchewan River basin; no arbitrary gauge or single marker. Add regional tag and link as related research only."
+    },
+    {
+      "id": "rehan-2015-ontario-utility-finance",
+      "reason": "No singular municipality identified in accessible abstract. Waterloo is affiliation, not a study pin."
     }
   ]
 }

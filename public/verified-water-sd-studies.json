@@ -2,7 +2,7 @@
   "generatedAt": "2026-12-31",
   "coverage": {
     "proceedings": "System Dynamics Society annual conference records, 1984–2026, searched across every accessible annual index using water, river, basin, aquifer, groundwater, drought, flood, irrigation, reservoir, hydrology, sanitation, wastewater, lake, wetland, and desalination terms.",
-    "journal": "Complete Crossref metadata scan for System Dynamics Review (ISSN 1099-1727), followed by manual water-relevance and study-geography review. Supplemental targeted review of named water-system researchers (December 2026), including direct SD, participatory and adjacent hydrology evidence; each new study is explicitly classified.",
+    "journal": "Complete Crossref metadata scan for System Dynamics Review (ISSN 1099-1727), followed by manual water-relevance and study-geography review. Supplemental targeted review of named water-system researchers (December 2026), including direct SD, participatory and adjacent hydrology evidence; each new study is explicitly classified. Four additional peer-reviewed Canadian studies reviewed 31 December 2026; two linked to previously verified representative points and two retained as unpinned province-wide or multi-utility studies.",
     "rule": "A study is basin-mapped only when its primary record names a basin, catchment, river, lake, aquifer, plain, or other defensible water system. Affiliation location is never substituted. Map location sources are stored alongside newly reviewed representatives; institution coordinates are never used for research points.",
     "limitations": "This is a systematic discovery release, not a claim that every water-SD researcher worldwide has been found. Older proceedings have uneven indexing; some records provide only abstracts; names and basin boundaries continue to change. The December supplement uses cited representative research locations and unique intersection with the simplified HydroBASINS level-3 GIS layer; this is contextual, not an exact model boundary. Multi-region studies without defensible single points are not pinned; the supplemental adjacent studies are not counted as direct SD."
   },
@@ -1477,6 +1477,29 @@
           ],
           "studyArea": "du Chêne watershed, Québec, Canada",
           "geographyStatus": "representative named study-area point mapped; model extent not verified"
+        },
+        {
+          "id": "halbe-adamowski-2011-du-chene",
+          "title": "Use of Participatory System Dynamics Modelling for Collaborative Watershed Management in Québec, Canada",
+          "year": 2011,
+          "venue": "Journal of Agricultural Engineering (India)",
+          "sourceType": "peer-reviewed journal",
+          "method": "Participatory qualitative system dynamics; causal loop diagrams",
+          "methodFamily": "participatory",
+          "evidence": "Publisher identifies eight stakeholder interviews in Du Chêne watershed to develop qualitative system models; quantitative group model is suggested, not reported as validated.",
+          "sourceUrl": "https://doi.org/10.52151/jae2011482.1437",
+          "authors": [
+            {
+              "name": "Johannes Halbe"
+            },
+            {
+              "name": "Jan Franklin Adamowski",
+              "profileUrl": "https://www.mcgill.ca/bioeng/adamowski-jan-franklin",
+              "asPublished": "Jan Adamowski"
+            }
+          ],
+          "studyArea": "Du Chêne watershed, Québec, Canada",
+          "geographyStatus": "representative named study-area point mapped; model extent not verified"
         }
       ]
     },
@@ -2027,6 +2050,32 @@
           ],
           "studyArea": "Penticton municipal water system, British Columbia, Canada",
           "geographyStatus": "representative named study-area point mapped; model extent not verified"
+        },
+        {
+          "id": "chhipi-shrestha-2018-penticton-nzw",
+          "title": "Economic and Energy Efficiency of Net-Zero Water Communities: System Dynamics Analysis",
+          "year": 2018,
+          "venue": "Journal of Sustainable Water in the Built Environment",
+          "sourceType": "peer-reviewed journal",
+          "method": "Quantitative system dynamics; Monte Carlo uncertainty",
+          "methodFamily": "direct-sd",
+          "evidence": "Publisher abstract explicitly names City of Penticton, BC, 2016–2025. Cost and size-dependent energy extensions to existing WEC model; do not treat as independent model family.",
+          "sourceUrl": "https://doi.org/10.1061/JSWBAY.0000854",
+          "authors": [
+            {
+              "name": "Gyan Chhipi-Shrestha"
+            },
+            {
+              "name": "Kasun Hewage",
+              "profileUrl": "https://battery-innovation.ok.ubc.ca/about/research-team/kasun-hewage/"
+            },
+            {
+              "name": "Rehan Sadiq",
+              "profileUrl": "https://nu.edu.kz/about/governance-strategy/administration/office-of-the-provost/"
+            }
+          ],
+          "studyArea": "Penticton, BC, Canada",
+          "geographyStatus": "representative named study-area point mapped; model extent not verified"
         }
       ]
     },
@@ -2306,6 +2355,60 @@
         }
       ],
       "studyArea": "Multiple study basins in Iran, United States and Germany",
+      "geographyStatus": "named study area; no basin polygon assigned"
+    },
+    {
+      "id": "wu-2021-wef-sask",
+      "title": "Trade-offs and synergies in the water-energy-food nexus: The case of Saskatchewan, Canada",
+      "year": 2021,
+      "venue": "Resources, Conservation and Recycling",
+      "sourceType": "peer-reviewed journal",
+      "method": "Quantitative system dynamics",
+      "methodFamily": "direct-sd",
+      "evidence": "TU Delft repository identifies peer-reviewed WEF-Sask model; author university thesis describes provincial scale (https://harvest.usask.ca/server/api/core/bitstreams/0fad32e5-eefa-4c64-b77c-a06d2b91e6ec/content#page=53).",
+      "sourceUrl": "https://doi.org/10.1016/j.resconrec.2020.105192",
+      "authors": [
+        {
+          "name": "Lina Wu"
+        },
+        {
+          "name": "Amin Elshorbagy"
+        },
+        {
+          "name": "Saket Pande"
+        },
+        {
+          "name": "La Zhuo"
+        }
+      ],
+      "studyArea": "Saskatchewan province, Canada",
+      "geographyStatus": "named study area; no basin polygon assigned"
+    },
+    {
+      "id": "rehan-2015-ontario-utility-finance",
+      "title": "Strategic Water Utility Management and Financial Planning Using a New System Dynamics Tool",
+      "year": 2015,
+      "venue": "Journal AWWA",
+      "sourceType": "peer-reviewed journal",
+      "method": "Quantitative system dynamics",
+      "methodFamily": "direct-sd",
+      "evidence": "Publisher abstract (lines 117–120) states several Ontario local utilities provide data; simulates 20 years of financial and service strategies.",
+      "sourceUrl": "https://doi.org/10.5942/jawwa.2015.107.0006",
+      "authors": [
+        {
+          "name": "Rashid Rehan"
+        },
+        {
+          "name": "Andre Unger"
+        },
+        {
+          "name": "Mark A. Knight"
+        },
+        {
+          "name": "Carl Haas"
+        }
+      ],
+      "studyArea": "Several Ontario utilities, Canada",
       "geographyStatus": "named study area; no basin polygon assigned"
     }
   ]

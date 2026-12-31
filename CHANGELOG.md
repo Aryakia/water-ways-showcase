@@ -27,3 +27,7 @@
 - Preserves the 102-profile directory and 303 collaboration links while connecting it to publication evidence.
 - Adds a provenance-aware knowledge graph, shareable atlas views, coverage insights, citation metadata, lazy GIS loading, and a private canonical-record review workflow.
 - Adds regression tests for established counts, graph references, and boundary links.
+
+## 2026-12-31 — Canadian water systems research supplement
+- Four new peer-reviewed direct/participatory SD papers, no duplicate DOI: Penticton economic and energy efficiency (2018), Du Chêne participatory watershed (2011), Saskatchewan water-energy-food nexus (2021), Ontario utility financial planning (2015).
+- 69 total, 61 mapped, 38 peer-reviewed, 177 identities, 46 systems, 15 curated. No new pins: two studies appended to existing verified points, two are province/multi-utility and stay unpinned. Preserve all previous 65 study objects and 46 system metadata objects.

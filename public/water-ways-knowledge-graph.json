@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "softwareVersion": "0.2.0",
-  "generatedAt": "2026-12-31T13:30:03.988Z",
+  "generatedAt": "2026-12-31T20:06:36.041Z",
   "description": "A provenance-aware graph connecting researchers, publications, water systems, methods, and affiliations. Affiliation geography is kept separate from research geography.",
   "nodes": {
     "researchers": [
@@ -1224,6 +1224,55 @@
         "evidenceStatus": "publication-evidence",
         "affiliationId": null,
         "profileUrl": "/researchers/hassan-anjileli"
+      },
+      {
+        "id": "researcher:evidence-lina-wu",
+        "name": "Lina Wu",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": null,
+        "profileUrl": "/researchers/lina-wu"
+      },
+      {
+        "id": "researcher:evidence-saket-pande",
+        "name": "Saket Pande",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": null,
+        "profileUrl": "/researchers/saket-pande"
+      },
+      {
+        "id": "researcher:evidence-la-zhuo",
+        "name": "La Zhuo",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": null,
+        "profileUrl": "/researchers/la-zhuo"
+      },
+      {
+        "id": "researcher:evidence-rashid-rehan",
+        "name": "Rashid Rehan",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": null,
+        "profileUrl": "/researchers/rashid-rehan"
+      },
+      {
+        "id": "researcher:evidence-andre-unger",
+        "name": "Andre Unger",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": null,
+        "profileUrl": "/researchers/andre-unger"
+      },
+      {
+        "id": "researcher:evidence-mark-knight",
+        "name": "Mark A. Knight",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": null,
+        "profileUrl": "/researchers/mark-a-knight"
+      },
+      {
+        "id": "researcher:evidence-carl-haas",
+        "name": "Carl Haas",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": null,
+        "profileUrl": "/researchers/carl-haas"
       }
     ],
     "studies": [
@@ -1729,6 +1778,20 @@
         "methodFamily": "participatory"
       },
       {
+        "id": "study:halbe-adamowski-2011-du-chene",
+        "title": "Use of Participatory System Dynamics Modelling for Collaborative Watershed Management in Québec, Canada",
+        "year": 2011,
+        "venue": "Journal of Agricultural Engineering (India)",
+        "sourceType": "peer-reviewed journal",
+        "sourceUrl": "https://doi.org/10.52151/jae2011482.1437",
+        "paperUrl": null,
+        "evidenceText": "Publisher identifies eight stakeholder interviews in Du Chêne watershed to develop qualitative system models; quantitative group model is suggested, not reported as validated.",
+        "evidenceStatus": "publication-evidence",
+        "studyArea": "Du Chêne watershed, Québec, Canada",
+        "geographyStatus": "representative named study-area point mapped; model extent not verified",
+        "methodFamily": "participatory"
+      },
+      {
         "id": "study:harms-2023-usa-tinamit",
         "title": "Dynamically coupling system dynamics and SWAT+ models using Tinamït: application of modular tools for coupled human–water system models",
         "year": 2023,
@@ -1911,6 +1974,20 @@
         "methodFamily": "direct-sd"
       },
       {
+        "id": "study:chhipi-shrestha-2018-penticton-nzw",
+        "title": "Economic and Energy Efficiency of Net-Zero Water Communities: System Dynamics Analysis",
+        "year": 2018,
+        "venue": "Journal of Sustainable Water in the Built Environment",
+        "sourceType": "peer-reviewed journal",
+        "sourceUrl": "https://doi.org/10.1061/JSWBAY.0000854",
+        "paperUrl": null,
+        "evidenceText": "Publisher abstract explicitly names City of Penticton, BC, 2016–2025. Cost and size-dependent energy extensions to existing WEC model; do not treat as independent model family.",
+        "evidenceStatus": "publication-evidence",
+        "studyArea": "Penticton, BC, Canada",
+        "geographyStatus": "representative named study-area point mapped; model extent not verified",
+        "methodFamily": "direct-sd"
+      },
+      {
         "id": "study:wang-2018-calgary-water",
         "title": "Municipal water planning and management with an end-use based simulation model",
         "year": 2018,
@@ -2029,6 +2106,34 @@
         "studyArea": "Multiple study basins in Iran, United States and Germany",
         "geographyStatus": "named study area; no basin polygon assigned",
         "methodFamily": "adjacent"
+      },
+      {
+        "id": "study:wu-2021-wef-sask",
+        "title": "Trade-offs and synergies in the water-energy-food nexus: The case of Saskatchewan, Canada",
+        "year": 2021,
+        "venue": "Resources, Conservation and Recycling",
+        "sourceType": "peer-reviewed journal",
+        "sourceUrl": "https://doi.org/10.1016/j.resconrec.2020.105192",
+        "paperUrl": null,
+        "evidenceText": "TU Delft repository identifies peer-reviewed WEF-Sask model; author university thesis describes provincial scale (https://harvest.usask.ca/server/api/core/bitstreams/0fad32e5-eefa-4c64-b77c-a06d2b91e6ec/content#page=53).",
+        "evidenceStatus": "publication-evidence",
+        "studyArea": "Saskatchewan province, Canada",
+        "geographyStatus": "named study area; no basin polygon assigned",
+        "methodFamily": "direct-sd"
+      },
+      {
+        "id": "study:rehan-2015-ontario-utility-finance",
+        "title": "Strategic Water Utility Management and Financial Planning Using a New System Dynamics Tool",
+        "year": 2015,
+        "venue": "Journal AWWA",
+        "sourceType": "peer-reviewed journal",
+        "sourceUrl": "https://doi.org/10.5942/jawwa.2015.107.0006",
+        "paperUrl": null,
+        "evidenceText": "Publisher abstract (lines 117–120) states several Ontario local utilities provide data; simulates 20 years of financial and service strategies.",
+        "evidenceStatus": "publication-evidence",
+        "studyArea": "Several Ontario utilities, Canada",
+        "geographyStatus": "named study area; no basin polygon assigned",
+        "methodFamily": "direct-sd"
       }
     ],
     "waterSystems": [
@@ -2767,6 +2872,10 @@
         "name": "Participatory conceptual modeling"
       },
       {
+        "id": "method:participatory-qualitative-system-dynamics-causal-loop-diagrams",
+        "name": "Participatory qualitative system dynamics; causal loop diagrams"
+      },
+      {
         "id": "method:hybrid-quantitative-system-dynamics-and-swat-tinamit",
         "name": "Hybrid quantitative system dynamics and SWAT+ (Tinamït)"
       },
@@ -2781,6 +2890,10 @@
       {
         "id": "method:participatory-quantitative-system-dynamics",
         "name": "Participatory quantitative system dynamics"
+      },
+      {
+        "id": "method:quantitative-system-dynamics-monte-carlo-uncertainty",
+        "name": "Quantitative system dynamics; Monte Carlo uncertainty"
       },
       {
         "id": "method:quantitative-lumped-system-dynamics",
@@ -3632,6 +3745,16 @@
         "relationship": "author"
       },
       {
+        "researcherId": "researcher:evidence-johannes-halbe",
+        "studyId": "study:halbe-adamowski-2011-du-chene",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:curated-jan-franklin-adamowski",
+        "studyId": "study:halbe-adamowski-2011-du-chene",
+        "relationship": "author"
+      },
+      {
         "researcherId": "researcher:evidence-joel-harms",
         "studyId": "study:harms-2023-usa-tinamit",
         "relationship": "author"
@@ -3862,6 +3985,21 @@
         "relationship": "author"
       },
       {
+        "researcherId": "researcher:evidence-gyan-shrestha",
+        "studyId": "study:chhipi-shrestha-2018-penticton-nzw",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:curated-kasun-hewage",
+        "studyId": "study:chhipi-shrestha-2018-penticton-nzw",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:curated-rehan-sadiq",
+        "studyId": "study:chhipi-shrestha-2018-penticton-nzw",
+        "relationship": "author"
+      },
+      {
         "researcherId": "researcher:evidence-kai-wang",
         "studyId": "study:wang-2018-calgary-water",
         "relationship": "author"
@@ -4004,6 +4142,46 @@
       {
         "researcherId": "researcher:curated-kaveh-madani",
         "studyId": "study:ashraf-2017-groundwater-stress",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:evidence-lina-wu",
+        "studyId": "study:wu-2021-wef-sask",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:evidence-amin-elshorbagy",
+        "studyId": "study:wu-2021-wef-sask",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:evidence-saket-pande",
+        "studyId": "study:wu-2021-wef-sask",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:evidence-la-zhuo",
+        "studyId": "study:wu-2021-wef-sask",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:evidence-rashid-rehan",
+        "studyId": "study:rehan-2015-ontario-utility-finance",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:evidence-andre-unger",
+        "studyId": "study:rehan-2015-ontario-utility-finance",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:evidence-mark-knight",
+        "studyId": "study:rehan-2015-ontario-utility-finance",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:evidence-carl-haas",
+        "studyId": "study:rehan-2015-ontario-utility-finance",
         "relationship": "author"
       }
     ],
@@ -4539,6 +4717,20 @@
         "coordinateMeaning": "representative study-area point; independent contextual polygon"
       },
       {
+        "studyId": "study:halbe-adamowski-2011-du-chene",
+        "waterSystemId": "water-system:du-chene-watershed",
+        "relationship": "studies",
+        "matchType": "source-named-system-with-representative-level-3-context",
+        "hydrobasinId": "7030034520",
+        "boundaryEdition": "HydroBASINS v1c level 3",
+        "evidenceText": "Publisher identifies eight stakeholder interviews in Du Chêne watershed to develop qualitative system models; quantitative group model is suggested, not reported as validated.",
+        "evidenceUrl": "https://doi.org/10.52151/jae2011482.1437",
+        "reviewStatus": "publication-evidence",
+        "reviewedAt": "2026-12-31",
+        "geographyEvidenceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=12944&v=imprimable",
+        "coordinateMeaning": "representative study-area point; independent contextual polygon"
+      },
+      {
         "studyId": "study:harms-2023-usa-tinamit",
         "waterSystemId": "water-system:usa-river-catchment-tanzania",
         "relationship": "studies",
@@ -4715,6 +4907,20 @@
         "boundaryEdition": "HydroBASINS v1c level 3",
         "evidenceText": "Validation against 2005–2014 municipal water and energy data; explores end-use interventions, consumption and emissions.",
         "evidenceUrl": "https://doi.org/10.1061/(ASCE)WR.1943-5452.0000765",
+        "reviewStatus": "publication-evidence",
+        "reviewedAt": "2026-12-31",
+        "geographyEvidenceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=JCVCH",
+        "coordinateMeaning": "representative study-area point; independent contextual polygon"
+      },
+      {
+        "studyId": "study:chhipi-shrestha-2018-penticton-nzw",
+        "waterSystemId": "water-system:penticton-urban-water",
+        "relationship": "studies",
+        "matchType": "source-named-system-with-representative-level-3-context",
+        "hydrobasinId": "7030014930",
+        "boundaryEdition": "HydroBASINS v1c level 3",
+        "evidenceText": "Publisher abstract explicitly names City of Penticton, BC, 2016–2025. Cost and size-dependent energy extensions to existing WEC model; do not treat as independent model family.",
+        "evidenceUrl": "https://doi.org/10.1061/JSWBAY.0000854",
         "reviewStatus": "publication-evidence",
         "reviewedAt": "2026-12-31",
         "geographyEvidenceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=JCVCH",
@@ -5617,6 +5823,18 @@
         "evidenceStudyId": "study:halbe-2018-duchene-pmb"
       },
       {
+        "researcherId": "researcher:evidence-johannes-halbe",
+        "methodId": "method:participatory-qualitative-system-dynamics-causal-loop-diagrams",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:halbe-adamowski-2011-du-chene"
+      },
+      {
+        "researcherId": "researcher:curated-jan-franklin-adamowski",
+        "methodId": "method:participatory-qualitative-system-dynamics-causal-loop-diagrams",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:halbe-adamowski-2011-du-chene"
+      },
+      {
         "researcherId": "researcher:evidence-joel-harms",
         "methodId": "method:hybrid-quantitative-system-dynamics-and-swat-tinamit",
         "relationship": "uses-method",
@@ -5893,6 +6111,24 @@
         "evidenceStudyId": "study:chhipi-shrestha-2017-penticton-wec"
       },
       {
+        "researcherId": "researcher:evidence-gyan-shrestha",
+        "methodId": "method:quantitative-system-dynamics-monte-carlo-uncertainty",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:chhipi-shrestha-2018-penticton-nzw"
+      },
+      {
+        "researcherId": "researcher:curated-kasun-hewage",
+        "methodId": "method:quantitative-system-dynamics-monte-carlo-uncertainty",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:chhipi-shrestha-2018-penticton-nzw"
+      },
+      {
+        "researcherId": "researcher:curated-rehan-sadiq",
+        "methodId": "method:quantitative-system-dynamics-monte-carlo-uncertainty",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:chhipi-shrestha-2018-penticton-nzw"
+      },
+      {
         "researcherId": "researcher:evidence-kai-wang",
         "methodId": "method:quantitative-system-dynamics",
         "relationship": "uses-method",
@@ -6065,6 +6301,54 @@
         "methodId": "method:hydrological-water-budget-stress-indicators",
         "relationship": "uses-method",
         "evidenceStudyId": "study:ashraf-2017-groundwater-stress"
+      },
+      {
+        "researcherId": "researcher:evidence-lina-wu",
+        "methodId": "method:quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:wu-2021-wef-sask"
+      },
+      {
+        "researcherId": "researcher:evidence-amin-elshorbagy",
+        "methodId": "method:quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:wu-2021-wef-sask"
+      },
+      {
+        "researcherId": "researcher:evidence-saket-pande",
+        "methodId": "method:quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:wu-2021-wef-sask"
+      },
+      {
+        "researcherId": "researcher:evidence-la-zhuo",
+        "methodId": "method:quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:wu-2021-wef-sask"
+      },
+      {
+        "researcherId": "researcher:evidence-rashid-rehan",
+        "methodId": "method:quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:rehan-2015-ontario-utility-finance"
+      },
+      {
+        "researcherId": "researcher:evidence-andre-unger",
+        "methodId": "method:quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:rehan-2015-ontario-utility-finance"
+      },
+      {
+        "researcherId": "researcher:evidence-mark-knight",
+        "methodId": "method:quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:rehan-2015-ontario-utility-finance"
+      },
+      {
+        "researcherId": "researcher:evidence-carl-haas",
+        "methodId": "method:quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:rehan-2015-ontario-utility-finance"
       }
     ],
     "researcherAffiliation": [

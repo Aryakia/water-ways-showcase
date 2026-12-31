@@ -1,32 +1,21 @@
 {
-  "format": "Water Ways independent public discovery source allowlist v2",
-  "baseCommit": "d04bd0609662ad3229c8484965f071d9c0d7c1e5",
-  "publicationStatus": "candidate not deployed",
+  "format": "Water Ways Canadian study supplement source allowlist v3",
+  "baseCommit": "59e99fd6ca75f4716b1476a319c754aa389478fb",
+  "publicationStatus": "Canadian supplement source, validate deployed version against release receipt",
   "canonicalProductionUrl": "https://waterways.worldenergyflow.com/",
-  "fileCount": 64,
-  "sizeBytes": 3003941,
+  "fileCount": 66,
+  "sizeBytes": 3035787,
   "changedFromBase": [
     "CHANGELOG.md",
-    "CITATION.cff",
     "NEXT_EXECUTION.md",
     "README.md",
-    "app/cite/page.tsx",
-    "app/globals.css",
-    "app/page.tsx",
-    "docs/CLOUDFLARE-WORKERS.md",
-    "docs/DEPLOYMENT-ROLLBACK.md",
-    "docs/PUBLIC-DATA-PROVENANCE.md",
-    "lib/discovery.ts",
-    "package.json",
-    "public/curated-researcher-profiles.json",
     "public/research-geography-review-2026-12-31.json",
     "public/verified-water-sd-studies.json",
     "public/water-ways-knowledge-graph.json",
-    "public/water-ways.bib",
-    "tests/baseline-evidence.json",
+    "tests/20261231-discovery-baseline.json",
+    "tests/canadian-supplement.test.mjs",
     "tests/discovery.test.mjs",
-    "tests/independent-release.test.mjs",
-    "wrangler.jsonc"
+    "tests/independent-release.test.mjs"
   ],
   "excluded": [
     "private and native configurations/data",
@@ -63,8 +52,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "42f85a51c49b55614804ba8194e2c033788f89bddab2eb5b67ce9ad9b30e249e",
-      "bytes": 2779,
+      "sha256": "7b84deff6dee85efc88d93d44645ff71c1de144c186060603bef6cde44aed2e0",
+      "bytes": 3360,
       "kind": "documentation"
     },
     {
@@ -75,14 +64,14 @@
     },
     {
       "path": "NEXT_EXECUTION.md",
-      "sha256": "b607a8db384cbf9dfbe1d2f47805a51e40366568bae244a5ee675d3da33ae2b2",
-      "bytes": 2177,
+      "sha256": "1bb826e1b1b5e2e2ace7a13ebf99a61d8ba5b9b1d2c8521f8121aa832cfd0eaa",
+      "bytes": 2512,
       "kind": "documentation"
     },
     {
       "path": "README.md",
-      "sha256": "3e96677f5af991035b94fe4c6637913fe9c9b6f7fa505534255a187796ac0b2c",
-      "bytes": 2394,
+      "sha256": "044ed6ed9275cd67e7753f7be4d4231852911a13e5ca34d38692d4788f39de56",
+      "bytes": 2793,
       "kind": "documentation"
     },
     {
@@ -134,6 +123,12 @@
       "kind": "source-config"
     },
     {
+      "path": "components.json",
+      "sha256": "31f4ca67a4a62572571003d3d5aac85ee6fbfca67a192924bac6b168d95e98fd",
+      "bytes": 420,
+      "kind": "source-config"
+    },
+    {
       "path": "components/ui/badge.tsx",
       "sha256": "46a0de5224f6a5d5d63d45246534288518dce888f031064bff925bbc7fe6ad97",
       "bytes": 1776,
@@ -179,12 +174,6 @@
       "path": "components/ui/tabs.tsx",
       "sha256": "865d0194331b9b2be36723fa79d3575dc83078b4cb941cafee87cb72fc2cff46",
       "bytes": 3782,
-      "kind": "source-config"
-    },
-    {
-      "path": "components.json",
-      "sha256": "31f4ca67a4a62572571003d3d5aac85ee6fbfca67a192924bac6b168d95e98fd",
-      "bytes": 420,
       "kind": "source-config"
     },
     {
@@ -327,8 +316,8 @@
     },
     {
       "path": "public/research-geography-review-2026-12-31.json",
-      "sha256": "2c591aebfccebd52c2d9ef184dce3efa295f5284e0978ab65102761655f61516",
-      "bytes": 12061,
+      "sha256": "5107a5780de35f0fbc736eb10698ee00c48bc46c20117cd615c972d0c0a3caea",
+      "bytes": 12550,
       "kind": "public-data"
     },
     {
@@ -339,8 +328,8 @@
     },
     {
       "path": "public/verified-water-sd-studies.json",
-      "sha256": "360b659e9337b046a4bde7d19f45f774f73e79646e0fcac769d8670c6af5ce27",
-      "bytes": 94381,
+      "sha256": "4a4362a4adce1d059b22d50e05ceb67725838681a2384ef07210414fd33d9522",
+      "bytes": 99092,
       "kind": "public-data"
     },
     {
@@ -351,8 +340,8 @@
     },
     {
       "path": "public/water-ways-knowledge-graph.json",
-      "sha256": "6e97abd4e3764b517677acf9aee8e68cd29b985ce24618d8cb255c196f57b8d5",
-      "bytes": 260618,
+      "sha256": "6b2a47ae0c6ade75cafd13584a99975df520940f2263f98d0c9edc77c3dd345f",
+      "bytes": 273100,
       "kind": "public-data"
     },
     {
@@ -380,20 +369,32 @@
       "kind": "source-config"
     },
     {
+      "path": "tests/20261231-discovery-baseline.json",
+      "sha256": "cb75ebba0242ff7269d9d7e38e09f193c3564f27cd4d46b840c97feeb1bce78d",
+      "bytes": 10910,
+      "kind": "source-test"
+    },
+    {
       "path": "tests/baseline-evidence.json",
       "sha256": "7f0b2aef4174a7899bbe8c07f2022b0ce182f6a1b8f3bb4164cab64f4a42ee4b",
       "bytes": 2813,
       "kind": "source-config"
     },
     {
+      "path": "tests/canadian-supplement.test.mjs",
+      "sha256": "7c50cd25617caece5492b736d9ed01cef02bd87d5dcd9811f5ae297aa31625e2",
+      "bytes": 1939,
+      "kind": "source-test"
+    },
+    {
       "path": "tests/discovery.test.mjs",
-      "sha256": "c269521a2309653509a92234f6bbc539ca5d5626247ed844a1968ee364a871bc",
+      "sha256": "da08b75caa39ca90b4804571ffe350e1bbcbd79b958606f1e0cb3425cf3ecd8a",
       "bytes": 4122,
       "kind": "source-config"
     },
     {
       "path": "tests/independent-release.test.mjs",
-      "sha256": "b75769310551bb08dffc24fe098dd3e0937b991cf07faef29020942d7bef49a4",
+      "sha256": "75561f2b707d1d00a9669e06e8c2dd6c4ecc3f7ec6a43866509e47cd5833c551",
       "bytes": 6086,
       "kind": "source-config"
     },
