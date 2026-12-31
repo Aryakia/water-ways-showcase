@@ -1,0 +1,1933 @@
+{
+  "generatedAt": "2026-12-31",
+  "coverage": {
+    "proceedings": "System Dynamics Society annual conference records, 1984–2026, searched across every accessible annual index using water, river, basin, aquifer, groundwater, drought, flood, irrigation, reservoir, hydrology, sanitation, wastewater, lake, wetland, and desalination terms.",
+    "journal": "Complete Crossref metadata scan for System Dynamics Review (ISSN 1099-1727), followed by manual water-relevance and study-geography review. Supplemental targeted review of named water-system researchers (December 2026), including direct SD, participatory and adjacent hydrology evidence; each new study is explicitly classified.",
+    "rule": "A study is basin-mapped only when its primary record names a basin, catchment, river, lake, aquifer, plain, or other defensible water system. Affiliation location is never substituted. Map location sources are stored alongside newly reviewed representatives; institution coordinates are never used for research points.",
+    "limitations": "This is a systematic discovery release, not a claim that every water-SD researcher worldwide has been found. Older proceedings have uneven indexing; some records provide only abstracts; names and basin boundaries continue to change. The December supplement uses cited representative research locations and unique intersection with the simplified HydroBASINS level-3 GIS layer; this is contextual, not an exact model boundary. Multi-region studies without defensible single points are not pinned; the supplemental adjacent studies are not counted as direct SD."
+  },
+  "basins": [
+    {
+      "id": "snake-river-basin",
+      "name": "Snake River Basin",
+      "systemType": "river basin",
+      "countries": [
+        "United States"
+      ],
+      "latitude": 43.7,
+      "longitude": -114.0,
+      "hydrobasinId": "7030014930",
+      "geographyNote": "Representative point in the Snake River Basin; highlighted polygon is the intersecting HydroBASINS level-3 unit.",
+      "studies": [
+        {
+          "id": "ford-1996-snake-river",
+          "title": "Testing the Snake River Explorer",
+          "year": 1996,
+          "venue": "System Dynamics Review",
+          "sourceType": "peer-reviewed journal",
+          "method": "Quantitative system dynamics",
+          "evidence": "Peer-reviewed article metadata verified",
+          "sourceUrl": "https://doi.org/10.1002/(SICI)1099-1727(199624)12:4%3C305::AID-SDR110%3E3.0.CO;2-4",
+          "authors": [
+            {
+              "name": "Andrew Ford"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "san-juan-basin",
+      "name": "San Juan Basin",
+      "systemType": "river basin",
+      "countries": [
+        "United States"
+      ],
+      "latitude": 37.0,
+      "longitude": -108.0,
+      "hydrobasinId": "7030008710",
+      "geographyNote": "Named in the conference record; the highlighted polygon is a representative HydroBASINS level-3 unit, not the complete San Juan boundary.",
+      "studies": [
+        {
+          "id": "ewers-2005-san-juan",
+          "title": "Combining Hydrology and Economics in a Systems Dynamics Approach: Modeling Water Resources for the San Juan Basin",
+          "year": 2005,
+          "venue": "International System Dynamics Conference",
+          "sourceType": "conference record",
+          "method": "Quantitative system dynamics",
+          "evidence": "Official proceedings abstract and paper",
+          "sourceUrl": "https://proceedings.systemdynamics.org/2005/proceed/abstracts/328.htm",
+          "paperUrl": "https://proceedings.systemdynamics.org/2005/proceed/papers/EWERS328.pdf",
+          "authors": [
+            {
+              "name": "Mary Ewers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "twin-streams-catchment",
+      "name": "Twin Streams Catchment",
+      "systemType": "catchment",
+      "countries": [
+        "New Zealand"
+      ],
+      "latitude": -36.86,
+      "longitude": 174.62,
+      "hydrobasinId": "5030085040",
+      "geographyNote": "Project catchment in Auckland; the global layer provides only representative level-3 context.",
+      "studies": [
+        {
+          "id": "winz-2009-twin-streams",
+          "title": "Simulating Pollution from Urban Stormwater in Project Twin Streams Catchment, Auckland, New Zealand",
+          "year": 2009,
+          "venue": "International System Dynamics Conference",
+          "sourceType": "conference record",
+          "method": "Quantitative system dynamics",
+          "evidence": "Official proceedings abstract and paper",
+          "sourceUrl": "https://proceedings.systemdynamics.org/2009/proceed/abstracts/1253.html",
+          "paperUrl": "https://proceedings.systemdynamics.org/2009/proceed/papers/P1253.pdf",
+          "authors": [
+            {
+              "name": "Ines Winz"
+            },
+            {
+              "name": "Gary Brierley"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manas-river-basin",
+      "name": "Manas River Basin",
+      "systemType": "river basin",
+      "countries": [
+        "China"
+      ],
+      "latitude": 44.2,
+      "longitude": 86.0,
+      "hydrobasinId": "4030050290",
+      "geographyNote": "Named in the study title; representative point and level-3 HydroBASINS context.",
+      "studies": [
+        {
+          "id": "dai-2010-manas",
+          "title": "The system dynamic study of regional development of Manas Basin under the constraints of water resources",
+          "year": 2010,
+          "venue": "International System Dynamics Conference",
+          "sourceType": "conference record",
+          "method": "Quantitative system dynamics",
+          "evidence": "Official proceedings abstract and paper",
+          "sourceUrl": "https://proceedings.systemdynamics.org/2010/proceed/abstracts/1187.html",
+          "paperUrl": "https://proceedings.systemdynamics.org/2010/proceed/papers/P1187.pdf",
+          "authors": [
+            {
+              "name": "Shanshan Dai"
+            },
+            {
+              "name": "Lan Hai Li"
+            },
+            {
+              "name": "Xu Honggang"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tajan-river-basin",
+      "name": "Tajan River Basin",
+      "systemType": "river basin",
+      "countries": [
+        "Iran"
+      ],
+      "latitude": 36.3,
+      "longitude": 53.1,
+      "hydrobasinId": "2030068690",
+      "geographyNote": "Named in the study title; representative point and intersecting level-3 unit.",
+      "studies": [
+        {
+          "id": "goldani-2011-tajan",
+          "title": "A System Dynamics Approach in Water Resource Management and Government Subsidy Policy: A Case Study of Tajan Basin in Iran",
+          "year": 2011,
+          "venue": "International System Dynamics Conference",
+          "sourceType": "conference record",
+          "method": "Quantitative system dynamics",
+          "evidence": "Official proceedings abstract, paper, and model",
+          "sourceUrl": "https://proceedings.systemdynamics.org/2011/proceed/abstracts/1411.html",
+          "paperUrl": "https://proceedings.systemdynamics.org/2011/proceed/papers/P1411.pdf",
+          "authors": [
+            {
+              "name": "Mahdi Goldani"
+            },
+            {
+              "name": "Hamid Amadeh"
+            },
+            {
+              "name": "Mehdi Zamanipour"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seyhan-river-basin",
+      "name": "Seyhan River Basin",
+      "systemType": "river basin",
+      "countries": [
+        "Türkiye"
+      ],
+      "latitude": 37.3,
+      "longitude": 35.4,
+      "hydrobasinId": "2030000010",
+      "geographyNote": "Named in the study title; representative point and level-3 HydroBASINS context.",
+      "studies": [
+        {
+          "id": "koca-2012-seyhan",
+          "title": "Using Causal Loop Diagrams & Systems Analysis to Explore Alternative Climate Change Adaptation Strategies in Seyhan River Basin",
+          "year": 2012,
+          "venue": "International System Dynamics Conference",
+          "sourceType": "conference record",
+          "method": "Systems thinking / causal-loop analysis",
+          "evidence": "Official proceedings abstract and paper",
+          "sourceUrl": "https://proceedings.systemdynamics.org/2012/proceed/abstracts/1191.html",
+          "paperUrl": "https://proceedings.systemdynamics.org/2012/proceed/papers/P1191.pdf",
+          "authors": [
+            {
+              "name": "Deniz Koca"
+            },
+            {
+              "name": "Harald Sverdrup"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manawatu-river",
+      "name": "Manawatū River",
+      "systemType": "river basin",
+      "countries": [
+        "New Zealand"
+      ],
+      "latitude": -40.4,
+      "longitude": 175.5,
+      "hydrobasinId": "5030085040",
+      "geographyNote": "Named in the study title; level-3 context is coarser than the named river catchment.",
+      "studies": [
+        {
+          "id": "van-den-belt-2013-manawatu",
+          "title": "Solution-oriented Systems Thinking Archetypes: examples of the Manawatu River, New Zealand",
+          "year": 2013,
+          "venue": "International System Dynamics Conference",
+          "sourceType": "conference record",
+          "method": "Systems thinking / archetypes",
+          "evidence": "Official proceedings abstract and paper",
+          "sourceUrl": "https://proceedings.systemdynamics.org/2013/proceed/abstracts/1136.html",
+          "paperUrl": "https://proceedings.systemdynamics.org/2013/proceed/papers/P1136.pdf",
+          "authors": [
+            {
+              "name": "Marjan van den Belt"
+            },
+            {
+              "name": "Vicky Forgie"
+            },
+            {
+              "name": "Mike Scott"
+            },
+            {
+              "name": "Anna Frampton"
+            },
+            {
+              "name": "Ahmad Obeidat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nile-river-basin",
+      "name": "Nile River Basin",
+      "systemType": "transboundary river basin",
+      "countries": [
+        "Burundi",
+        "DR Congo",
+        "Egypt",
+        "Ethiopia",
+        "Kenya",
+        "Rwanda",
+        "South Sudan",
+        "Sudan",
+        "Tanzania",
+        "Uganda"
+      ],
+      "latitude": 15.5,
+      "longitude": 32.5,
+      "hydrobasinId": "1030034260",
+      "geographyNote": "The Nile spans many HydroBASINS units. The highlighted unit is representative only; study titles establish the basin link.",
+      "studies": [
+        {
+          "id": "keith-2013-nile",
+          "title": "Limits to Population Growth and Water Resource Adequacy in the Nile River Basin, 1994–2100",
+          "year": 2013,
+          "venue": "International System Dynamics Conference",
+          "sourceType": "conference record",
+          "method": "Quantitative system dynamics",
+          "evidence": "Official proceedings abstract, paper, and supporting material",
+          "sourceUrl": "https://proceedings.systemdynamics.org/2013/proceed/abstracts/1257.html",
+          "paperUrl": "https://proceedings.systemdynamics.org/2013/proceed/papers/P1257.pdf",
+          "authors": [
+            {
+              "name": "Bruce Keith"
+            },
+            {
+              "name": "James Enos"
+            },
+            {
+              "name": "Benjamin Garlick"
+            },
+            {
+              "name": "Giancarlo Simmons"
+            },
+            {
+              "name": "Daniel Copeland"
+            },
+            {
+              "name": "Mario Cortez"
+            }
+          ]
+        },
+        {
+          "id": "keith-2018-nile",
+          "title": "Dynamics of Migration: Population Growth, Food Security, and Water Resource Management in the Nile River Basin",
+          "year": 2018,
+          "venue": "International System Dynamics Conference",
+          "sourceType": "conference record",
+          "method": "Quantitative system dynamics",
+          "evidence": "Official proceedings abstract, presentation, and supporting material",
+          "sourceUrl": "https://proceedings.systemdynamics.org/2018/proceed/abstracts/2310.html",
+          "paperUrl": "https://proceedings.systemdynamics.org/2018/proceed/papers/P2310.pptx",
+          "authors": [
+            {
+              "name": "Bruce Keith"
+            },
+            {
+              "name": "Mary Keith"
+            },
+            {
+              "name": "Cody Akers"
+            },
+            {
+              "name": "Amanda Ramirez"
+            },
+            {
+              "name": "Patrick Wall"
+            }
+          ]
+        },
+        {
+          "id": "enos-2021-blue-white-nile",
+          "title": "Dynamics of Crop Yield in the Blue and White Nile Basins",
+          "year": 2021,
+          "venue": "International System Dynamics Conference",
+          "sourceType": "conference record",
+          "method": "Quantitative system dynamics",
+          "evidence": "Official proceedings abstract and paper",
+          "sourceUrl": "https://proceedings.systemdynamics.org/2021/abstracts/1092.html",
+          "paperUrl": "https://proceedings.systemdynamics.org/2021/papers/P1092.pdf",
+          "authors": [
+            {
+              "name": "James Enos"
+            },
+            {
+              "name": "Bruce Keith"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lake-tana-basin",
+      "name": "Lake Tana Basin",
+      "systemType": "lake basin",
+      "countries": [
+        "Ethiopia"
+      ],
+      "latitude": 12.0,
+      "longitude": 37.3,
+      "hydrobasinId": "1030034260",
+      "geographyNote": "Lake Tana is part of the Upper Blue Nile system; the global level-3 highlight is representative context.",
+      "studies": [
+        {
+          "id": "stave-2015-lake-tana",
+          "title": "A system dynamics framework to promote sustainability in the Lake Tana Basin, Ethiopia social-ecological system",
+          "year": 2015,
+          "venue": "International System Dynamics Conference",
+          "sourceType": "conference record",
+          "method": "Quantitative system dynamics",
+          "evidence": "Official proceedings abstract",
+          "sourceUrl": "https://proceedings.systemdynamics.org/2015/abstracts/1406.html",
+          "authors": [
+            {
+              "name": "Krystyna Stave"
+            },
+            {
+              "name": "Birgit Kopainsky"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "olifants-river-basin",
+      "name": "Olifants River Basin",
+      "systemType": "river basin",
+      "countries": [
+        "South Africa",
+        "Mozambique"
+      ],
+      "latitude": -24.0,
+      "longitude": 30.0,
+      "hydrobasinId": "1030012590",
+      "geographyNote": "Named in the study title; representative level-3 unit near the study area.",
+      "studies": [
+        {
+          "id": "clifford-holmes-2016-olifants",
+          "title": "Resilient by design: a modelling approach to support scenario and policy analysis in the Olifants River Basin, South Africa",
+          "year": 2016,
+          "venue": "International System Dynamics Conference",
+          "sourceType": "conference record",
+          "method": "Participatory system dynamics",
+          "evidence": "Official proceedings abstract and paper",
+          "sourceUrl": "https://proceedings.systemdynamics.org/2016/proceed/abstracts/1390.html",
+          "paperUrl": "https://proceedings.systemdynamics.org/2016/proceed/papers/P1390.pdf",
+          "authors": [
+            {
+              "name": "Jai Clifford-Holmes"
+            },
+            {
+              "name": "Sharon Pollard"
+            },
+            {
+              "name": "Fabio Diaz Pabon"
+            },
+            {
+              "name": "Theodore York"
+            },
+            {
+              "name": "Willem Jonker"
+            },
+            {
+              "name": "Harry Biggs"
+            },
+            {
+              "name": "Kundai Chihambakwe"
+            },
+            {
+              "name": "Jill Slinger"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rafsanjan-groundwater-system",
+      "name": "Rafsanjan Groundwater System",
+      "systemType": "groundwater plain",
+      "countries": [
+        "Iran"
+      ],
+      "latitude": 30.4,
+      "longitude": 56.0,
+      "hydrobasinId": "2030085570",
+      "geographyNote": "The studies name Rafsanjan and its groundwater resource; the polygon is surface-basin context, not an aquifer delineation.",
+      "studies": [
+        {
+          "id": "akhavan-2018-rafsanjan",
+          "title": "Government Subsidies and Common-Pool Resources: A System Dynamics Model of Pistachio Production in Rafsanjan, Iran",
+          "year": 2018,
+          "venue": "International System Dynamics Conference",
+          "sourceType": "conference record",
+          "method": "Quantitative system dynamics",
+          "evidence": "Official proceedings abstract and author link",
+          "sourceUrl": "https://proceedings.systemdynamics.org/2018/proceed/abstracts/2337.html",
+          "authors": [
+            {
+              "name": "Alireza Akhavan",
+              "profileUrl": "https://search.usi.ch/en/people/c665457a7b1974e89925eb540f2e0279/akhavan-anvari-alireza"
+            },
+            {
+              "name": "Paulo Gonçalves"
+            },
+            {
+              "name": "Ali Mashayekhi"
+            }
+          ]
+        },
+        {
+          "id": "akhavan-2021-groundwater-agriculture",
+          "title": "Managing the trade-off between groundwater resources and large-scale agriculture: the case of pistachio production in Iran",
+          "year": 2021,
+          "venue": "System Dynamics Review",
+          "sourceType": "peer-reviewed journal",
+          "method": "Quantitative system dynamics",
+          "evidence": "Peer-reviewed article metadata verified",
+          "sourceUrl": "https://doi.org/10.1002/sdr.1689",
+          "authors": [
+            {
+              "name": "Ali Akhavan"
+            },
+            {
+              "name": "Paulo Gonçalves"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mardin-kiziltepe-plain",
+      "name": "Mardin–Kızıltepe Plain",
+      "systemType": "groundwater plain",
+      "countries": [
+        "Türkiye"
+      ],
+      "latitude": 37.2,
+      "longitude": 40.6,
+      "hydrobasinId": "2030073570",
+      "geographyNote": "The study names the groundwater-irrigated plain; the polygon is surface-basin context, not an aquifer outline.",
+      "studies": [
+        {
+          "id": "mirhanoglu-2018-mardin",
+          "title": "Sustaining Groundwater Irrigation in Mardin Kiziltepe Plains of South East Turkey",
+          "year": 2018,
+          "venue": "International System Dynamics Conference",
+          "sourceType": "conference record",
+          "method": "Quantitative system dynamics",
+          "evidence": "Official proceedings abstract, presentation, and model",
+          "sourceUrl": "https://proceedings.systemdynamics.org/2018/proceed/abstracts/2252.html",
+          "paperUrl": "https://proceedings.systemdynamics.org/2018/proceed/papers/P2252.pptx",
+          "authors": [
+            {
+              "name": "Adnan Mirhanoglu"
+            },
+            {
+              "name": "Ali Kerem Saysel",
+              "profileUrl": "http://web.boun.edu.tr/ali.saysel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "volta-river-basin",
+      "name": "Volta River Basin",
+      "systemType": "transboundary river basin",
+      "countries": [
+        "Benin",
+        "Burkina Faso",
+        "Côte d’Ivoire",
+        "Ghana",
+        "Mali",
+        "Togo"
+      ],
+      "latitude": 9.5,
+      "longitude": -1.2,
+      "hydrobasinId": "1030023300",
+      "geographyNote": "Named in both studies; representative level-3 unit only.",
+      "studies": [
+        {
+          "id": "scholvinck-2018-volta-disputes",
+          "title": "Riparian water disputes in the Volta Basin, due to new irrigation practices in Burkina Faso?",
+          "year": 2018,
+          "venue": "International System Dynamics Conference",
+          "sourceType": "conference record",
+          "method": "Quantitative system dynamics",
+          "evidence": "Official proceedings abstract",
+          "sourceUrl": "https://proceedings.systemdynamics.org/2018/proceed/abstracts/2104.html",
+          "authors": [
+            {
+              "name": "Odilia Schölvinck"
+            },
+            {
+              "name": "Nteniz Kalenter"
+            },
+            {
+              "name": "Erik Pruyt"
+            }
+          ]
+        },
+        {
+          "id": "scholvinck-2018-volta-health",
+          "title": "Health issues (schistosomiasis) due to new irrigation practices in the Volta Basin",
+          "year": 2018,
+          "venue": "International System Dynamics Conference",
+          "sourceType": "conference record",
+          "method": "Quantitative system dynamics",
+          "evidence": "Official proceedings abstract, paper, and model",
+          "sourceUrl": "https://proceedings.systemdynamics.org/2018/proceed/abstracts/2123.html",
+          "paperUrl": "https://proceedings.systemdynamics.org/2018/proceed/papers/P2123.pdf",
+          "authors": [
+            {
+              "name": "Odilia Schölvinck"
+            },
+            {
+              "name": "Nteniz Kalenter"
+            },
+            {
+              "name": "Bastiaan Manintveld"
+            },
+            {
+              "name": "Erik Pruyt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nakdong-river",
+      "name": "Nakdong River",
+      "systemType": "river basin",
+      "countries": [
+        "South Korea"
+      ],
+      "latitude": 35.8,
+      "longitude": 128.5,
+      "hydrobasinId": "4030003020",
+      "geographyNote": "Named in the study title; representative level-3 unit.",
+      "studies": [
+        {
+          "id": "song-2018-nakdong",
+          "title": "Analysis of the Social-Ecological System of the Four Major Rivers Project and Resilience Improvement Plan with a Focus on the Ecosystem Services of the Nakdong River",
+          "year": 2018,
+          "venue": "International System Dynamics Conference",
+          "sourceType": "conference record",
+          "method": "Systems thinking / resilience analysis",
+          "evidence": "Official proceedings abstract, presentation, and supporting material",
+          "sourceUrl": "https://proceedings.systemdynamics.org/2018/proceed/abstracts/2225.html",
+          "paperUrl": "https://proceedings.systemdynamics.org/2018/proceed/papers/P2225.pptx",
+          "authors": [
+            {
+              "name": "Kihwan Song"
+            },
+            {
+              "name": "Jinhyung Chon"
+            },
+            {
+              "name": "Nam Hee Choi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lake-urmia-basin",
+      "name": "Lake Urmia Basin",
+      "systemType": "lake basin",
+      "countries": [
+        "Iran"
+      ],
+      "latitude": 37.7,
+      "longitude": 45.3,
+      "hydrobasinId": "2030068690",
+      "geographyNote": "The peer-reviewed article uses Lake Urmia as its socio-environmental system; representative level-3 context.",
+      "studies": [
+        {
+          "id": "davis-2020-lake-urmia",
+          "title": "The Lake Urmia vignette: a tool to assess understanding of complexity in socio-environmental systems",
+          "year": 2020,
+          "venue": "System Dynamics Review",
+          "sourceType": "peer-reviewed journal",
+          "method": "Systems thinking / complexity assessment",
+          "evidence": "Peer-reviewed article metadata verified",
+          "sourceUrl": "https://doi.org/10.1002/sdr.1659",
+          "authors": [
+            {
+              "name": "Kirsten Davis"
+            },
+            {
+              "name": "Navid Ghaffarzadegan"
+            },
+            {
+              "name": "Jacob Grohs"
+            },
+            {
+              "name": "Dustin Grote"
+            },
+            {
+              "name": "Niyousha Hosseinichimeh"
+            },
+            {
+              "name": "David Knight"
+            },
+            {
+              "name": "Hesam Mahmoudi"
+            },
+            {
+              "name": "Konstantinos Triantis"
+            }
+          ]
+        },
+        {
+          "id": "shahbazi-2025-urmia-snow-drought",
+          "title": "The compounding effects of agricultural expansion and snow drought on lake urmia’s drying crisis",
+          "year": 2025,
+          "venue": "Scientific Reports 15, 38132",
+          "sourceType": "peer-reviewed journal",
+          "method": "Hydroclimate analysis / statistical modeling and CNN",
+          "methodFamily": "adjacent",
+          "evidence": "Case study examines agricultural expansion, snow drought and river inflows (1985–2020) in the Lake Urmia basin. This is adjacent hydrology, not a native SD study.",
+          "sourceUrl": "https://doi.org/10.1038/s41598-025-21735-7",
+          "authors": [
+            {
+              "name": "Afshin Shahbazi"
+            },
+            {
+              "name": "Yusuf Aydin"
+            },
+            {
+              "name": "Guluzar Duygu Semiz"
+            },
+            {
+              "name": "Elifnaz Torun"
+            },
+            {
+              "name": "Babak Vaheddoost"
+            },
+            {
+              "name": "Neda Beirami"
+            },
+            {
+              "name": "Alper Unal"
+            },
+            {
+              "name": "Kaveh Madani",
+              "profileUrl": "https://unu.edu/inweh/about/expert/kaveh-madani"
+            },
+            {
+              "name": "Amir AghaKouchak",
+              "profileUrl": "https://engineering.uci.edu/directory/aghakouchak_amir.php"
+            }
+          ],
+          "studyArea": "Lake Urmia Basin, Iran",
+          "geographyStatus": "linked to existing representative Lake Urmia basin marker; exact study extent not verified"
+        }
+      ]
+    },
+    {
+      "id": "pance-river",
+      "name": "Pance River",
+      "systemType": "river basin",
+      "countries": [
+        "Colombia"
+      ],
+      "latitude": 3.33,
+      "longitude": -76.57,
+      "hydrobasinId": "6030000740",
+      "geographyNote": "Named in the study title; representative point near Cali and level-3 basin context.",
+      "studies": [
+        {
+          "id": "nino-2020-pance",
+          "title": "Sustainability of Pance River as a Water Resource",
+          "year": 2020,
+          "venue": "International System Dynamics Conference",
+          "sourceType": "conference record",
+          "method": "System dynamics",
+          "evidence": "Official proceedings abstract",
+          "sourceUrl": "https://proceedings.systemdynamics.org/2020/abstracts/1357.html",
+          "authors": [
+            {
+              "name": "Nathalia Niño Giraldo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biesbosch-system",
+      "name": "Biesbosch",
+      "systemType": "delta and drinking-water system",
+      "countries": [
+        "Netherlands"
+      ],
+      "latitude": 51.75,
+      "longitude": 4.78,
+      "hydrobasinId": "2030020320",
+      "geographyNote": "Named in the study title; the Rhine–Meuse delta level-3 polygon is contextual.",
+      "studies": [
+        {
+          "id": "kruseman-aretz-2021-biesbosch",
+          "title": "Reliability of drinking water supply in times of drought: exploring policy options for the Biesbosch, the Netherlands",
+          "year": 2021,
+          "venue": "International System Dynamics Conference",
+          "sourceType": "conference record",
+          "method": "Quantitative system dynamics",
+          "evidence": "Official proceedings abstract",
+          "sourceUrl": "https://proceedings.systemdynamics.org/2021/abstracts/1248.html",
+          "authors": [
+            {
+              "name": "Pepijn Kruseman Aretz"
+            },
+            {
+              "name": "Floortje d’Hont"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dutch-rhine",
+      "name": "Dutch Rhine",
+      "systemType": "river corridor",
+      "countries": [
+        "Netherlands"
+      ],
+      "latitude": 51.8,
+      "longitude": 5.2,
+      "hydrobasinId": "2030020320",
+      "geographyNote": "Named in the study title; representative Rhine–Meuse level-3 context.",
+      "studies": [
+        {
+          "id": "rockx-2021-dutch-rhine",
+          "title": "Effects of drought on the inland shipping sector: a system dynamics study of river transport on the Dutch Rhine",
+          "year": 2021,
+          "venue": "International System Dynamics Conference",
+          "sourceType": "conference record",
+          "method": "Quantitative system dynamics",
+          "evidence": "Official proceedings abstract and model",
+          "sourceUrl": "https://proceedings.systemdynamics.org/2021/abstracts/1220.html",
+          "authors": [
+            {
+              "name": "Michiel Rockx"
+            },
+            {
+              "name": "Floortje d’Hont"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brahmaputra-river-basin",
+      "name": "Brahmaputra River Basin",
+      "systemType": "transboundary river basin",
+      "countries": [
+        "Bhutan",
+        "China",
+        "India",
+        "Bangladesh"
+      ],
+      "latitude": 27.5,
+      "longitude": 91.0,
+      "hydrobasinId": "4030025450",
+      "geographyNote": "The basin spans multiple level-3 units; the highlighted unit is representative only.",
+      "studies": [
+        {
+          "id": "tan-2021-brahmaputra",
+          "title": "System dynamics across three scales of Brahmaputra River Basin—Exploring a Himalayan social-hydrological system",
+          "year": 2021,
+          "venue": "International System Dynamics Conference",
+          "sourceType": "conference record",
+          "method": "Quantitative system dynamics",
+          "evidence": "Official proceedings abstract and model",
+          "sourceUrl": "https://proceedings.systemdynamics.org/2021/abstracts/1208.html",
+          "authors": [
+            {
+              "name": "Ryan Tan"
+            },
+            {
+              "name": "Navarun Varma"
+            },
+            {
+              "name": "Robert Wasson"
+            },
+            {
+              "name": "Shukla Archarjee"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "konya-closed-basin",
+      "name": "Konya Closed Basin",
+      "systemType": "endorheic basin and groundwater system",
+      "countries": [
+        "Türkiye"
+      ],
+      "latitude": 38.0,
+      "longitude": 32.5,
+      "hydrobasinId": "2030003440",
+      "geographyNote": "Named in all three studies; representative level-3 basin context.",
+      "studies": [
+        {
+          "id": "bal-2022-konya",
+          "title": "Modelling a Rebound Effect of Efficient Irrigation Methods on Water Consumption: A Focus on Konya Closed Basin in Turkey",
+          "year": 2022,
+          "venue": "International System Dynamics Conference",
+          "sourceType": "conference record",
+          "method": "Quantitative system dynamics",
+          "evidence": "Official proceedings abstract and model",
+          "sourceUrl": "https://proceedings.systemdynamics.org/2022/abstracts/1230.html",
+          "authors": [
+            {
+              "name": "Elif Bal"
+            },
+            {
+              "name": "Feyyaz Senturk"
+            },
+            {
+              "name": "Mehmet Can Tunca"
+            }
+          ]
+        },
+        {
+          "id": "uygur-2023-konya",
+          "title": "Sustainable Groundwater Management in Konya Closed Basin in Turkey: Participatory System Dynamics Approach",
+          "year": 2023,
+          "venue": "International System Dynamics Conference",
+          "sourceType": "conference record",
+          "method": "Participatory system dynamics",
+          "evidence": "Official proceedings abstract and extended abstract",
+          "sourceUrl": "https://proceedings.systemdynamics.org/2023/abstracts/1241.html",
+          "paperUrl": "https://proceedings.systemdynamics.org/2023/papers/T1241.pdf",
+          "authors": [
+            {
+              "name": "Izel Uygur"
+            }
+          ]
+        },
+        {
+          "id": "bal-2026-konya",
+          "title": "Assessing the trade-offs between agriculture and ecosystem services in conjunctive irrigation: A case study in the Konya Closed Basin, Türkiye",
+          "year": 2026,
+          "venue": "International System Dynamics Conference",
+          "sourceType": "conference record",
+          "method": "Quantitative system dynamics",
+          "evidence": "Official proceedings abstract",
+          "sourceUrl": "https://proceedings.systemdynamics.org/2026/abstracts/1417.html",
+          "authors": [
+            {
+              "name": "Elif Bal"
+            },
+            {
+              "name": "Ali Saysel"
+            },
+            {
+              "name": "İrem Daloğlu Çetinkaya"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tsitsa-river-catchment",
+      "name": "Tsitsa River Catchment",
+      "systemType": "catchment",
+      "countries": [
+        "South Africa"
+      ],
+      "latitude": -31.0,
+      "longitude": 28.5,
+      "hydrobasinId": "1030012600",
+      "geographyNote": "Named in the study title; representative level-3 context.",
+      "studies": [
+        {
+          "id": "mccarthy-2022-tsitsa",
+          "title": "Systemic analysis of the management of Invasive Alien Plants in the Tsitsa River catchment",
+          "year": 2022,
+          "venue": "International System Dynamics Conference",
+          "sourceType": "conference record",
+          "method": "Systems thinking / systemic analysis",
+          "evidence": "Official proceedings abstract and supporting material",
+          "sourceUrl": "https://proceedings.systemdynamics.org/2022/abstracts/1275.html",
+          "authors": [
+            {
+              "name": "Megan McCarthy"
+            },
+            {
+              "name": "Jai Clifford-Holmes"
+            },
+            {
+              "name": "Josephine Kaviti Musango"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lielupe-river-basin",
+      "name": "Lielupe River Basin",
+      "systemType": "transboundary river basin",
+      "countries": [
+        "Latvia",
+        "Lithuania"
+      ],
+      "latitude": 56.5,
+      "longitude": 24.2,
+      "hydrobasinId": "2030026030",
+      "geographyNote": "Named in the study title; representative level-3 unit within the transboundary basin.",
+      "studies": [
+        {
+          "id": "amorocho-daza-2024-lielupe",
+          "title": "Using System Dynamics participatory modelling to support international river basin policy discussions: The case of the Lielupe",
+          "year": 2024,
+          "venue": "International System Dynamics Conference",
+          "sourceType": "conference record",
+          "method": "Participatory system dynamics",
+          "evidence": "Official proceedings abstract and paper",
+          "sourceUrl": "https://proceedings.systemdynamics.org/2024/abstracts/1302.html",
+          "paperUrl": "https://proceedings.systemdynamics.org/2024/papers/P1302.pdf",
+          "authors": [
+            {
+              "name": "Henry Amorocho-Daza"
+            },
+            {
+              "name": "Ingrīda Brēmere"
+            },
+            {
+              "name": "Daina Indriksone"
+            },
+            {
+              "name": "Pieter van der Zaag"
+            },
+            {
+              "name": "Jill Slinger"
+            },
+            {
+              "name": "Janez Sušnik"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "potomac-river-watershed",
+      "name": "Potomac River Watershed",
+      "systemType": "river basin",
+      "countries": [
+        "United States"
+      ],
+      "latitude": 39.0,
+      "longitude": -78.0,
+      "hydrobasinId": "7030038340",
+      "geographyNote": "Named in the study title and abstract; representative level-3 basin context.",
+      "studies": [
+        {
+          "id": "tadesse-2024-potomac",
+          "title": "Impact of agriculture on nutrient pollution of the Potomac River: A case of animal farming in three counties",
+          "year": 2024,
+          "venue": "International System Dynamics Conference",
+          "sourceType": "conference record",
+          "method": "Quantitative system dynamics",
+          "evidence": "Official proceedings abstract, paper, and author profile",
+          "sourceUrl": "https://proceedings.systemdynamics.org/2024/abstracts/1066.html",
+          "paperUrl": "https://proceedings.systemdynamics.org/2024/papers/O1066.pdf",
+          "authors": [
+            {
+              "name": "Aklilu Tilahun Tadesse",
+              "profileUrl": "https://www.uib.no/en/persons/Aklilu.Tilahun.Tadesse"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inkomati-usuthu-wma",
+      "name": "Inkomati–Usuthu Water Management Area",
+      "systemType": "transboundary basin / water management area",
+      "countries": [
+        "South Africa",
+        "Eswatini",
+        "Mozambique"
+      ],
+      "latitude": -25.5,
+      "longitude": 31.5,
+      "hydrobasinId": "1030012600",
+      "geographyNote": "Named in both records; representative level-3 unit only.",
+      "studies": [
+        {
+          "id": "he-2026-inkomati",
+          "title": "Participatory System Dynamics Modelling of the Water–Energy–Food–Health Nexus in the Inkomati–Usuthu Basin, South Africa",
+          "year": 2026,
+          "venue": "International System Dynamics Conference",
+          "sourceType": "conference record",
+          "method": "Participatory system dynamics",
+          "evidence": "Official proceedings abstract",
+          "sourceUrl": "https://proceedings.systemdynamics.org/2026/abstracts/1204.html",
+          "authors": [
+            {
+              "name": "Yuxiao He"
+            },
+            {
+              "name": "Janez Sušnik"
+            }
+          ]
+        },
+        {
+          "id": "susnik-2026-inkomati",
+          "title": "Assessing WEFE nexus policies under uncertainty in the Inkomati-Usuthu Water Management Area, South Africa, and the role of machine learning",
+          "year": 2026,
+          "venue": "International System Dynamics Conference",
+          "sourceType": "conference record",
+          "method": "System dynamics and machine learning",
+          "evidence": "Official proceedings abstract",
+          "sourceUrl": "https://proceedings.systemdynamics.org/2026/abstracts/1041.html",
+          "authors": [
+            {
+              "name": "Janez Sušnik"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aksu-tarim-basin",
+      "name": "Aksu–Tarim Basin",
+      "systemType": "glacier-fed river basin",
+      "countries": [
+        "China",
+        "Kyrgyzstan"
+      ],
+      "latitude": 41.2,
+      "longitude": 80.0,
+      "hydrobasinId": "4030050210",
+      "geographyNote": "Named in the study title; representative HydroBASINS level-3 context.",
+      "studies": [
+        {
+          "id": "tang-2026-aksu-tarim",
+          "title": "When Abundance Turns to Scarcity: Systemic Vulnerability and Water Governance in the Glacier-Fed Aksu–Tarim Basin, NW China",
+          "year": 2026,
+          "venue": "International System Dynamics Conference",
+          "sourceType": "conference record",
+          "method": "Systems thinking / systemic vulnerability",
+          "evidence": "Official proceedings abstract",
+          "sourceUrl": "https://proceedings.systemdynamics.org/2026/abstracts/1530.html",
+          "authors": [
+            {
+              "name": "Chen Tang"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mazarron-aguilas",
+      "name": "Mazarrón–Águilas Irrigated Landscapes",
+      "systemType": "coastal groundwater-dependent landscape",
+      "countries": [
+        "Spain"
+      ],
+      "latitude": 37.55,
+      "longitude": -1.45,
+      "hydrobasinId": "2030016230",
+      "geographyNote": "The article names two irrigated landscapes; the highlighted unit is surface-basin context, not an aquifer boundary.",
+      "studies": [
+        {
+          "id": "martinez-fernandez-2004-mazarron",
+          "title": "The dynamics of water scarcity on irrigated landscapes: Mazarrón and Aguilas in south-eastern Spain",
+          "year": 2004,
+          "venue": "System Dynamics Review",
+          "sourceType": "peer-reviewed journal",
+          "method": "Quantitative system dynamics",
+          "evidence": "Peer-reviewed article metadata verified",
+          "sourceUrl": "https://doi.org/10.1002/sdr.290",
+          "authors": [
+            {
+              "name": "Julia Martínez Fernández"
+            },
+            {
+              "name": "Miguel Angel Esteve Selma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "northwest-vermont-aquifer",
+      "name": "Northwest Vermont Fractured-Bedrock Aquifer",
+      "systemType": "aquifer",
+      "countries": [
+        "United States"
+      ],
+      "latitude": 44.7,
+      "longitude": -73.0,
+      "hydrobasinId": "7030034520",
+      "geographyNote": "The article identifies an upland fractured-bedrock aquifer in northwest Vermont. The surface-basin polygon is contextual only.",
+      "studies": [
+        {
+          "id": "abbott-1999-vermont-aquifer",
+          "title": "Modeling groundwater recharge and flow in an upland fractured bedrock aquifer",
+          "year": 1999,
+          "venue": "System Dynamics Review",
+          "sourceType": "peer-reviewed journal",
+          "method": "Quantitative system dynamics",
+          "evidence": "Peer-reviewed article metadata and geography verified",
+          "sourceUrl": "https://doi.org/10.1002/(SICI)1099-1727(199922)15:2%3C163::AID-SDR165%3E3.0.CO;2-N",
+          "authors": [
+            {
+              "name": "Michael D. Abbott"
+            },
+            {
+              "name": "Rolfe S. Stanley"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "merk-river-sirik",
+      "name": "Merk River watershed, Sirik",
+      "systemType": "watershed / regional study context",
+      "countries": [
+        "Iran"
+      ],
+      "latitude": 26.5417,
+      "longitude": 57.4167,
+      "hydrobasinId": "2030071190",
+      "geographyNote": "Midpoint of the paper’s reported Sirik regional bounds (57°04′–46′E and 26°22′–43′N); approximate regional marker, not the Merk watershed centroid or a measured point. HydroBASINS level 3 is the unique enclosing polygon in the atlas’s simplified GIS layer, not the publication’s boundary.",
+      "geographySourceUrl": "https://www.mdpi.com/2073-4441/6/8/2300",
+      "coordinateMeaning": "representative study-area point; independent contextual polygon",
+      "studies": [
+        {
+          "id": "niazi-2014-merk-recharge",
+          "title": "A System Dynamics Model to Conserve Arid Region Water Resources through Aquifer Storage and Recovery in Conjunction with a Dam",
+          "year": 2014,
+          "venue": "Water 6(8), 2300–2321",
+          "sourceType": "peer-reviewed journal",
+          "method": "Quantitative spatial system dynamics (Vensim)",
+          "methodFamily": "direct-sd",
+          "evidence": "Published model connects reservoir storage, groundwater cells and recharge interventions. An author correction clarifies recharge terminology.",
+          "sourceUrl": "https://doi.org/10.3390/w6082300",
+          "authors": [
+            {
+              "name": "Amir Niazi"
+            },
+            {
+              "name": "Shiv O. Prasher"
+            },
+            {
+              "name": "Jan Franklin Adamowski",
+              "profileUrl": "https://www.mcgill.ca/bioeng/adamowski-jan-franklin",
+              "asPublished": "Jan Adamowski"
+            },
+            {
+              "name": "Tom Gleeson"
+            }
+          ],
+          "studyArea": "Merk River watershed, Sirik, Iran",
+          "geographyStatus": "representative named study-area point mapped; model extent not verified",
+          "correctionUrl": "https://doi.org/10.3390/w6123957"
+        }
+      ]
+    },
+    {
+      "id": "osan-river-watershed",
+      "name": "Osan River watershed",
+      "systemType": "river watershed",
+      "countries": [
+        "South Korea"
+      ],
+      "latitude": 37.1668056,
+      "longitude": 127.0926389,
+      "hydrobasinId": "4030003020",
+      "geographyNote": "Midpoint of the published watershed bounding coordinates 37°05′56″–37°14′05″N, 127°01′29″–127°09′38″E; approximate context, not the exact watershed centroid. HydroBASINS level 3 is the unique enclosing polygon in the atlas’s simplified GIS layer, not the publication’s boundary.",
+      "geographySourceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S0378377416301032",
+      "coordinateMeaning": "representative study-area point; independent contextual polygon",
+      "studies": [
+        {
+          "id": "jeong-2016-osan-reuse",
+          "title": "A system dynamics based socio-hydrological model for agricultural wastewater reuse at the watershed scale",
+          "year": 2016,
+          "venue": "Agricultural Water Management 171, 89–107",
+          "sourceType": "peer-reviewed journal",
+          "method": "Quantitative system dynamics / sociohydrology",
+          "methodFamily": "direct-sd",
+          "evidence": "Water-reuse, urban growth, irrigation and investment feedbacks; hydrological behavior compared with SWAT and groundwater observations.",
+          "sourceUrl": "https://doi.org/10.1016/j.agwat.2016.03.019",
+          "authors": [
+            {
+              "name": "Hanseok Jeong"
+            },
+            {
+              "name": "Jan Franklin Adamowski",
+              "profileUrl": "https://www.mcgill.ca/bioeng/adamowski-jan-franklin",
+              "asPublished": "Jan Adamowski"
+            }
+          ],
+          "studyArea": "Osan River watershed, South Korea",
+          "geographyStatus": "representative named study-area point mapped; model extent not verified"
+        }
+      ]
+    },
+    {
+      "id": "rechna-doab",
+      "name": "Rechna Doab (Haveli study region)",
+      "systemType": "irrigated plain / shared research region",
+      "countries": [
+        "Pakistan"
+      ],
+      "latitude": 30.8333333,
+      "longitude": 72.025,
+      "hydrobasinId": "4030033640",
+      "geographyNote": "Midpoint of the reported Haveli study bounds 30°32′–31°08′N, 71°49′–72°14′E. The four studies share this representative regional marker; their exact model boundaries may differ. See the 2024 Local storylines paper for corroborating bounds. HydroBASINS level 3 is the unique enclosing polygon in the atlas’s simplified GIS layer, not the publication’s boundary.",
+      "geographySourceUrl": "https://www.sciencedirect.com/science/article/pii/S0022169417301877",
+      "coordinateMeaning": "representative study-area point; independent contextual polygon",
+      "studies": [
+        {
+          "id": "inam-2017-rechna-coupling",
+          "title": "Coupling of a distributed stakeholder-built system dynamics socio-economic model with SAHYSMOD for sustainable soil salinity management. Part 2: Model coupling and application",
+          "year": 2017,
+          "venue": "Journal of Hydrology 551, 278–299",
+          "sourceType": "peer-reviewed journal",
+          "method": "Coupled quantitative system dynamics and SAHYSMOD",
+          "methodFamily": "direct-sd",
+          "evidence": "Stakeholder-built socioeconomic SD and physical salinity model compare irrigation, drainage, canal lining and groundwater policies.",
+          "sourceUrl": "https://doi.org/10.1016/j.jhydrol.2017.03.040",
+          "authors": [
+            {
+              "name": "Azhar Inam"
+            },
+            {
+              "name": "Jan Franklin Adamowski",
+              "profileUrl": "https://www.mcgill.ca/bioeng/adamowski-jan-franklin",
+              "asPublished": "Jan Adamowski"
+            },
+            {
+              "name": "Shiv Prasher"
+            },
+            {
+              "name": "Johannes Halbe"
+            },
+            {
+              "name": "Julien Malard"
+            },
+            {
+              "name": "Raffaele Albano"
+            }
+          ],
+          "studyArea": "Haveli region, Rechna Doab, Pakistan",
+          "geographyStatus": "representative named study-area point mapped; model extent not verified"
+        },
+        {
+          "id": "alizadeh-2023-rechna-testing",
+          "title": "Development of a behaviour pattern-based testing approach for coupled socioeconomic and environmental models",
+          "year": 2023,
+          "venue": "Journal of Environmental Management 347, 119088",
+          "sourceType": "peer-reviewed journal",
+          "method": "Coupled system dynamics / physical modeling and behavior-pattern testing",
+          "methodFamily": "direct-sd",
+          "evidence": "Behavior-pattern tests, sensitivity and calibration examine trends rather than relying on point-fit errors alone.",
+          "sourceUrl": "https://doi.org/10.1016/j.jenvman.2023.119088",
+          "authors": [
+            {
+              "name": "Mohammad Reza Alizadeh"
+            },
+            {
+              "name": "Xingyu Peng"
+            },
+            {
+              "name": "Jan Franklin Adamowski",
+              "profileUrl": "https://www.mcgill.ca/bioeng/adamowski-jan-franklin",
+              "asPublished": "Jan Adamowski"
+            },
+            {
+              "name": "Raffaele Albano"
+            },
+            {
+              "name": "Bogdan Ozga-Zielinski"
+            },
+            {
+              "name": "Azhar Inam"
+            }
+          ],
+          "studyArea": "Rechna Doab, Pakistan",
+          "geographyStatus": "representative named study-area point mapped; model extent not verified"
+        },
+        {
+          "id": "alizadeh-2024-rechna-storylines",
+          "title": "Scenario analysis of local storylines to represent uncertainty in complex human-water systems",
+          "year": 2024,
+          "venue": "Journal of Hydrology 635, 131186",
+          "sourceType": "peer-reviewed journal",
+          "method": "Integrated dynamic modeling / participatory storylines",
+          "methodFamily": "coupled-systems",
+          "evidence": "Local socioeconomic storylines, fuzzy uncertainty and scenario discovery examine alternative climate and development futures.",
+          "sourceUrl": "https://doi.org/10.1016/j.jhydrol.2024.131186",
+          "authors": [
+            {
+              "name": "Mohammad Reza Alizadeh"
+            },
+            {
+              "name": "Jan Franklin Adamowski",
+              "profileUrl": "https://www.mcgill.ca/bioeng/adamowski-jan-franklin",
+              "asPublished": "Jan Adamowski"
+            },
+            {
+              "name": "Azhar Inam"
+            }
+          ],
+          "studyArea": "Rechna Doab, Pakistan",
+          "geographyStatus": "representative named study-area point mapped; model extent not verified"
+        },
+        {
+          "id": "alizadeh-2026-rechna-resilience",
+          "title": "Resilient-robust policy design for coupled human-water systems",
+          "year": 2026,
+          "venue": "Advances in Water Resources 211, 105254",
+          "sourceType": "peer-reviewed journal",
+          "method": "Coupled human–water modeling / multiobjective robust policy design",
+          "methodFamily": "coupled-systems",
+          "evidence": "Scenario-specific multiobjective resilience design and cross-scenario robustness evaluate policy performance across socioeconomic futures and shocks.",
+          "sourceUrl": "https://doi.org/10.1016/j.advwatres.2026.105254",
+          "authors": [
+            {
+              "name": "M. Reza Alizadeh"
+            },
+            {
+              "name": "Jan Franklin Adamowski",
+              "profileUrl": "https://www.mcgill.ca/bioeng/adamowski-jan-franklin",
+              "asPublished": "Jan Adamowski"
+            },
+            {
+              "name": "Mojtaba Sadegh"
+            },
+            {
+              "name": "Amir AghaKouchak",
+              "profileUrl": "https://engineering.uci.edu/directory/aghakouchak_amir.php"
+            },
+            {
+              "name": "Kaveh Madani",
+              "profileUrl": "https://unu.edu/inweh/about/expert/kaveh-madani"
+            },
+            {
+              "name": "Manzoor Qadir"
+            },
+            {
+              "name": "Francesco S. R. Pausata"
+            }
+          ],
+          "studyArea": "Rechna Doab, Pakistan",
+          "geographyStatus": "representative named study-area point mapped; model extent not verified"
+        }
+      ]
+    },
+    {
+      "id": "du-chene-watershed",
+      "name": "du Chêne watershed",
+      "systemType": "river watershed",
+      "countries": [
+        "Canada"
+      ],
+      "latitude": 46.57472,
+      "longitude": -71.99861,
+      "hydrobasinId": "7030034520",
+      "geographyNote": "Official named river point at Leclercville from Québec place-name registry; the study identifies this watershed. Point is not a watershed centroid. HydroBASINS level 3 is the unique enclosing polygon in the atlas’s simplified GIS layer, not the publication’s boundary.",
+      "geographySourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=12944&v=imprimable",
+      "coordinateMeaning": "representative study-area point; independent contextual polygon",
+      "studies": [
+        {
+          "id": "halbe-2018-duchene-pmb",
+          "title": "A methodological framework to support the initiation, design and institutionalization of participatory modeling processes in water resources management",
+          "year": 2018,
+          "venue": "Journal of Hydrology 556, 701–716",
+          "sourceType": "peer-reviewed journal",
+          "method": "Participatory conceptual modeling",
+          "methodFamily": "participatory",
+          "evidence": "Methodological framework for stakeholder framing, collaborative model building and institutionalization; not a standalone quantitative SD simulation.",
+          "sourceUrl": "https://doi.org/10.1016/j.jhydrol.2017.09.024",
+          "authors": [
+            {
+              "name": "Johannes Halbe"
+            },
+            {
+              "name": "Claudia Pahl-Wostl"
+            },
+            {
+              "name": "Jan Franklin Adamowski",
+              "profileUrl": "https://www.mcgill.ca/bioeng/adamowski-jan-franklin",
+              "asPublished": "Jan Adamowski"
+            }
+          ],
+          "studyArea": "du Chêne watershed, Québec, Canada",
+          "geographyStatus": "representative named study-area point mapped; model extent not verified"
+        }
+      ]
+    },
+    {
+      "id": "usa-river-catchment-tanzania",
+      "name": "Usa River catchment",
+      "systemType": "river catchment",
+      "countries": [
+        "Tanzania"
+      ],
+      "latitude": -3.4,
+      "longitude": 36.8583333,
+      "hydrobasinId": "1030008110",
+      "geographyNote": "Midpoint of broader published named-catchment bounds 36°45′–58′E, 3°15′–33′S. Broader delineation (320 km²) differs from the Harms 240 km² SWAT+ model; exact model boundary not verified. HydroBASINS level 3 is the unique enclosing polygon in the atlas’s simplified GIS layer, not the publication’s boundary.",
+      "geographySourceUrl": "https://onlinelibrary.wiley.com/doi/full/10.1155/2020/7065238",
+      "coordinateMeaning": "representative study-area point; independent contextual polygon",
+      "studies": [
+        {
+          "id": "harms-2023-usa-tinamit",
+          "title": "Dynamically coupling system dynamics and SWAT+ models using Tinamït: application of modular tools for coupled human–water system models",
+          "year": 2023,
+          "venue": "Hydrology and Earth System Sciences 27, 1683–1693",
+          "sourceType": "peer-reviewed journal",
+          "method": "Hybrid quantitative system dynamics and SWAT+ (Tinamït)",
+          "methodFamily": "direct-sd",
+          "evidence": "Python-based modular coupling of human–water models with illustrative fertilizer-policy experiments.",
+          "sourceUrl": "https://doi.org/10.5194/hess-27-1683-2023",
+          "authors": [
+            {
+              "name": "Joel Z. Harms"
+            },
+            {
+              "name": "Julien J. Malard-Adam"
+            },
+            {
+              "name": "Jan Franklin Adamowski",
+              "profileUrl": "https://www.mcgill.ca/bioeng/adamowski-jan-franklin",
+              "asPublished": "Jan F. Adamowski"
+            },
+            {
+              "name": "Ashutosh Sharma"
+            },
+            {
+              "name": "Albert Nkwasa"
+            }
+          ],
+          "studyArea": "Usa River catchment, Tanzania",
+          "geographyStatus": "representative named study-area point mapped; model extent not verified"
+        }
+      ]
+    },
+    {
+      "id": "zayandeh-rud",
+      "name": "Zayandeh-Rud River Basin",
+      "systemType": "river basin",
+      "countries": [
+        "Iran"
+      ],
+      "latitude": 32.441667,
+      "longitude": 51.9,
+      "hydrobasinId": "2030085570",
+      "geographyNote": "Representative midpoint of separately published basin bounds 50°24′–53°24′E, 31°11′–33°42′N; not a basin centroid. Both papers explicitly name this river basin. HydroBASINS level 3 is the unique enclosing polygon in the atlas’s simplified GIS layer, not the publication’s boundary.",
+      "geographySourceUrl": "https://www.sciencedirect.com/science/article/pii/S1570644321000101",
+      "coordinateMeaning": "representative study-area point; independent contextual polygon",
+      "studies": [
+        {
+          "id": "madani-2009-zayandeh-rud",
+          "title": "System Dynamics Analysis for Managing Iran’s Zayandeh-Rud River Basin",
+          "year": 2009,
+          "venue": "Water Resources Management 23, 2163–2187",
+          "sourceType": "peer-reviewed journal",
+          "method": "Quantitative system dynamics",
+          "methodFamily": "direct-sd",
+          "evidence": "Causal-loop and stock-flow policy scenarios examine diversion, demand and groundwater management.",
+          "sourceUrl": "https://doi.org/10.1007/s11269-008-9376-z",
+          "authors": [
+            {
+              "name": "Kaveh Madani",
+              "profileUrl": "https://unu.edu/inweh/about/expert/kaveh-madani"
+            },
+            {
+              "name": "Miguel A. Mariño"
+            }
+          ],
+          "studyArea": "Zayandeh-Rud River Basin, Iran",
+          "geographyStatus": "representative named study-area point mapped; model extent not verified"
+        },
+        {
+          "id": "gohari-2013-water-transfer",
+          "title": "Water transfer as a solution to water shortage: A fix that can Backfire",
+          "year": 2013,
+          "venue": "Journal of Hydrology 491, 23–39",
+          "sourceType": "peer-reviewed journal",
+          "method": "Quantitative system dynamics",
+          "methodFamily": "direct-sd",
+          "evidence": "Case-study simulations examine long-run feedback and unintended consequences of new water supply.",
+          "sourceUrl": "https://doi.org/10.1016/j.jhydrol.2013.03.021",
+          "authors": [
+            {
+              "name": "Alireza Gohari"
+            },
+            {
+              "name": "Saeid Eslamian"
+            },
+            {
+              "name": "Ali Mirchi"
+            },
+            {
+              "name": "Jahangir Abedi-Koupaei"
+            },
+            {
+              "name": "Alireza Massah Bavani"
+            },
+            {
+              "name": "Kaveh Madani",
+              "profileUrl": "https://unu.edu/inweh/about/expert/kaveh-madani"
+            }
+          ],
+          "studyArea": "Zayandeh-Rud River Basin, Iran",
+          "geographyStatus": "representative named study-area point mapped; model extent not verified"
+        }
+      ]
+    },
+    {
+      "id": "lower-rio-grande-dona-ana",
+      "name": "Lower Rio Grande (Doña Ana County)",
+      "systemType": "river planning region",
+      "countries": [
+        "United States"
+      ],
+      "latitude": 32.221111,
+      "longitude": -106.788611,
+      "hydrobasinId": "7030049270",
+      "geographyNote": "USGS point on Rio Grande below Mesilla Dam near Santo Tomas, in the paper’s named planning region. Illustrative river location, not the exact study sampling site or region centroid. HydroBASINS level 3 is the unique enclosing polygon in the atlas’s simplified GIS layer, not the publication’s boundary.",
+      "geographySourceUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-321317106471510/",
+      "coordinateMeaning": "representative study-area point; independent contextual polygon",
+      "studies": [
+        {
+          "id": "bai-2021-rio-grande-irrigation",
+          "title": "System Dynamics Modeling for Evaluating Regional Hydrologic and Economic Effects of Irrigation Efficiency Policy",
+          "year": 2021,
+          "venue": "Hydrology 8(2), 61",
+          "sourceType": "peer-reviewed journal",
+          "method": "Quantitative system dynamics",
+          "methodFamily": "direct-sd",
+          "evidence": "Coupled irrigation, water, land, capital and population dynamics examine climate scenarios and efficiency-policy tradeoffs.",
+          "sourceUrl": "https://doi.org/10.3390/hydrology8020061",
+          "authors": [
+            {
+              "name": "Yining Bai"
+            },
+            {
+              "name": "Saeed P. Langarudi",
+              "profileUrl": "https://www4.uib.no/en/find-employees/saeed.langarudi"
+            },
+            {
+              "name": "Alexander G. Fernald"
+            }
+          ],
+          "studyArea": "Lower Rio Grande, Doña Ana County, New Mexico, United States",
+          "geographyStatus": "representative named study-area point mapped; model extent not verified"
+        }
+      ]
+    },
+    {
+      "id": "mesilla-conejos-medanos",
+      "name": "Mesilla Basin / Conejos-Médanos aquifer",
+      "systemType": "transboundary aquifer study region",
+      "countries": [
+        "United States",
+        "Mexico"
+      ],
+      "latitude": 31.798889,
+      "longitude": -106.555,
+      "hydrobasinId": "7030049270",
+      "geographyNote": "USGS named river-context point at Sunland Park, one of the paper’s four study communities; not a groundwater well or aquifer centroid. IGRAC 2025 N014 contains this context point. HydroBASINS level 3 is the unique enclosing polygon in the atlas’s simplified GIS layer, not the publication’s boundary.",
+      "geographySourceUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-314756106331610/",
+      "coordinateMeaning": "representative study-area point; independent contextual polygon",
+      "studies": [
+        {
+          "id": "atkins-2021-mesilla-aquifer",
+          "title": "Modeling as a Tool for Transboundary Aquifer Assessment Prioritization",
+          "year": 2021,
+          "venue": "Water 13(19), 2685",
+          "sourceType": "peer-reviewed journal",
+          "method": "Quantitative system dynamics",
+          "methodFamily": "direct-sd",
+          "evidence": "Water demand, inland desalination, observation and reporting delays inform aquifer assessment and policy response. Existing IGRAC legacy link is kept separate.",
+          "sourceUrl": "https://doi.org/10.3390/w13192685",
+          "authors": [
+            {
+              "name": "Ashley E. P. Atkins"
+            },
+            {
+              "name": "Saeed P. Langarudi",
+              "profileUrl": "https://www4.uib.no/en/find-employees/saeed.langarudi"
+            },
+            {
+              "name": "Alexander G. Fernald"
+            }
+          ],
+          "studyArea": "Part of Mesilla Basin/Conejos-Médanos aquifer, United States and Mexico",
+          "geographyStatus": "representative named study-area point mapped; model extent not verified"
+        }
+      ],
+      "aquiferCode": "N014"
+    },
+    {
+      "id": "nose-creek-watershed",
+      "name": "Nose Creek watershed",
+      "systemType": "watershed",
+      "countries": [
+        "Canada"
+      ],
+      "latitude": 51.2825,
+      "longitude": -114.120556,
+      "hydrobasinId": "7030022240",
+      "geographyNote": "Representative published Nose Creek location (51°16′57″N, 114°7′14″W), not a measured point in the Ameli study. Adjacent physical hydrology, not SD. HydroBASINS level 3 is the unique enclosing polygon in the atlas’s simplified GIS layer, not the publication’s boundary.",
+      "geographySourceUrl": "https://ppjv.org/assets/docs/resources/Waz_and_Creed_2017.pdf#page=2",
+      "coordinateMeaning": "representative study-area point; independent contextual polygon",
+      "studies": [
+        {
+          "id": "ameli-2019-wetland-location",
+          "title": "Does Wetland Location Matter When Managing Wetlands for Watershed-Scale Flood and Drought Resilience?",
+          "year": 2019,
+          "venue": "Journal of the American Water Resources Association 55(3), 529–542",
+          "sourceType": "peer-reviewed journal",
+          "method": "Distributed physical hydrological modeling",
+          "methodFamily": "adjacent",
+          "evidence": "Physically based surface/subsurface model investigates wetland position and peak-flow/baseflow effects.",
+          "sourceUrl": "https://doi.org/10.1111/1752-1688.12737",
+          "authors": [
+            {
+              "name": "Ali A. Ameli",
+              "profileUrl": "https://www.eoas.ubc.ca/people/aliameli"
+            },
+            {
+              "name": "Irena F. Creed"
+            }
+          ],
+          "studyArea": "Nose Creek watershed, Canadian Prairie Pothole Region",
+          "geographyStatus": "representative named study-area point mapped; model extent not verified"
+        }
+      ]
+    },
+    {
+      "id": "shellmouth-reservoir",
+      "name": "Shellmouth Reservoir, Assiniboine River",
+      "systemType": "reservoir",
+      "countries": [
+        "Canada"
+      ],
+      "latitude": 50.963889,
+      "longitude": -101.418611,
+      "hydrobasinId": "7030022240",
+      "geographyNote": "Official NRCan named dam/reservoir representative location. The study examines reservoir operating rules; point is not the reservoir extent. HydroBASINS level 3 is the unique enclosing polygon in the atlas’s simplified GIS layer, not the publication’s boundary.",
+      "geographySourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=GAYZF",
+      "coordinateMeaning": "representative study-area point; independent contextual polygon",
+      "studies": [
+        {
+          "id": "ahmad-2000-shellmouth-reservoir",
+          "title": "System Dynamics Modeling of Reservoir Operations for Flood Management",
+          "year": 2000,
+          "venue": "Journal of Computing in Civil Engineering 14(3), 190–198",
+          "sourceType": "peer-reviewed journal",
+          "method": "Quantitative system dynamics",
+          "methodFamily": "direct-sd",
+          "evidence": "Reservoir and release policy scenarios compare flood operation strategies and sensitivity to starting storage and controls.",
+          "sourceUrl": "https://doi.org/10.1061/(ASCE)0887-3801(2000)14:3(190)",
+          "authors": [
+            {
+              "name": "Sajjad Ahmad"
+            },
+            {
+              "name": "Slobodan P. Simonović",
+              "profileUrl": "https://www.eng.uwo.ca/civil/faculty/simonovic_s/index.html",
+              "asPublished": "Slobodan P. Simonovic"
+            }
+          ],
+          "studyArea": "Shellmouth Reservoir, Assiniboine River, Canada",
+          "geographyStatus": "representative named study-area point mapped; model extent not verified"
+        }
+      ]
+    },
+    {
+      "id": "brazos-river-monitoring",
+      "name": "Brazos River monitoring-network case",
+      "systemType": "river case study",
+      "countries": [
+        "United States"
+      ],
+      "latitude": 31.53600056,
+      "longitude": -97.0733325,
+      "hydrobasinId": "7030047840",
+      "geographyNote": "Representative USGS Brazos River gauge at Waco (NAD83); the 2021 paper uses 12 Brazos gauges as an illustrative case. This marker does not assert that this particular station was among the selected gauges. Adjacent hydrology, not SD. HydroBASINS level 3 is the unique enclosing polygon in the atlas’s simplified GIS layer, not the publication’s boundary.",
+      "geographySourceUrl": "https://waterqualitydata.epa.gov/provider/NWIS/USGS-TX/USGS-08096500/",
+      "coordinateMeaning": "representative study-area point; independent contextual polygon",
+      "studies": [
+        {
+          "id": "foroozand-2021-monitoring",
+          "title": "Objective functions for information-theoretical monitoring network design: what is ‘optimal’?",
+          "year": 2021,
+          "venue": "Hydrology and Earth System Sciences 25, 831–850",
+          "sourceType": "peer-reviewed journal",
+          "method": "Information theory / hydrological monitoring design",
+          "methodFamily": "adjacent",
+          "evidence": "The paper compares information-theoretic sensor placement objectives using 12 USGS Brazos River gauges; adjacent hydrological methodology, not SD.",
+          "sourceUrl": "https://doi.org/10.5194/hess-25-831-2021",
+          "authors": [
+            {
+              "name": "Hossein Foroozand"
+            },
+            {
+              "name": "Steven Weijs",
+              "profileUrl": "https://www.grad.ubc.ca/researcher/14108-weijs",
+              "asPublished": "Steven V. Weijs"
+            }
+          ],
+          "studyArea": "Brazos River, Texas, United States (illustrative monitoring-network case)",
+          "geographyStatus": "representative named study-area point mapped; model extent not verified"
+        }
+      ]
+    }
+  ],
+  "nonSpatialStudies": [
+    {
+      "id": "rajah-2023-transboundary-groundwater",
+      "title": "Advancing cross-disciplinary research on transboundary groundwater systems through group model building",
+      "year": 2023,
+      "venue": "International System Dynamics Conference",
+      "sourceType": "conference record",
+      "method": "Participatory system dynamics",
+      "evidence": "Official proceedings abstract; global methodological scope, so no basin is assigned",
+      "sourceUrl": "https://proceedings.systemdynamics.org/2023/abstracts/1175.html",
+      "authors": [
+        {
+          "name": "Jefferson K. Rajah"
+        },
+        {
+          "name": "Ashley Atkins"
+        },
+        {
+          "name": "Christine Tang",
+          "profileUrl": "https://nmwrri.nmsu.edu/about-us/about-us.html"
+        },
+        {
+          "name": "Saeed Langarudi"
+        }
+      ]
+    },
+    {
+      "id": "kwakkel-2012-coastal-aquifer",
+      "title": "A System Dynamics Model-Based Exploratory Analysis of Salt Water Intrusion in Coastal Aquifers",
+      "year": 2012,
+      "venue": "International System Dynamics Conference",
+      "sourceType": "conference record",
+      "method": "System dynamics and exploratory modeling",
+      "evidence": "Official proceedings paper; generic coastal-region model, so no basin is assigned",
+      "sourceUrl": "https://proceedings.systemdynamics.org/2012/proceed/papers/P1324.pdf",
+      "authors": [
+        {
+          "name": "Jan H. Kwakkel"
+        },
+        {
+          "name": "Jill S. Slinger"
+        }
+      ]
+    },
+    {
+      "id": "kovacek-2025-bcub",
+      "title": "BCUB – a large-sample ungauged basin attribute dataset for British Columbia, Canada",
+      "year": 2025,
+      "venue": "Earth System Science Data 17, 259–275",
+      "sourceType": "peer-reviewed journal",
+      "method": "Hydrological data and basin attributes",
+      "methodFamily": "adjacent",
+      "evidence": "Large-sample basin attributes support catchment modeling, calibration and monitoring; no single basin is assigned and this is not an SD simulation.",
+      "sourceUrl": "https://doi.org/10.5194/essd-17-259-2025",
+      "authors": [
+        {
+          "name": "Daniel Kovacek"
+        },
+        {
+          "name": "Steven Weijs",
+          "profileUrl": "https://www.grad.ubc.ca/researcher/14108-weijs"
+        }
+      ],
+      "studyArea": "British Columbia, Canada (regional multi-catchment dataset)",
+      "geographyStatus": "named study area; no basin polygon assigned"
+    },
+    {
+      "id": "li-2023-groundwater-lowflow",
+      "title": "Upland Hillslope Groundwater Subsidy Affects Low-Flow Storage–Discharge Relationship",
+      "year": 2023,
+      "venue": "Water Resources Research 59, e2022WR034155",
+      "sourceType": "peer-reviewed journal",
+      "method": "Hydrological storage–discharge analysis",
+      "methodFamily": "adjacent",
+      "evidence": "Empirical and conceptual hydrological analysis examines storage–discharge sensitivity and groundwater contributions to low flow.",
+      "sourceUrl": "https://doi.org/10.1029/2022WR034155",
+      "authors": [
+        {
+          "name": "Hongyi Li"
+        },
+        {
+          "name": "Ali A. Ameli",
+          "profileUrl": "https://www.eoas.ubc.ca/people/aliameli"
+        }
+      ],
+      "studyArea": "Cross-site hydrological synthesis; no single basin assigned",
+      "geographyStatus": "named study area; no basin polygon assigned"
+    },
+    {
+      "id": "ashraf-2021-iran-groundwater",
+      "title": "Anthropogenic drought dominates groundwater depletion in Iran",
+      "year": 2021,
+      "venue": "Scientific Reports 11",
+      "sourceType": "peer-reviewed journal",
+      "method": "Statistical hydrology / groundwater water-budget analysis",
+      "methodFamily": "adjacent",
+      "evidence": "Multi-basin water-budget analysis distinguishes anthropogenic and hydroclimatic influences on groundwater depletion; not a standalone SD model.",
+      "sourceUrl": "https://doi.org/10.1038/s41598-021-88522-y",
+      "authors": [
+        {
+          "name": "Samaneh Ashraf"
+        },
+        {
+          "name": "Ali Nazemi"
+        },
+        {
+          "name": "Amir AghaKouchak",
+          "profileUrl": "https://engineering.uci.edu/directory/aghakouchak_amir.php"
+        }
+      ],
+      "studyArea": "Iran (multiple national basins)",
+      "geographyStatus": "named study area; no basin polygon assigned"
+    },
+    {
+      "id": "ashraf-2017-groundwater-stress",
+      "title": "Quantifying Anthropogenic Stress on Groundwater Resources",
+      "year": 2017,
+      "venue": "Scientific Reports 7, 12910",
+      "sourceType": "peer-reviewed journal",
+      "method": "Hydrological water-budget stress indicators",
+      "methodFamily": "adjacent",
+      "evidence": "Water-budget stress metrics compare anthropogenic influences across cases; no single map polygon or SD classification.",
+      "sourceUrl": "https://doi.org/10.1038/s41598-017-12877-4",
+      "authors": [
+        {
+          "name": "Batool Ashraf"
+        },
+        {
+          "name": "Amir AghaKouchak",
+          "profileUrl": "https://engineering.uci.edu/directory/aghakouchak_amir.php"
+        },
+        {
+          "name": "Amin Alizadeh"
+        },
+        {
+          "name": "Mohammad Mousavi Baygi"
+        },
+        {
+          "name": "Hamed R. Moftakhari"
+        },
+        {
+          "name": "Ali Mirchi"
+        },
+        {
+          "name": "Hassan Anjileli"
+        },
+        {
+          "name": "Kaveh Madani",
+          "profileUrl": "https://unu.edu/inweh/about/expert/kaveh-madani"
+        }
+      ],
+      "studyArea": "Multiple study basins in Iran, United States and Germany",
+      "geographyStatus": "named study area; no basin polygon assigned"
+    }
+  ]
+}

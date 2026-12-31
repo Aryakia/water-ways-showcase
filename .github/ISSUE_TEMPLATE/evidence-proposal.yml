@@ -1,0 +1,36 @@
+name: Evidence proposal or correction
+description: Suggest a publication-backed correction, without any confidential or contact information
+title: "Evidence: "
+body:
+  - type: markdown
+    attributes:
+      value: "This issue is public. Do not submit personal contact details, unpublished research, credentials or private files."
+  - type: input
+    id: title
+    attributes:
+      label: Publication title
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: DOI or primary public source URL
+    validations:
+      required: true
+  - type: textarea
+    id: geography
+    attributes:
+      label: Named water system and evidence for its geography
+  - type: textarea
+    id: correction
+    attributes:
+      label: Correction or addition, including method class and rationale
+    validations:
+      required: true
+  - type: checkboxes
+    id: acknowledge
+    attributes:
+      label: Public visibility
+      options:
+        - label: I have reviewed the proposal and included no confidential or personal contact information.
+          required: true

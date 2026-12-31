@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use Water Ways, please cite this release and the relevant boundary datasets."
+title: "Water Ways: A Basin-First Atlas of Systems-Thinking and System-Dynamics Water Research"
+type: software
+authors:
+  - family-names: Kia
+    given-names: Arya
+version: 0.2.0
+date-released: 2026-11-07
+url: "https://github.com/Aryakia/water-ways-showcase"
+repository-code: "https://github.com/Aryakia/water-ways-showcase"
+abstract: "A provenance-aware web atlas connecting water systems research, researchers, methods, affiliations, and versioned river-basin and aquifer context."

@@ -1,0 +1,59 @@
+{
+  "lastReviewed": "2026-09-01",
+  "layers": [
+    {
+      "id": "hydrobasins-level3",
+      "title": "Global river basin areas",
+      "publisher": "HydroSHEDS",
+      "dataset": "HydroBASINS",
+      "version": "1c",
+      "level": "Pfafstetter level 3",
+      "featureCount": 292,
+      "sourceUrl": "https://www.hydrosheds.org/products/hydrobasins",
+      "documentationUrl": "https://data.hydrosheds.org/file/technical-documentation/HydroBASINS_TechDoc_v1c.pdf",
+      "licenseUrl": "https://www.hydrosheds.org/page/license",
+      "imported": "2026-09-01",
+      "coverage": "Global land area except Antarctica",
+      "limitations": "Version 1 basin delineations derived from HydroSHEDS at 15 arc-second resolution. Level 3 is used for a legible global overview; it does not replace local authoritative basin boundaries.",
+      "distribution": "not distributed; optional user-provided licensed local data",
+      "modificationsReference": "Native source simplified to 7% at precision 0.02; independent release retains only numeric context IDs and representative points."
+    },
+    {
+      "id": "transboundary-aquifers-2025",
+      "title": "Transboundary aquifers",
+      "publisher": "IGRAC and UNESCO-IHP",
+      "dataset": "Transboundary Aquifers of the World Map",
+      "version": "2025 edition",
+      "featureCount": 426,
+      "sourceUrl": "https://un-igrac.org/data/maps/transboundary-aquifers-of-the-world-map-2025/",
+      "downloadUrl": "https://ihp-wins.unesco.org/en/dataset/2025-transboundary-aquifers-of-the-world",
+      "doi": "https://doi.org/10.58154/yb8g-cp97",
+      "license": "CC BY-SA 3.0 IGO",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+      "imported": "2026-09-01",
+      "coverage": "Aquifers crossing international borders",
+      "limitations": "This is not a complete map of every aquifer. Aquifer boundaries are uncertain, scale-dependent, and subject to revision as evidence improves.",
+      "attribution": "IGRAC and UNESCO-IHP, Transboundary Aquifers of the World 2025. Simplified to 8%, precision 0.01, metadata fields filtered. Adaptation distributed under CC BY-SA 3.0 IGO."
+    },
+    {
+      "id": "researcher-geography",
+      "title": "Researcher-to-water-system links",
+      "publisher": "Water Ways",
+      "dataset": "SuAVE Transboundary Groundwater Research 2024 plus curated Water SIG records",
+      "version": "2026-09-01 review",
+      "featureCount": 0,
+      "sourceUrl": "https://suave-net.sdsc.edu/main/file=suavedemos_Transboundary_Groundwater_Research_2024.csv&view=grid",
+      "imported": "2026-09-01",
+      "coverage": "Native baseline preserves 102 profiles and 303 links. Not distributed in independent release.",
+      "limitations": "A source-named water system is not treated as a verified spatial match unless it resolves to the current versioned polygon. Affiliation coordinates remain separate.",
+      "distribution": "withheld pending reuse rights"
+    },
+    {
+      "id": "country-context",
+      "title": "Country context",
+      "publisher": "Natural Earth",
+      "license": "Public domain",
+      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
+    }
+  ]
+}

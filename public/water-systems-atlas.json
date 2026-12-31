@@ -1,0 +1,10 @@
+{
+  "generatedFrom": "SuAVE Transboundary Groundwater Research 2024 and Water SIG meeting records",
+  "sourceUrl": "https://suave-net.sdsc.edu/main/file=suavedemos_Transboundary_Groundwater_Research_2024.csv&view=grid",
+  "sourceRecordCount": 3083,
+  "selectionRule": "Legacy SuAVE records retained only in native/private baseline pending reuse rights; independent publication-evidence records are in verified-water-sd-studies.json.",
+  "geographyRule": "Affiliation coordinates are retained as an optional legacy layer. Study geography uses source-named water systems and only displays a polygon when it matches the current versioned GIS layer.",
+  "gisReviewDate": "2026-09-01",
+  "researchers": [],
+  "edges": []
+}

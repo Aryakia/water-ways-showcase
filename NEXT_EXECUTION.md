@@ -1,0 +1,11 @@
+# Water Ways independent release — NEXT_EXECUTION
+
+Begin from reviewed isolated public-source candidate derived from native v10, preserving original private and live versions. Identify the confirmed public commit, Pages deployment and actual URL from current evidence rather than assuming publication. Verify root and project-base link integrity, deep researcher pages, six independent scientific/provenance/security checks, full route tests, browser interaction on the real hosted site and rollback. Revalidate all 38 systems and 56 studies, 143 normalized publication-linked profiles, and 426 aquifers; preserve source-backed distinctions and all restrictions.
+
+Unresolved work:
+1. Verify public Pages publication and actual URL before changing any hostname. Owner-controlled custom domain: DNS/SSL preparation and cutover only on separate approval after preview parity. Native live and private versions remain untouched.
+2. Obtain explicit permission for stand-alone HydroBASINS delivery or find a compatible licensed alternative. Current user-local import avoids distribution and must remain memory-only. Do not infer level-3 polygons are exact research study boundaries.
+3. Secure SuAVE collection and derived-profile reuse permission, or independently reconstruct evidence from OpenAlex CC0 using verifiable public metadata; preserve 102 legacy rows and 303 links privately until rights are clear. No guessed affiliations or duplicate identities.
+4. Review year filter, source filter, coauthor graph with public evidence, multi-region visualization, research export and publication coverage. Scope and test incremental improvements before implementation.
+5. Contribution remains download-only worksheet/public issue draft, without automatic posting or direct contact collection. A private review queue requires separately authorized independent backend, access segregation, data retention, rate limiting and explicit consent. Never deploy or copy native submission records.
+6. Record exact tests, actual deployment outcome, limitations, source provenance, versioned files and next stage. Do not send email, deploy paid services, touch private repositories, publish credentials, or change unrelated domains. No DOI has been assigned to Water Ways itself; cite this release URL and original dataset/publication DOIs only.

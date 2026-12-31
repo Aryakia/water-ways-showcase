@@ -1,0 +1,365 @@
+{
+  "format": "Water Ways independent release source allowlist v1",
+  "publicSourceCandidate": true,
+  "publicationStatus": "not deployed",
+  "fileCount": 58,
+  "sizeBytes": 2895936,
+  "excluded": [
+    "native and private configs/data",
+    "raw SuAVE and derived 102 legacy rows/303 edges",
+    "HydroBASINS polygons",
+    "contact email address",
+    "node_modules, .next, out, artifacts, local logs",
+    "this manifest digest itself"
+  ],
+  "files": [
+    {
+      "path": ".github/ISSUE_TEMPLATE/evidence-proposal.yml",
+      "sha256": "7c0b12825c6d6996014837e26ea172b7eadeb83293ffed56ed054a9ff64ee7e4",
+      "bytes": 1096,
+      "kind": "source-config"
+    },
+    {
+      "path": ".github/workflows/pages.yml",
+      "sha256": "854346480a69c7061b044b48fc58e61c14a67da20ee906be8fe7f3f76c6166db",
+      "bytes": 1067,
+      "kind": "source-config"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "35d940f5e608b2a4ef2a41ecf7263d2d4e3e18aa8aab9a98a57fa57e5607dfa5",
+      "bytes": 498,
+      "kind": "source-config"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "a790867772385c25f0c0533945fe4f85fa3ead891dc653b3b8d1f08d5cca35cf",
+      "bytes": 1588,
+      "kind": "documentation"
+    },
+    {
+      "path": "CITATION.cff",
+      "sha256": "15add24a3c7fa38547f3fea74e3fa6ed7f3ae77d445407000f9ae72a4ca3f4f6",
+      "bytes": 598,
+      "kind": "source-config"
+    },
+    {
+      "path": "NEXT_EXECUTION.md",
+      "sha256": "cf904fb889a399b6a212d1b0d710d8eb4e83e361eccc7d3e14942ff4f976e52d",
+      "bytes": 2328,
+      "kind": "documentation"
+    },
+    {
+      "path": "README.md",
+      "sha256": "1326006113dc43d6f5a03fd8aeec6f8534c2b2803e3a1edf6432b5a22bcc8548",
+      "bytes": 2058,
+      "kind": "documentation"
+    },
+    {
+      "path": "VERSION",
+      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9",
+      "bytes": 6,
+      "kind": "source-config"
+    },
+    {
+      "path": "app/cite/page.tsx",
+      "sha256": "a2b08187cd6d6e95a3f047a3f9be7419e0f2587be14f013f96b95ed386c9c636",
+      "bytes": 2918,
+      "kind": "source-config"
+    },
+    {
+      "path": "app/contribute/page.tsx",
+      "sha256": "3f4cdd001ff6391a80c9c09d6d01c8ec6308a91822e95f558dc99bcf8acdeca5",
+      "bytes": 2100,
+      "kind": "source-config"
+    },
+    {
+      "path": "app/globals.css",
+      "sha256": "b906de3ebebad2a2c8a7f1a5da40fbd602c09d2b8e26cd6716bb541c6eb180f5",
+      "bytes": 63045,
+      "kind": "source-config"
+    },
+    {
+      "path": "app/insights/page.tsx",
+      "sha256": "4336b9c1ae608193e1efd5f025c9991c8e740551947fc9dcaccb7b8572841343",
+      "bytes": 4654,
+      "kind": "source-config"
+    },
+    {
+      "path": "app/layout.tsx",
+      "sha256": "e966a0b870dc3974a159dc304599bd1444885cb2ff9f8b39e1b5ebe9a2b71b33",
+      "bytes": 785,
+      "kind": "source-config"
+    },
+    {
+      "path": "app/page.tsx",
+      "sha256": "d070d59e40043bd0ea28bfa290f4ae0a5b2d2474e278f93ce0f7e9fadfdc77ea",
+      "bytes": 50967,
+      "kind": "source-config"
+    },
+    {
+      "path": "app/researchers/[slug]/page.tsx",
+      "sha256": "5e4bba5dfa4d59cd9c62e234381cb001402fefd6aafa535ab54241f8a1f9271d",
+      "bytes": 6368,
+      "kind": "source-config"
+    },
+    {
+      "path": "components/ui/badge.tsx",
+      "sha256": "46a0de5224f6a5d5d63d45246534288518dce888f031064bff925bbc7fe6ad97",
+      "bytes": 1776,
+      "kind": "source-config"
+    },
+    {
+      "path": "components/ui/button.tsx",
+      "sha256": "cc36af0f8b5019c33cc039fbf03bb952a513072b15b55b53c592b78af3e5f4c4",
+      "bytes": 2392,
+      "kind": "source-config"
+    },
+    {
+      "path": "components/ui/dialog.tsx",
+      "sha256": "dce39c6adc47d997bd2567f8b7a72f466b0134715105cd42f9194007b8ecdb14",
+      "bytes": 4303,
+      "kind": "source-config"
+    },
+    {
+      "path": "components/ui/input.tsx",
+      "sha256": "8c4612a7c41319ac5049daa3b34b080f9784b6245c17780eb87c127e58e473db",
+      "bytes": 962,
+      "kind": "source-config"
+    },
+    {
+      "path": "components/ui/select.tsx",
+      "sha256": "0b796a108a4eb5ba52d9ad938b7aea36dc56ae66c703a6d0a23dbc24f96daff3",
+      "bytes": 6353,
+      "kind": "source-config"
+    },
+    {
+      "path": "components/ui/sheet.tsx",
+      "sha256": "63863cf2df8f8973e52b3459ac9bdbf81be1262dbc70eb53d5271ffb03488e16",
+      "bytes": 4188,
+      "kind": "source-config"
+    },
+    {
+      "path": "components/ui/switch.tsx",
+      "sha256": "386d4d4deb39f34126f9700fe9bf5393d238485dd94018bba9d154dda84c62ae",
+      "bytes": 1408,
+      "kind": "source-config"
+    },
+    {
+      "path": "components/ui/tabs.tsx",
+      "sha256": "865d0194331b9b2be36723fa79d3575dc83078b4cb941cafee87cb72fc2cff46",
+      "bytes": 3782,
+      "kind": "source-config"
+    },
+    {
+      "path": "components.json",
+      "sha256": "31f4ca67a4a62572571003d3d5aac85ee6fbfca67a192924bac6b168d95e98fd",
+      "bytes": 420,
+      "kind": "source-config"
+    },
+    {
+      "path": "docs/DEPLOYMENT-ROLLBACK.md",
+      "sha256": "1c344cc7a27650acfab966c7000af6191794ed25b0f0036c5d65a23136052f75",
+      "bytes": 2498,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/PUBLIC-DATA-PROVENANCE.md",
+      "sha256": "f8fa10881e7055262dce625f803d8b5320f0eedb364e7cdd99d7cb019647203c",
+      "bytes": 3054,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/previous-showcase/PROVENANCE.md",
+      "sha256": "8f966d985f90d223e393f872886f0c532be7bf2516993ec2e1c274ea359407fd",
+      "bytes": 387,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/previous-showcase/README.md",
+      "sha256": "26b83120d5e1cc98732cca009621cd80ef6caa5ec4539e0d5778c04dde24ee16",
+      "bytes": 5927,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/previous-showcase/index.html",
+      "sha256": "94bb9b37a8baa2b8c2f384d35476e01b2c02a2583bf9820dadf13ac3c155ed57",
+      "bytes": 7332,
+      "kind": "documentation"
+    },
+    {
+      "path": "eslint.config.mjs",
+      "sha256": "f22a254df7d934bbf9be499d3c969a13abb7f7f64c03f5967d0095cad81dfe06",
+      "bytes": 846,
+      "kind": "source-config"
+    },
+    {
+      "path": "hooks/use-mobile.ts",
+      "sha256": "ad0936f84f1df79d3697bfbff9c18f8ad58431c1cbaf2359c6a853b0fcc9f28b",
+      "bytes": 565,
+      "kind": "source-config"
+    },
+    {
+      "path": "lib/atlas.ts",
+      "sha256": "61e001cfd4ecc7e6d90d1f4e6392e70b7ce6241ad9026f61168ddb7f32d08230",
+      "bytes": 530,
+      "kind": "source-config"
+    },
+    {
+      "path": "lib/paths.ts",
+      "sha256": "7dfe85564b609b80794f074bec582554b8a4b9424681cd2312e0cd1466e02c27",
+      "bytes": 133,
+      "kind": "source-config"
+    },
+    {
+      "path": "lib/researchers.ts",
+      "sha256": "5c2dd9db2d310410032c03d2c7f39d734e02706685414a01c9f1039c5e3bc805",
+      "bytes": 12307,
+      "kind": "source-config"
+    },
+    {
+      "path": "lib/utils.ts",
+      "sha256": "53f3d3d070f0a9082934da25b875f9499855c2b0693868dd28be8c23d8730f68",
+      "bytes": 177,
+      "kind": "source-config"
+    },
+    {
+      "path": "next.config.ts",
+      "sha256": "57a0b857edcbac1e3d8a1ef1383f0bea0dde952485e34f5b2d7f02a797423a67",
+      "bytes": 242,
+      "kind": "source-config"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "2878df26975ce72aaa1df8abc04fed9ef6ac503e5a8fa98f0b896abb12c0d968",
+      "bytes": 376909,
+      "kind": "source-config"
+    },
+    {
+      "path": "package.json",
+      "sha256": "dd2dae25c49ef1f8357821652be558af30c8610e8cb2fb5b1c5507dde500d329",
+      "bytes": 1513,
+      "kind": "source-config"
+    },
+    {
+      "path": "postcss.config.mjs",
+      "sha256": "dfac7ac2d86d326a0e5adb024e7943c181393ed17a5fcb8f0315b24c7da6ddde",
+      "bytes": 94,
+      "kind": "source-config"
+    },
+    {
+      "path": "public/IGRAC-LICENSE.txt",
+      "sha256": "f7fa0c8a058ac112c4a628af15e46065aaeaae0141c1a7cca75547721cd22347",
+      "bytes": 461,
+      "kind": "public-data"
+    },
+    {
+      "path": "public/curated-researcher-profiles.json",
+      "sha256": "72e169ce6ba9996f698a316f91ecbb937ac5f828bbc0e323f798b77cf25ded04",
+      "bytes": 6641,
+      "kind": "public-data"
+    },
+    {
+      "path": "public/favicon.svg",
+      "sha256": "2651031730670238a904fb1aca15508af4553a91f21f777bc1106a4d49d5ea60",
+      "bytes": 466,
+      "kind": "public-data"
+    },
+    {
+      "path": "public/file.svg",
+      "sha256": "1e0ae4d1a1ddfa36752988647b731e4abf150c414d069ec83c96fb0aaeff0307",
+      "bytes": 392,
+      "kind": "public-data"
+    },
+    {
+      "path": "public/gis-layer-registry.json",
+      "sha256": "65bd76daa183ecd10b7ec4f42b125d0107b277fff85ca9ed02b5e05b37b67043",
+      "bytes": 3200,
+      "kind": "public-data"
+    },
+    {
+      "path": "public/globe.svg",
+      "sha256": "d051a8c47936990a9085693d307bb7cea1bc1b6d7ed956bcbaacf674f4ec96b9",
+      "bytes": 1036,
+      "kind": "public-data"
+    },
+    {
+      "path": "public/research-geography-review-2026-12-31.json",
+      "sha256": "308cf34425afb20fae1a6f21fff1b63b489dc856425e985f8d82ec67a518ecd6",
+      "bytes": 7341,
+      "kind": "public-data"
+    },
+    {
+      "path": "public/transboundary-aquifers-2025.geojson",
+      "sha256": "61e83f0231bc2388e3d1af861858f66719bcc3acea305723426827eacf92b4da",
+      "bytes": 1720876,
+      "kind": "public-data"
+    },
+    {
+      "path": "public/verified-water-sd-studies.json",
+      "sha256": "90b203b987611ed22633ddd72a4e3980464b2f0509434866f47c3c67a420c6a1",
+      "bytes": 76334,
+      "kind": "public-data"
+    },
+    {
+      "path": "public/water-systems-atlas.json",
+      "sha256": "ba404dfe6f1a2886560e9885de9633b71cdb462358e00f1db7016fd9bec1a827",
+      "bytes": 718,
+      "kind": "public-data"
+    },
+    {
+      "path": "public/water-ways-knowledge-graph.json",
+      "sha256": "0ec284784aa54fdb65f227385b76b6a64e5548257a577ffab90aefbd1fa653b2",
+      "bytes": 212809,
+      "kind": "public-data"
+    },
+    {
+      "path": "public/water-ways.bib",
+      "sha256": "58d5cc40694c88cdc835e72370539c43bb51b223a7a9c7112bb5b268a349865e",
+      "bytes": 357,
+      "kind": "public-data"
+    },
+    {
+      "path": "public/window.svg",
+      "sha256": "decf1cf7bb22b5c99c4857cfcd5718ce5465c4454166317589c83fc73df74b66",
+      "bytes": 386,
+      "kind": "public-data"
+    },
+    {
+      "path": "public/world-countries.json",
+      "sha256": "bc2356a26a2976f98e4aaf1b24c5693d5a4dc9b6178aeb952dbafbcd42c73bcd",
+      "bytes": 256950,
+      "kind": "public-data"
+    },
+    {
+      "path": "scripts/build-knowledge-graph.mjs",
+      "sha256": "f846eb9f0cf33e18e79e69f54f1964d12528f2574d5458d6a8cec7e16e855479",
+      "bytes": 6446,
+      "kind": "source-config"
+    },
+    {
+      "path": "tests/independent-release.test.mjs",
+      "sha256": "fb9a4e9216e7fa2ce2eeeba6c6d786e6dde89b496ebce9362da67cecbfebae40",
+      "bytes": 5579,
+      "kind": "source-config"
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "be18523b23b78b6e1a876ddd107d330f0168bddf09d751b57e0b5edce69c66f3",
+      "bytes": 666,
+      "kind": "source-config"
+    },
+    {
+      "path": "vendor/shadcn-tailwind-4.13.0.LICENSE.md",
+      "sha256": "1564074e13439397221ffd522e2e504d56561994a23d371aa5e3ad43e4f5423f",
+      "bytes": 1063,
+      "kind": "documentation"
+    },
+    {
+      "path": "vendor/shadcn-tailwind-4.13.0.css",
+      "sha256": "bc7d83425702955b4cb67cb14ede9d603f9d912376d57a2d81d661094d2a782a",
+      "bytes": 16041,
+      "kind": "source-config"
+    }
+  ]
+}

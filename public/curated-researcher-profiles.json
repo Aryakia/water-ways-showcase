@@ -1,0 +1,174 @@
+{
+  "reviewedAt": "2026-12-31",
+  "description": "Authoritative institutional profiles curated separately from the unchanged 102-record SuAVE/Water SIG inventory. Method family indicates direct system dynamics or adjacent methods, not recruitment or collaboration status.",
+  "profiles": [
+    {
+      "name": "Jan Franklin Adamowski",
+      "aliases": [
+        "Jan Adamowski",
+        "Jan F. Adamowski"
+      ],
+      "affiliation": "McGill University · Department of Bioresource Engineering · Brace Water Centre",
+      "location": "Sainte-Anne-de-Bellevue, Quebec, Canada",
+      "role": "James McGill Professor · IWRM Program Director · Associate Director, Brace Water Centre",
+      "bio": "Adamowski studies feedbacks between water systems, resource users and institutions. His work combines participatory socioeconomic models with physical hydrology, and examines adaptation, uncertainty and hydrological forecasting.",
+      "methods": [
+        "System dynamics",
+        "Participatory modeling",
+        "Coupled human–water modeling",
+        "Hydrological forecasting",
+        "Scenario analysis",
+        "Robust decision analysis"
+      ],
+      "themes": [
+        "Water resources management",
+        "Water security",
+        "Adaptive policy",
+        "Groundwater",
+        "Water demand",
+        "Climate resilience",
+        "Irrigation"
+      ],
+      "profileUrl": "https://www.mcgill.ca/bioeng/adamowski-jan-franklin",
+      "family": "direct-sd"
+    },
+    {
+      "name": "Kaveh Madani",
+      "aliases": [],
+      "affiliation": "United Nations University Institute for Water, Environment and Health (UNU-INWEH)",
+      "location": "Canada",
+      "role": "Director, UNU-INWEH",
+      "bio": "Madani investigates water scarcity, governance and interactions between human and natural systems, including feedbacks that can undermine supply-side water policy.",
+      "methods": [
+        "System dynamics",
+        "Water policy modeling",
+        "Coupled human–natural systems"
+      ],
+      "themes": [
+        "Water scarcity",
+        "Water transfers",
+        "Groundwater",
+        "Water governance",
+        "Iran"
+      ],
+      "profileUrl": "https://unu.edu/inweh/about/expert/kaveh-madani",
+      "family": "direct-sd"
+    },
+    {
+      "name": "Saeed P. Langarudi",
+      "aliases": [
+        "Saeed Langarudi"
+      ],
+      "affiliation": "University of Bergen",
+      "location": "Bergen, Norway",
+      "role": "Associate Professor",
+      "bio": "Langarudi uses system dynamics to examine water-resource policy, including feedbacks among irrigation, aquifer management, economic activity and resource decisions.",
+      "methods": [
+        "System dynamics",
+        "Participatory modeling",
+        "Policy analysis"
+      ],
+      "themes": [
+        "Irrigation efficiency",
+        "Transboundary aquifers",
+        "Desalination",
+        "Water policy"
+      ],
+      "profileUrl": "https://www4.uib.no/en/find-employees/saeed.langarudi",
+      "family": "direct-sd"
+    },
+    {
+      "name": "Steven Weijs",
+      "aliases": [
+        "Steven V. Weijs"
+      ],
+      "affiliation": "University of British Columbia · Department of Civil Engineering",
+      "location": "Vancouver, British Columbia, Canada",
+      "role": "Water resources and hydrology researcher",
+      "bio": "Weijs researches hydrological modeling, data availability, uncertainty and monitoring-network design. His work is adjacent to system dynamics and useful for empirical inputs and validation.",
+      "methods": [
+        "Hydrological modeling",
+        "Information theory",
+        "Monitoring network design"
+      ],
+      "themes": [
+        "Ungauged basins",
+        "Hydrological data",
+        "Uncertainty"
+      ],
+      "profileUrl": "https://www.grad.ubc.ca/researcher/14108-weijs",
+      "orcid": "https://orcid.org/0000-0003-1311-3867",
+      "family": "adjacent"
+    },
+    {
+      "name": "Ali A. Ameli",
+      "aliases": [
+        "Ali Ameli"
+      ],
+      "affiliation": "University of British Columbia · Department of Earth, Ocean and Atmospheric Sciences",
+      "location": "Vancouver, British Columbia, Canada",
+      "role": "Groundwater and watershed researcher",
+      "bio": "Ameli studies groundwater–surface water interactions and physically based hydrological relationships, including storage, low flows and watershed flood and drought resilience. These methods are adjacent to system dynamics.",
+      "methods": [
+        "Physical hydrological modeling",
+        "Groundwater and surface-water interactions"
+      ],
+      "themes": [
+        "Groundwater",
+        "Wetlands",
+        "Watershed resilience",
+        "Flood",
+        "Drought"
+      ],
+      "profileUrl": "https://www.eoas.ubc.ca/people/aliameli",
+      "orcid": "https://orcid.org/0000-0002-8173-887X",
+      "family": "adjacent"
+    },
+    {
+      "name": "Amir AghaKouchak",
+      "aliases": [],
+      "affiliation": "University of California, Irvine · Civil and Environmental Engineering",
+      "location": "Irvine, California, United States",
+      "role": "Chancellor’s Professor",
+      "bio": "AghaKouchak researches hydroclimate extremes, human-driven drought and groundwater depletion. His statistical and physical water research provides adjacent evidence for coupled human–water models.",
+      "methods": [
+        "Hydroclimate analysis",
+        "Water-budget analysis",
+        "Statistical hydrology"
+      ],
+      "themes": [
+        "Drought",
+        "Groundwater depletion",
+        "Climate extremes",
+        "Water security",
+        "Iran"
+      ],
+      "profileUrl": "https://engineering.uci.edu/directory/aghakouchak_amir.php",
+      "orcid": "https://orcid.org/0000-0003-4689-8357",
+      "family": "adjacent"
+    },
+    {
+      "name": "Slobodan P. Simonović",
+      "aliases": [
+        "Slobodan P. Simonovic",
+        "Slobodan Simonovic"
+      ],
+      "affiliation": "Western University · Department of Civil and Environmental Engineering",
+      "location": "London, Ontario, Canada",
+      "role": "Professor Emeritus",
+      "bio": "Simonović studies systems approaches to water resources management and flood risk, including dynamic reservoir operating rules and spatial flood management.",
+      "methods": [
+        "System dynamics",
+        "Reservoir operation",
+        "Water management"
+      ],
+      "themes": [
+        "Reservoirs",
+        "Flood management",
+        "Water infrastructure"
+      ],
+      "profileUrl": "https://www.eng.uwo.ca/civil/faculty/simonovic_s/index.html",
+      "family": "direct-sd"
+    }
+  ]
+}

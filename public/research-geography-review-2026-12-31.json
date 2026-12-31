@@ -1,0 +1,192 @@
+{
+  "reviewedAt": "2026-12-31",
+  "method": "Representative point from published study bounds or named-region geographic authority; unique point-in-polygon against the existing simplified HydroBASINS v1c level 3 layer. Not study extent, measured centroid, or affiliation.",
+  "mapped": [
+    {
+      "id": "merk-river-sirik",
+      "point": [
+        57.4167,
+        26.5417
+      ],
+      "hydrobasinId": "2030071190",
+      "geographySourceUrl": "https://www.mdpi.com/2073-4441/6/8/2300",
+      "studyIds": [
+        "niazi-2014-merk-recharge"
+      ],
+      "note": "Midpoint of the paper’s reported Sirik regional bounds (57°04′–46′E and 26°22′–43′N); approximate regional marker, not the Merk watershed centroid or a measured point."
+    },
+    {
+      "id": "osan-river-watershed",
+      "point": [
+        127.0926389,
+        37.1668056
+      ],
+      "hydrobasinId": "4030003020",
+      "geographySourceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S0378377416301032",
+      "studyIds": [
+        "jeong-2016-osan-reuse"
+      ],
+      "note": "Midpoint of the published watershed bounding coordinates 37°05′56″–37°14′05″N, 127°01′29″–127°09′38″E; approximate context, not the exact watershed centroid."
+    },
+    {
+      "id": "rechna-doab",
+      "point": [
+        72.025,
+        30.8333333
+      ],
+      "hydrobasinId": "4030033640",
+      "geographySourceUrl": "https://www.sciencedirect.com/science/article/pii/S0022169417301877",
+      "studyIds": [
+        "inam-2017-rechna-coupling",
+        "alizadeh-2023-rechna-testing",
+        "alizadeh-2024-rechna-storylines",
+        "alizadeh-2026-rechna-resilience"
+      ],
+      "note": "Midpoint of the reported Haveli study bounds 30°32′–31°08′N, 71°49′–72°14′E. The four studies share this representative regional marker; their exact model boundaries may differ. See the 2024 Local storylines paper for corroborating bounds."
+    },
+    {
+      "id": "du-chene-watershed",
+      "point": [
+        -71.99861,
+        46.57472
+      ],
+      "hydrobasinId": "7030034520",
+      "geographySourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=12944&v=imprimable",
+      "studyIds": [
+        "halbe-2018-duchene-pmb"
+      ],
+      "note": "Official named river point at Leclercville from Québec place-name registry; the study identifies this watershed. Point is not a watershed centroid."
+    },
+    {
+      "id": "usa-river-catchment-tanzania",
+      "point": [
+        36.8583333,
+        -3.4
+      ],
+      "hydrobasinId": "1030008110",
+      "geographySourceUrl": "https://onlinelibrary.wiley.com/doi/full/10.1155/2020/7065238",
+      "studyIds": [
+        "harms-2023-usa-tinamit"
+      ],
+      "note": "Midpoint of broader published named-catchment bounds 36°45′–58′E, 3°15′–33′S. Broader delineation (320 km²) differs from the Harms 240 km² SWAT+ model; exact model boundary not verified."
+    },
+    {
+      "id": "zayandeh-rud",
+      "point": [
+        51.9,
+        32.441667
+      ],
+      "hydrobasinId": "2030085570",
+      "geographySourceUrl": "https://www.sciencedirect.com/science/article/pii/S1570644321000101",
+      "studyIds": [
+        "madani-2009-zayandeh-rud",
+        "gohari-2013-water-transfer"
+      ],
+      "note": "Representative midpoint of separately published basin bounds 50°24′–53°24′E, 31°11′–33°42′N; not a basin centroid. Both papers explicitly name this river basin."
+    },
+    {
+      "id": "lower-rio-grande-dona-ana",
+      "point": [
+        -106.788611,
+        32.221111
+      ],
+      "hydrobasinId": "7030049270",
+      "geographySourceUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-321317106471510/",
+      "studyIds": [
+        "bai-2021-rio-grande-irrigation"
+      ],
+      "note": "USGS point on Rio Grande below Mesilla Dam near Santo Tomas, in the paper’s named planning region. Illustrative river location, not the exact study sampling site or region centroid."
+    },
+    {
+      "id": "mesilla-conejos-medanos",
+      "point": [
+        -106.555,
+        31.798889
+      ],
+      "hydrobasinId": "7030049270",
+      "geographySourceUrl": "https://waterdata.usgs.gov/monitoring-location/USGS-314756106331610/",
+      "studyIds": [
+        "atkins-2021-mesilla-aquifer"
+      ],
+      "note": "USGS named river-context point at Sunland Park, one of the paper’s four study communities; not a groundwater well or aquifer centroid. IGRAC 2025 N014 contains this context point."
+    },
+    {
+      "id": "nose-creek-watershed",
+      "point": [
+        -114.120556,
+        51.2825
+      ],
+      "hydrobasinId": "7030022240",
+      "geographySourceUrl": "https://ppjv.org/assets/docs/resources/Waz_and_Creed_2017.pdf#page=2",
+      "studyIds": [
+        "ameli-2019-wetland-location"
+      ],
+      "note": "Representative published Nose Creek location (51°16′57″N, 114°7′14″W), not a measured point in the Ameli study. Adjacent physical hydrology, not SD."
+    },
+    {
+      "id": "shellmouth-reservoir",
+      "point": [
+        -101.418611,
+        50.963889
+      ],
+      "hydrobasinId": "7030022240",
+      "geographySourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=GAYZF",
+      "studyIds": [
+        "ahmad-2000-shellmouth-reservoir"
+      ],
+      "note": "Official NRCan named dam/reservoir representative location. The study examines reservoir operating rules; point is not the reservoir extent."
+    },
+    {
+      "id": "brazos-river-monitoring",
+      "point": [
+        -97.0733325,
+        31.53600056
+      ],
+      "hydrobasinId": "7030047840",
+      "geographySourceUrl": "https://waterqualitydata.epa.gov/provider/NWIS/USGS-TX/USGS-08096500/",
+      "studyIds": [
+        "foroozand-2021-monitoring"
+      ],
+      "note": "Representative USGS Brazos River gauge at Waco (NAD83); the 2021 paper uses 12 Brazos gauges as an illustrative case. This marker does not assert that this particular station was among the selected gauges. Adjacent hydrology, not SD."
+    },
+    {
+      "id": "lake-urmia-basin",
+      "point": [
+        45.3,
+        37.7
+      ],
+      "hydrobasinId": "2030068690",
+      "geographySourceUrl": "https://www.ramsar.org/sites/default/files/documents/library/sitelist.pdf#page=26",
+      "studyIds": [
+        "shahbazi-2025-urmia-snow-drought"
+      ],
+      "note": "Reuse existing Lake Urmia atlas record; new case study names the same basin. Ramsar lake point corroborates named geography, not exact extent."
+    }
+  ],
+  "unmapped": [
+    {
+      "id": "rajah-2023-transboundary-groundwater",
+      "reason": "global methodological study, no single locality"
+    },
+    {
+      "id": "kwakkel-2012-coastal-aquifer",
+      "reason": "global methodological study, no single locality"
+    },
+    {
+      "id": "kovacek-2025-bcub",
+      "reason": "British Columbia, Canada (regional multi-catchment dataset)"
+    },
+    {
+      "id": "li-2023-groundwater-lowflow",
+      "reason": "Cross-site hydrological synthesis; no single basin assigned"
+    },
+    {
+      "id": "ashraf-2021-iran-groundwater",
+      "reason": "Iran (multiple national basins)"
+    },
+    {
+      "id": "ashraf-2017-groundwater-stress",
+      "reason": "Multiple study basins in Iran, United States and Germany"
+    }
+  ]
+}

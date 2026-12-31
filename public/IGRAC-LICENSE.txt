@@ -1,0 +1,6 @@
+IGRAC and UNESCO-IHP, Transboundary Aquifers of the World, 2025 edition.
+Source: https://doi.org/10.58154/yb8g-cp97
+Metadata: https://ggis.un-igrac.org/maps/2576/metadata_detail
+Adapted GeoJSON: simplify to 8%, coordinate precision 0.01, metadata fields filtered.
+The adapted GeoJSON is licensed CC BY-SA 3.0 IGO: https://creativecommons.org/licenses/by-sa/3.0/igo/
+HydroBASINS geometry is not redistributed. Natural Earth country boundaries are public domain.
