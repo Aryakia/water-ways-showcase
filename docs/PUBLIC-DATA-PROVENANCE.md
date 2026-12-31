@@ -2,7 +2,7 @@
 
 | Source/asset | Decision | Rights / handling |
 |---|---|---|
-| Curated research catalogue and identities | Include | Owner-authored bibliographic facts, primary publication links and concise factual paraphrases; no full papers, private notes or copyrighted figures. 56 study records, 38 systems and 143 normalized publication identities. One direct email profile link replaced with public institutional link. |
+| Curated research catalogue and identities | Include | Owner-authored bibliographic facts, primary publication links and concise factual paraphrases; no full papers, private notes or copyrighted figures. 65 study records, 46 systems and 170 normalized publication identities. One direct email profile link replaced with public institutional link. |
 | Geography review JSON | Include | Source-named representative study points, cited coordinates and contextual level-3 numeric identifiers; no HydroBASINS geometry reproduced in this table. |
 | Natural Earth country boundaries | Include | Public domain, https://www.naturalearthdata.com/about/terms-of-use/ ; existing source attribution retained. |
 | IGRAC–UNESCO Transboundary Aquifers of the World 2025 | Include separately | CC BY-SA 3.0 IGO, https://creativecommons.org/licenses/by-sa/3.0/igo/ ; metadata https://ggis.un-igrac.org/maps/2576/metadata_detail ; DOI https://doi.org/10.58154/yb8g-cp97 . Credit IGRAC and UNESCO-IHP. Adapted by Water Ways: simplified to 8%, coordinate precision 0.01, filtered metadata fields. Adapted GeoJSON distributed under the same license. Independent map uses representative marker and polygon context, not a legal claim about borders. |

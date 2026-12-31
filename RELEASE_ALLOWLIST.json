@@ -1,16 +1,40 @@
 {
-  "format": "Water Ways independent release source allowlist v1",
-  "publicSourceCandidate": true,
-  "publicationStatus": "not deployed",
-  "fileCount": 58,
-  "sizeBytes": 2895936,
+  "format": "Water Ways independent public discovery source allowlist v2",
+  "baseCommit": "d04bd0609662ad3229c8484965f071d9c0d7c1e5",
+  "publicationStatus": "candidate not deployed",
+  "canonicalProductionUrl": "https://waterways.worldenergyflow.com/",
+  "fileCount": 64,
+  "sizeBytes": 3003941,
+  "changedFromBase": [
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "NEXT_EXECUTION.md",
+    "README.md",
+    "app/cite/page.tsx",
+    "app/globals.css",
+    "app/page.tsx",
+    "docs/CLOUDFLARE-WORKERS.md",
+    "docs/DEPLOYMENT-ROLLBACK.md",
+    "docs/PUBLIC-DATA-PROVENANCE.md",
+    "lib/discovery.ts",
+    "package.json",
+    "public/curated-researcher-profiles.json",
+    "public/research-geography-review-2026-12-31.json",
+    "public/verified-water-sd-studies.json",
+    "public/water-ways-knowledge-graph.json",
+    "public/water-ways.bib",
+    "tests/baseline-evidence.json",
+    "tests/discovery.test.mjs",
+    "tests/independent-release.test.mjs",
+    "wrangler.jsonc"
+  ],
   "excluded": [
-    "native and private configs/data",
-    "raw SuAVE and derived 102 legacy rows/303 edges",
+    "private and native configurations/data",
+    "raw SuAVE and derived legacy data",
     "HydroBASINS polygons",
-    "contact email address",
-    "node_modules, .next, out, artifacts, local logs",
-    "this manifest digest itself"
+    "direct contact email",
+    "node_modules, .next, out and logs",
+    "manifest self digest"
   ],
   "files": [
     {
@@ -32,27 +56,33 @@
       "kind": "source-config"
     },
     {
+      "path": ".node-version",
+      "sha256": "0c4bf84f9bedd485b2c4eac05f59e35addc86ce7dbf0d90435528e04384c6314",
+      "bytes": 8,
+      "kind": "source-config"
+    },
+    {
       "path": "CHANGELOG.md",
-      "sha256": "a790867772385c25f0c0533945fe4f85fa3ead891dc653b3b8d1f08d5cca35cf",
-      "bytes": 1588,
+      "sha256": "42f85a51c49b55614804ba8194e2c033788f89bddab2eb5b67ce9ad9b30e249e",
+      "bytes": 2779,
       "kind": "documentation"
     },
     {
       "path": "CITATION.cff",
-      "sha256": "15add24a3c7fa38547f3fea74e3fa6ed7f3ae77d445407000f9ae72a4ca3f4f6",
-      "bytes": 598,
+      "sha256": "800af67897c1a8a809c292ad40dadfd612729d6de1e6454b6ad69cc8fc77428a",
+      "bytes": 590,
       "kind": "source-config"
     },
     {
       "path": "NEXT_EXECUTION.md",
-      "sha256": "cf904fb889a399b6a212d1b0d710d8eb4e83e361eccc7d3e14942ff4f976e52d",
-      "bytes": 2328,
+      "sha256": "b607a8db384cbf9dfbe1d2f47805a51e40366568bae244a5ee675d3da33ae2b2",
+      "bytes": 2177,
       "kind": "documentation"
     },
     {
       "path": "README.md",
-      "sha256": "1326006113dc43d6f5a03fd8aeec6f8534c2b2803e3a1edf6432b5a22bcc8548",
-      "bytes": 2058,
+      "sha256": "3e96677f5af991035b94fe4c6637913fe9c9b6f7fa505534255a187796ac0b2c",
+      "bytes": 2394,
       "kind": "documentation"
     },
     {
@@ -63,8 +93,8 @@
     },
     {
       "path": "app/cite/page.tsx",
-      "sha256": "a2b08187cd6d6e95a3f047a3f9be7419e0f2587be14f013f96b95ed386c9c636",
-      "bytes": 2918,
+      "sha256": "8f9a05802a52affbd3d80fdb3ff89531b55ed206a9aa42b158b668944e1e9d68",
+      "bytes": 2904,
       "kind": "source-config"
     },
     {
@@ -75,8 +105,8 @@
     },
     {
       "path": "app/globals.css",
-      "sha256": "b906de3ebebad2a2c8a7f1a5da40fbd602c09d2b8e26cd6716bb541c6eb180f5",
-      "bytes": 63045,
+      "sha256": "1765424d617b24ba86e44de8ccabefa785f4c1740591fe7703f9e7950408a14b",
+      "bytes": 73464,
       "kind": "source-config"
     },
     {
@@ -93,8 +123,8 @@
     },
     {
       "path": "app/page.tsx",
-      "sha256": "d070d59e40043bd0ea28bfa290f4ae0a5b2d2474e278f93ce0f7e9fadfdc77ea",
-      "bytes": 50967,
+      "sha256": "20862e1bea2536678ab88ee1c58a41d446feacefc13f29644ef70f350ade1063",
+      "bytes": 58306,
       "kind": "source-config"
     },
     {
@@ -158,14 +188,20 @@
       "kind": "source-config"
     },
     {
+      "path": "docs/CLOUDFLARE-WORKERS.md",
+      "sha256": "a9db8ae3deaaa7e0cda14a41de83e6df6fae8761005903b6e0f979fe488576e4",
+      "bytes": 1822,
+      "kind": "documentation"
+    },
+    {
       "path": "docs/DEPLOYMENT-ROLLBACK.md",
-      "sha256": "1c344cc7a27650acfab966c7000af6191794ed25b0f0036c5d65a23136052f75",
-      "bytes": 2498,
+      "sha256": "dd169a0994377467ac15cbc08b89903a5a2277a47be8340924691e0e3e520a97",
+      "bytes": 3263,
       "kind": "documentation"
     },
     {
       "path": "docs/PUBLIC-DATA-PROVENANCE.md",
-      "sha256": "f8fa10881e7055262dce625f803d8b5320f0eedb364e7cdd99d7cb019647203c",
+      "sha256": "fcd10812376c7c662aca8a22f3ed2616393be0d2702df35b6f9027a68997b69e",
       "bytes": 3054,
       "kind": "documentation"
     },
@@ -206,6 +242,12 @@
       "kind": "source-config"
     },
     {
+      "path": "lib/discovery.ts",
+      "sha256": "d125106d01706a7ffadc06db15f34cc2751d7cb6f983a13665e00fa8c23eff20",
+      "bytes": 2187,
+      "kind": "source-config"
+    },
+    {
       "path": "lib/paths.ts",
       "sha256": "7dfe85564b609b80794f074bec582554b8a4b9424681cd2312e0cd1466e02c27",
       "bytes": 133,
@@ -237,8 +279,8 @@
     },
     {
       "path": "package.json",
-      "sha256": "dd2dae25c49ef1f8357821652be558af30c8610e8cb2fb5b1c5507dde500d329",
-      "bytes": 1513,
+      "sha256": "46ad9d7d13132b40eeee50c734297be6bca91e98b3b433e310fa43e1aeb3db46",
+      "bytes": 1540,
       "kind": "source-config"
     },
     {
@@ -255,8 +297,8 @@
     },
     {
       "path": "public/curated-researcher-profiles.json",
-      "sha256": "72e169ce6ba9996f698a316f91ecbb937ac5f828bbc0e323f798b77cf25ded04",
-      "bytes": 6641,
+      "sha256": "1c6c5a223fecf5cd2212cb594f341adace2664038939b513515e96b117c30f18",
+      "bytes": 12313,
       "kind": "public-data"
     },
     {
@@ -285,8 +327,8 @@
     },
     {
       "path": "public/research-geography-review-2026-12-31.json",
-      "sha256": "308cf34425afb20fae1a6f21fff1b63b489dc856425e985f8d82ec67a518ecd6",
-      "bytes": 7341,
+      "sha256": "2c591aebfccebd52c2d9ef184dce3efa295f5284e0978ab65102761655f61516",
+      "bytes": 12061,
       "kind": "public-data"
     },
     {
@@ -297,8 +339,8 @@
     },
     {
       "path": "public/verified-water-sd-studies.json",
-      "sha256": "90b203b987611ed22633ddd72a4e3980464b2f0509434866f47c3c67a420c6a1",
-      "bytes": 76334,
+      "sha256": "360b659e9337b046a4bde7d19f45f774f73e79646e0fcac769d8670c6af5ce27",
+      "bytes": 94381,
       "kind": "public-data"
     },
     {
@@ -309,14 +351,14 @@
     },
     {
       "path": "public/water-ways-knowledge-graph.json",
-      "sha256": "0ec284784aa54fdb65f227385b76b6a64e5548257a577ffab90aefbd1fa653b2",
-      "bytes": 212809,
+      "sha256": "6e97abd4e3764b517677acf9aee8e68cd29b985ce24618d8cb255c196f57b8d5",
+      "bytes": 260618,
       "kind": "public-data"
     },
     {
       "path": "public/water-ways.bib",
-      "sha256": "58d5cc40694c88cdc835e72370539c43bb51b223a7a9c7112bb5b268a349865e",
-      "bytes": 357,
+      "sha256": "710e927ae4a3837fcf0916e1d6f252fd9f16b71b7c93c12db602a023787ef5da",
+      "bytes": 349,
       "kind": "public-data"
     },
     {
@@ -338,9 +380,21 @@
       "kind": "source-config"
     },
     {
+      "path": "tests/baseline-evidence.json",
+      "sha256": "7f0b2aef4174a7899bbe8c07f2022b0ce182f6a1b8f3bb4164cab64f4a42ee4b",
+      "bytes": 2813,
+      "kind": "source-config"
+    },
+    {
+      "path": "tests/discovery.test.mjs",
+      "sha256": "c269521a2309653509a92234f6bbc539ca5d5626247ed844a1968ee364a871bc",
+      "bytes": 4122,
+      "kind": "source-config"
+    },
+    {
       "path": "tests/independent-release.test.mjs",
-      "sha256": "fb9a4e9216e7fa2ce2eeeba6c6d786e6dde89b496ebce9362da67cecbfebae40",
-      "bytes": 5579,
+      "sha256": "b75769310551bb08dffc24fe098dd3e0937b991cf07faef29020942d7bef49a4",
+      "bytes": 6086,
       "kind": "source-config"
     },
     {
@@ -359,6 +413,12 @@
       "path": "vendor/shadcn-tailwind-4.13.0.css",
       "sha256": "bc7d83425702955b4cb67cb14ede9d603f9d912376d57a2d81d661094d2a782a",
       "bytes": 16041,
+      "kind": "source-config"
+    },
+    {
+      "path": "wrangler.jsonc",
+      "sha256": "fd9f1fb84a411fb67112117774b992f5c8a8bc33940043e8b9b065043620e1d2",
+      "bytes": 402,
       "kind": "source-config"
     }
   ]

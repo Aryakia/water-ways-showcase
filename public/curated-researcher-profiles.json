@@ -169,6 +169,168 @@
       ],
       "profileUrl": "https://www.eng.uwo.ca/civil/faculty/simonovic_s/index.html",
       "family": "direct-sd"
+    },
+    {
+      "name": "Elmira Hassanzadeh",
+      "aliases": [],
+      "affiliation": "Polytechnique Montréal · Department of Civil, Geological and Mining Engineering",
+      "location": "Montreal, Canada",
+      "role": "Associate Professor",
+      "bio": "Research on hydroclimatology, integrated water-system modeling and climate impacts using scenarios. The cited Saskatchewan and Urmia papers use system dynamics.",
+      "methods": [
+        "System dynamics",
+        "Hydroclimatology",
+        "Integrated water modeling"
+      ],
+      "themes": [
+        "Climate change",
+        "Water allocation",
+        "Water resources"
+      ],
+      "profileUrl": "https://www.polymtl.ca/expertises/en/hassanzadeh-elmira",
+      "family": "direct-sd"
+    },
+    {
+      "name": "Allyson Beall King",
+      "aliases": [
+        "Allyson Beall"
+      ],
+      "affiliation": "Washington State University · School of the Environment",
+      "location": "Pullman, United States",
+      "role": "Professor",
+      "bio": "Uses participatory system dynamics and systems thinking to explore water and environmental issues.",
+      "methods": [
+        "System dynamics",
+        "Participatory modeling"
+      ],
+      "themes": [
+        "Water resources",
+        "Environmental systems"
+      ],
+      "profileUrl": "https://cahnrs.wsu.edu/people-directory/people/wsu-profile/abeall/",
+      "family": "direct-sd"
+    },
+    {
+      "name": "Janez Sušnik",
+      "aliases": [
+        "Janez Susnik"
+      ],
+      "affiliation": "IHE Delft Institute for Water Education",
+      "location": "Delft, Netherlands",
+      "role": "Associate Professor of Water Resources Management",
+      "bio": "Uses system dynamics and integrated modeling to examine water–energy–food interactions, policy, uncertainty and resources.",
+      "methods": [
+        "System dynamics",
+        "Integrated resource modeling",
+        "Scenario analysis"
+      ],
+      "themes": [
+        "Water–energy–food nexus",
+        "Water scarcity"
+      ],
+      "profileUrl": "https://www.un-ihe.org/people/staff/janez-susnik",
+      "family": "direct-sd"
+    },
+    {
+      "name": "Oz Sahin",
+      "aliases": [
+        "O. Sahin"
+      ],
+      "affiliation": "University of Queensland · Business School",
+      "location": "Brisbane, Australia",
+      "role": "Researcher in systems modeling",
+      "bio": "Researches systems modeling, resource nexus and adaptation; the cited study examines water supply, scarcity pricing and investment scenarios.",
+      "methods": [
+        "System dynamics",
+        "Nexus modeling",
+        "Scenario analysis"
+      ],
+      "themes": [
+        "Climate adaptation",
+        "Water pricing"
+      ],
+      "profileUrl": "https://business.uq.edu.au/profile/19482/oz-sahin",
+      "family": "direct-sd"
+    },
+    {
+      "name": "Patricia Gober",
+      "aliases": [],
+      "affiliation": "Arizona State University · School of Geographical Sciences and Urban Planning",
+      "location": "United States",
+      "role": "Professor emeritus",
+      "bio": "Studies water policy, climate impacts and urban water scenario modeling.",
+      "methods": [
+        "Scenario analysis",
+        "Water policy modeling"
+      ],
+      "themes": [
+        "Water policy",
+        "Climate adaptation",
+        "Urban water"
+      ],
+      "profileUrl": "https://sgsup.asu.edu/student-life/graduate-experience/fellowships-funding/pat-gober-water-prize",
+      "family": "direct-sd"
+    },
+    {
+      "name": "Kasun Hewage",
+      "aliases": [],
+      "affiliation": "University of British Columbia · Okanagan",
+      "location": "Kelowna, Canada",
+      "role": "Professor · FortisBC Smart Energy Chair",
+      "bio": "Studies smart energy, life-cycle assessment and infrastructure nexus topics.",
+      "methods": [
+        "Water–energy–carbon nexus",
+        "Life-cycle assessment",
+        "Systems modeling"
+      ],
+      "themes": [
+        "Smart energy",
+        "Municipal water"
+      ],
+      "profileUrl": "https://battery-innovation.ok.ubc.ca/about/research-team/kasun-hewage/",
+      "family": "direct-sd"
+    },
+    {
+      "name": "Rehan Sadiq",
+      "aliases": [],
+      "affiliation": "Nazarbayev University",
+      "location": "Astana, Kazakhstan",
+      "role": "Provost (appointed 2025) · formerly UBC Okanagan",
+      "bio": "Research includes water supply asset management, risk assessment, life-cycle assessment and the water-energy-carbon nexus. Institution is current context, not the location of the Penticton study.",
+      "methods": [
+        "Life-cycle assessment",
+        "Risk assessment",
+        "Systems modeling"
+      ],
+      "themes": [
+        "Water supply",
+        "Asset management",
+        "Water–energy–carbon nexus"
+      ],
+      "profileUrl": "https://nu.edu.kz/about/governance-strategy/administration/office-of-the-provost/",
+      "family": "direct-sd"
+    },
+    {
+      "name": "Evan G.R. Davies",
+      "aliases": [
+        "Evan Davies"
+      ],
+      "affiliation": "University of Alberta · Civil and Environmental Engineering",
+      "location": "Edmonton, Canada",
+      "role": "Professor",
+      "bio": "Uses system dynamics, integrated assessment and hydrological and policy modeling to examine urban and basin water availability and use.",
+      "methods": [
+        "System dynamics",
+        "Integrated water modeling",
+        "Policy modeling"
+      ],
+      "themes": [
+        "Urban water demand",
+        "Water allocation",
+        "Irrigation"
+      ],
+      "profileUrl": "https://apps.ualberta.ca/directory/person/edavies1",
+      "family": "direct-sd"
     }
   ]
 }

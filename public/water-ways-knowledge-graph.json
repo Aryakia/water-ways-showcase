@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "softwareVersion": "0.2.0",
-  "generatedAt": "2026-12-31T12:42:53.478Z",
+  "generatedAt": "2026-12-31T13:30:03.988Z",
   "description": "A provenance-aware graph connecting researchers, publications, water systems, methods, and affiliations. Affiliation geography is kept separate from research geography.",
   "nodes": {
     "researchers": [
@@ -66,6 +66,78 @@
         "affiliationId": "affiliation:curated-slobodan-p-simonovic",
         "profileUrl": "/researchers/slobodan-p-simonovic",
         "identitySourceUrl": "https://www.eng.uwo.ca/civil/faculty/simonovic_s/index.html",
+        "methodFamily": "direct-sd"
+      },
+      {
+        "id": "researcher:curated-elmira-hassanzadeh",
+        "name": "Elmira Hassanzadeh",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": "affiliation:curated-elmira-hassanzadeh",
+        "profileUrl": "/researchers/elmira-hassanzadeh",
+        "identitySourceUrl": "https://www.polymtl.ca/expertises/en/hassanzadeh-elmira",
+        "methodFamily": "direct-sd"
+      },
+      {
+        "id": "researcher:curated-allyson-beall-king",
+        "name": "Allyson Beall King",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": "affiliation:curated-allyson-beall-king",
+        "profileUrl": "/researchers/allyson-beall-king",
+        "identitySourceUrl": "https://cahnrs.wsu.edu/people-directory/people/wsu-profile/abeall/",
+        "methodFamily": "direct-sd"
+      },
+      {
+        "id": "researcher:curated-janez-susnik",
+        "name": "Janez Sušnik",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": "affiliation:curated-janez-susnik",
+        "profileUrl": "/researchers/janez-susnik",
+        "identitySourceUrl": "https://www.un-ihe.org/people/staff/janez-susnik",
+        "methodFamily": "direct-sd"
+      },
+      {
+        "id": "researcher:curated-oz-sahin",
+        "name": "Oz Sahin",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": "affiliation:curated-oz-sahin",
+        "profileUrl": "/researchers/oz-sahin",
+        "identitySourceUrl": "https://business.uq.edu.au/profile/19482/oz-sahin",
+        "methodFamily": "direct-sd"
+      },
+      {
+        "id": "researcher:curated-patricia-gober",
+        "name": "Patricia Gober",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": "affiliation:curated-patricia-gober",
+        "profileUrl": "/researchers/patricia-gober",
+        "identitySourceUrl": "https://sgsup.asu.edu/student-life/graduate-experience/fellowships-funding/pat-gober-water-prize",
+        "methodFamily": "direct-sd"
+      },
+      {
+        "id": "researcher:curated-kasun-hewage",
+        "name": "Kasun Hewage",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": "affiliation:curated-kasun-hewage",
+        "profileUrl": "/researchers/kasun-hewage",
+        "identitySourceUrl": "https://battery-innovation.ok.ubc.ca/about/research-team/kasun-hewage/",
+        "methodFamily": "direct-sd"
+      },
+      {
+        "id": "researcher:curated-rehan-sadiq",
+        "name": "Rehan Sadiq",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": "affiliation:curated-rehan-sadiq",
+        "profileUrl": "/researchers/rehan-sadiq",
+        "identitySourceUrl": "https://nu.edu.kz/about/governance-strategy/administration/office-of-the-provost/",
+        "methodFamily": "direct-sd"
+      },
+      {
+        "id": "researcher:curated-evan-g-r-davies",
+        "name": "Evan G.R. Davies",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": "affiliation:curated-evan-g-r-davies",
+        "profileUrl": "/researchers/evan-g-r-davies",
+        "identitySourceUrl": "https://apps.ualberta.ca/directory/person/edavies1",
         "methodFamily": "direct-sd"
       },
       {
@@ -524,6 +596,20 @@
         "profileUrl": "/researchers/alper-unal"
       },
       {
+        "id": "researcher:evidence-mahdi-zarghami",
+        "name": "Mahdi Zarghami",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": null,
+        "profileUrl": "/researchers/mahdi-zarghami"
+      },
+      {
+        "id": "researcher:evidence-yousef-hassanzadeh",
+        "name": "Yousef Hassanzadeh",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": null,
+        "profileUrl": "/researchers/yousef-hassanzadeh"
+      },
+      {
         "id": "researcher:evidence-nathalia-giraldo",
         "name": "Nathalia Niño Giraldo",
         "evidenceStatus": "publication-evidence",
@@ -655,13 +741,6 @@
         "evidenceStatus": "publication-evidence",
         "affiliationId": null,
         "profileUrl": "/researchers/pieter-van-der-zaag"
-      },
-      {
-        "id": "researcher:evidence-janez-susnik",
-        "name": "Janez Sušnik",
-        "evidenceStatus": "publication-evidence",
-        "affiliationId": null,
-        "profileUrl": "/researchers/janez-susnik"
       },
       {
         "id": "researcher:evidence-aklilu-tadesse",
@@ -935,6 +1014,132 @@
         "evidenceStatus": "publication-evidence",
         "affiliationId": null,
         "profileUrl": "/researchers/hossein-foroozand"
+      },
+      {
+        "id": "researcher:evidence-stacy-langsdale",
+        "name": "Stacy M. Langsdale",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": null,
+        "profileUrl": "/researchers/stacy-m-langsdale"
+      },
+      {
+        "id": "researcher:evidence-jeff-carmichael",
+        "name": "Jeff Carmichael",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": null,
+        "profileUrl": "/researchers/jeff-carmichael"
+      },
+      {
+        "id": "researcher:evidence-stewart-cohen",
+        "name": "Stewart J. Cohen",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": null,
+        "profileUrl": "/researchers/stewart-j-cohen"
+      },
+      {
+        "id": "researcher:evidence-craig-forster",
+        "name": "Craig B. Forster",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": null,
+        "profileUrl": "/researchers/craig-b-forster"
+      },
+      {
+        "id": "researcher:evidence-tina-neale",
+        "name": "Tina Neale",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": null,
+        "profileUrl": "/researchers/tina-neale"
+      },
+      {
+        "id": "researcher:evidence-amin-elshorbagy",
+        "name": "Amin Elshorbagy",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": null,
+        "profileUrl": "/researchers/amin-elshorbagy"
+      },
+      {
+        "id": "researcher:evidence-howard-wheater",
+        "name": "Howard Wheater",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": null,
+        "profileUrl": "/researchers/howard-wheater"
+      },
+      {
+        "id": "researcher:evidence-lydia-lyroudia",
+        "name": "Lydia S. Vamvakeridou-Lyroudia",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": null,
+        "profileUrl": "/researchers/lydia-s-vamvakeridou-lyroudia"
+      },
+      {
+        "id": "researcher:evidence-dragan-savic",
+        "name": "Dragan A. Savić",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": null,
+        "profileUrl": "/researchers/dragan-a-savic"
+      },
+      {
+        "id": "researcher:evidence-zoran-kapelan",
+        "name": "Zoran Kapelan",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": null,
+        "profileUrl": "/researchers/zoran-kapelan"
+      },
+      {
+        "id": "researcher:evidence-siems-siems",
+        "name": "R. S. Siems",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": null,
+        "profileUrl": "/researchers/r-s-siems"
+      },
+      {
+        "id": "researcher:evidence-rodney-stewart",
+        "name": "Rodney A. Stewart",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": null,
+        "profileUrl": "/researchers/rodney-a-stewart"
+      },
+      {
+        "id": "researcher:evidence-michael-porter",
+        "name": "Michael G. Porter",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": null,
+        "profileUrl": "/researchers/michael-g-porter"
+      },
+      {
+        "id": "researcher:evidence-gyan-shrestha",
+        "name": "Gyan Chhipi-Shrestha",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": null,
+        "profileUrl": "/researchers/gyan-chhipi-shrestha"
+      },
+      {
+        "id": "researcher:evidence-kai-wang",
+        "name": "Kai Wang",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": null,
+        "profileUrl": "/researchers/kai-wang"
+      },
+      {
+        "id": "researcher:evidence-junguo-liu",
+        "name": "Junguo Liu",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": null,
+        "profileUrl": "/researchers/junguo-liu"
+      },
+      {
+        "id": "researcher:evidence-hanyu-liu",
+        "name": "Hanyu Liu",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": null,
+        "profileUrl": "/researchers/hanyu-liu"
+      },
+      {
+        "id": "researcher:evidence-rui-xing",
+        "name": "Rui Xing",
+        "evidenceStatus": "publication-evidence",
+        "affiliationId": null,
+        "profileUrl": "/researchers/rui-xing"
       },
       {
         "id": "researcher:evidence-jefferson-rajah",
@@ -1244,6 +1449,20 @@
         "studyArea": "Lake Urmia Basin, Iran",
         "geographyStatus": "linked to existing representative Lake Urmia basin marker; exact study extent not verified",
         "methodFamily": "adjacent"
+      },
+      {
+        "id": "study:hassanzadeh-2012-urmia-decline",
+        "title": "Determining the Main Factors in Declining the Urmia Lake Level by Using System Dynamics Modeling",
+        "year": 2012,
+        "venue": "Water Resources Management 26(1), 129–145",
+        "sourceType": "peer-reviewed journal",
+        "sourceUrl": "https://doi.org/10.1007/s11269-011-9909-8",
+        "paperUrl": "https://publications.polymtl.ca/39726/",
+        "evidenceText": "Examines model-attributed precipitation, inflow and dam impacts; modeled attribution is not observed causal certainty.",
+        "evidenceStatus": "publication-evidence",
+        "studyArea": "Lake Urmia Basin, Iran",
+        "geographyStatus": "representative named study-area point mapped; model extent not verified",
+        "methodFamily": "direct-sd"
       },
       {
         "id": "study:nino-2020-pance",
@@ -1620,6 +1839,118 @@
         "studyArea": "Brazos River, Texas, United States (illustrative monitoring-network case)",
         "geographyStatus": "representative named study-area point mapped; model extent not verified",
         "methodFamily": "adjacent"
+      },
+      {
+        "id": "study:langsdale-2009-okanagan",
+        "title": "Exploring the Implications of Climate Change on Water Resources through Participatory Modeling: Case Study of the Okanagan Basin, British Columbia",
+        "year": 2009,
+        "venue": "Journal of Water Resources Planning and Management 135(5), 373–381",
+        "sourceType": "peer-reviewed journal",
+        "sourceUrl": "https://doi.org/10.1061/(ASCE)0733-9496(2009)135:5(373)",
+        "paperUrl": null,
+        "evidenceText": "Five workshops explored water-resource scenarios under changing climate and demand; scenarios do not establish predictive certainty.",
+        "evidenceStatus": "publication-evidence",
+        "studyArea": "Okanagan Basin, British Columbia, Canada",
+        "geographyStatus": "representative named study-area point mapped; model extent not verified",
+        "methodFamily": "participatory"
+      },
+      {
+        "id": "study:hassanzadeh-2014-saskatchewan",
+        "title": "Managing water in complex systems: An integrated water resources model for Saskatchewan, Canada",
+        "year": 2014,
+        "venue": "Environmental Modelling & Software 58, 12–26",
+        "sourceType": "peer-reviewed journal",
+        "sourceUrl": "https://doi.org/10.1016/j.envsoft.2014.03.015",
+        "paperUrl": "https://publications.polymtl.ca/39721/",
+        "evidenceText": "Emulates a water-allocation model and incorporates irrigation and economic sectors to explore integrated water management.",
+        "evidenceStatus": "publication-evidence",
+        "studyArea": "Saskatchewan portion of the Saskatchewan River Basin, Canada",
+        "geographyStatus": "representative named study-area point mapped; model extent not verified",
+        "methodFamily": "direct-sd"
+      },
+      {
+        "id": "study:susnik-2012-kairouan",
+        "title": "Integrated System Dynamics Modelling for water scarcity assessment: Case study of the Kairouan region",
+        "year": 2012,
+        "venue": "Science of the Total Environment 440, 290–306",
+        "sourceType": "peer-reviewed journal",
+        "sourceUrl": "https://doi.org/10.1016/j.scitotenv.2012.05.085",
+        "paperUrl": "https://pubmed.ncbi.nlm.nih.gov/22721510/",
+        "evidenceText": "Models water demand, recharge and groundwater depletion, examining policy scenarios for regional scarcity.",
+        "evidenceStatus": "publication-evidence",
+        "studyArea": "Merguellil catchment / Kairouan region, Tunisia",
+        "geographyStatus": "representative named study-area point mapped; model extent not verified",
+        "methodFamily": "direct-sd"
+      },
+      {
+        "id": "study:sahin-2016-seq-water-grid",
+        "title": "Paradigm shift to enhanced water supply planning through augmented grids, scarcity pricing and adaptive factory water: A system dynamics approach",
+        "year": 2016,
+        "venue": "Environmental Modelling & Software 75, 348–361",
+        "sourceType": "peer-reviewed journal",
+        "sourceUrl": "https://doi.org/10.1016/j.envsoft.2014.05.018",
+        "paperUrl": null,
+        "evidenceText": "Explores demand, water supply, infrastructure investment and scarcity pricing under drought scenarios.",
+        "evidenceStatus": "publication-evidence",
+        "studyArea": "South East Queensland bulk water supply system, Australia",
+        "geographyStatus": "representative named study-area point mapped; model extent not verified",
+        "methodFamily": "direct-sd"
+      },
+      {
+        "id": "study:chhipi-shrestha-2017-penticton-wec",
+        "title": "Water–Energy–Carbon Nexus Modeling for Urban Water Systems: System Dynamics Approach",
+        "year": 2017,
+        "venue": "Journal of Water Resources Planning and Management 143(6), 04017016",
+        "sourceType": "peer-reviewed journal",
+        "sourceUrl": "https://doi.org/10.1061/(ASCE)WR.1943-5452.0000765",
+        "paperUrl": null,
+        "evidenceText": "Validation against 2005–2014 municipal water and energy data; explores end-use interventions, consumption and emissions.",
+        "evidenceStatus": "publication-evidence",
+        "studyArea": "Penticton municipal water system, British Columbia, Canada",
+        "geographyStatus": "representative named study-area point mapped; model extent not verified",
+        "methodFamily": "direct-sd"
+      },
+      {
+        "id": "study:wang-2018-calgary-water",
+        "title": "Municipal water planning and management with an end-use based simulation model",
+        "year": 2018,
+        "venue": "Environmental Modelling & Software 101, 204–217",
+        "sourceType": "peer-reviewed journal",
+        "sourceUrl": "https://doi.org/10.1016/j.envsoft.2017.12.024",
+        "paperUrl": "https://www.sciencedirect.com/science/article/pii/S136481521730556X",
+        "evidenceText": "Historical validation and weekly water demand across ten end uses to 2040 under climate, population and conservation scenarios.",
+        "evidenceStatus": "publication-evidence",
+        "studyArea": "Calgary municipal water system, Alberta, Canada",
+        "geographyStatus": "representative named study-area point mapped; model extent not verified",
+        "methodFamily": "direct-sd"
+      },
+      {
+        "id": "study:wang-2019-bow-brim",
+        "title": "Integrated water resources management and modeling: A case study of Bow river basin, Canada",
+        "year": 2019,
+        "venue": "Journal of Cleaner Production 240, 118242",
+        "sourceType": "peer-reviewed journal",
+        "sourceUrl": "https://doi.org/10.1016/j.jclepro.2019.118242",
+        "paperUrl": "https://www.sciencedirect.com/science/article/abs/pii/S0959652619331129",
+        "evidenceText": "Explores water allocation across municipal, agricultural, power and environmental uses under alternative scenarios.",
+        "evidenceStatus": "publication-evidence",
+        "studyArea": "Bow River Basin, Alberta, Canada",
+        "geographyStatus": "representative named study-area point mapped; model extent not verified",
+        "methodFamily": "direct-sd"
+      },
+      {
+        "id": "study:liu-2025-edmonton-ewds",
+        "title": "Forecasting municipal water demands: Evaluating the impacts of population growth, climate change, and conservation policies on water end-use",
+        "year": 2025,
+        "venue": "Sustainable Cities and Society 130, 106581",
+        "sourceType": "peer-reviewed journal",
+        "sourceUrl": "https://doi.org/10.1016/j.scs.2025.106581",
+        "paperUrl": "https://www.sciencedirect.com/science/article/pii/S221067072500455X",
+        "evidenceText": "Historical validation and weekly municipal water demand scenarios to 2100 under population, climate and conservation alternatives.",
+        "evidenceStatus": "publication-evidence",
+        "studyArea": "Edmonton municipal water system, Alberta, Canada",
+        "geographyStatus": "representative named study-area point mapped; model extent not verified",
+        "methodFamily": "direct-sd"
       },
       {
         "id": "study:rajah-2023-transboundary-groundwater",
@@ -2240,6 +2571,126 @@
         "geographyNote": "Representative USGS Brazos River gauge at Waco (NAD83); the 2021 paper uses 12 Brazos gauges as an illustrative case. This marker does not assert that this particular station was among the selected gauges. Adjacent hydrology, not SD. HydroBASINS level 3 is the unique enclosing polygon in the atlas’s simplified GIS layer, not the publication’s boundary.",
         "geographyEvidenceUrl": "https://waterqualitydata.epa.gov/provider/NWIS/USGS-TX/USGS-08096500/",
         "coordinateMeaning": "representative study-area point; independent contextual polygon"
+      },
+      {
+        "id": "water-system:okanagan-basin",
+        "name": "Okanagan Basin",
+        "systemType": "river basin / watershed",
+        "countries": [
+          "Canada"
+        ],
+        "latitude": 49.8861111,
+        "longitude": -119.4994444,
+        "hydrobasinId": "7030014930",
+        "boundaryEdition": "HydroBASINS v1c level 3",
+        "geographyNote": "Representative Environment Canada Okanagan Lake gauge at Kelowna; watershed anchor, not study extent. HydroBASINS level 3 is the uniquely enclosing contextual unit verified against the existing layer, not the study boundary.",
+        "geographyEvidenceUrl": "https://wateroffice.ec.gc.ca/station_metadata/reference_index_e.html?stnNum=08NM083",
+        "coordinateMeaning": "representative study-area point; independent contextual polygon"
+      },
+      {
+        "id": "water-system:saskatchewan-river-basin",
+        "name": "Saskatchewan portion of Saskatchewan River Basin",
+        "systemType": "river basin",
+        "countries": [
+          "Canada"
+        ],
+        "latitude": 52.1405556,
+        "longitude": -106.6441667,
+        "hydrobasinId": "7030022240",
+        "boundaryEdition": "HydroBASINS v1c level 3",
+        "geographyNote": "Representative Environment Canada river gauge in Saskatchewan, not entire basin extent. HydroBASINS level 3 is the uniquely enclosing contextual unit verified against the existing layer, not the study boundary.",
+        "geographyEvidenceUrl": "https://wateroffice.ec.gc.ca/station_metadata/reference_index_e.html?stnNum=05HC001",
+        "coordinateMeaning": "representative study-area point; independent contextual polygon"
+      },
+      {
+        "id": "water-system:merguellil-kairouan",
+        "name": "Merguellil catchment / Kairouan aquifer",
+        "systemType": "catchment / aquifer",
+        "countries": [
+          "Tunisia"
+        ],
+        "latitude": 35.5833333,
+        "longitude": 9.75,
+        "hydrobasinId": "1030029810",
+        "boundaryEdition": "HydroBASINS v1c level 3",
+        "geographyNote": "Named Merguellil catchment/Kairouan regional marker supported by IAEA-hosted hydrogeographic publication; not catchment or aquifer centroid. HydroBASINS level 3 is the uniquely enclosing contextual unit verified against the existing layer, not the study boundary.",
+        "geographyEvidenceUrl": "https://gnssn.iaea.org/main/NCP/Tunisia/LRAE/Documents/Publications/2007/Safouan%20ben%20ammmar%20et%20Zouari%202007.pdf#page=1",
+        "coordinateMeaning": "representative study-area point; independent contextual polygon"
+      },
+      {
+        "id": "water-system:south-east-queensland-water-grid",
+        "name": "South East Queensland bulk water supply system",
+        "systemType": "regional bulk water supply",
+        "countries": [
+          "Australia"
+        ],
+        "latitude": -27.25,
+        "longitude": 152.5166667,
+        "hydrobasinId": "5030067860",
+        "boundaryEdition": "HydroBASINS v1c level 3",
+        "geographyNote": "Representative Lake Wivenhoe reservoir from official Queensland gazetteer; not network, watershed or grid extent. HydroBASINS level 3 is the uniquely enclosing contextual unit verified against the existing layer, not the study boundary.",
+        "geographyEvidenceUrl": "https://spatial-gis.information.qld.gov.au/arcgis/rest/services/Location/QldPlaceNames/MapServer/0/query?where=REF_NO%3D37792&outFields=*&f=pjson",
+        "coordinateMeaning": "representative study-area point; independent contextual polygon"
+      },
+      {
+        "id": "water-system:penticton-urban-water",
+        "name": "Penticton urban water system",
+        "systemType": "municipal water system",
+        "countries": [
+          "Canada"
+        ],
+        "latitude": 49.500833,
+        "longitude": -119.593889,
+        "hydrobasinId": "7030014930",
+        "boundaryEdition": "HydroBASINS v1c level 3",
+        "geographyNote": "Representative official city coordinate; distinct municipal case in the same contextual level-3 unit as Okanagan Basin; not service boundary. HydroBASINS level 3 is the uniquely enclosing contextual unit verified against the existing layer, not the study boundary.",
+        "geographyEvidenceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=JCVCH",
+        "coordinateMeaning": "representative study-area point; independent contextual polygon"
+      },
+      {
+        "id": "water-system:calgary-municipal-water",
+        "name": "Calgary Municipal Water System",
+        "systemType": "municipal water system",
+        "countries": [
+          "Canada"
+        ],
+        "latitude": 51.0458333,
+        "longitude": -114.0574999,
+        "hydrobasinId": "7030022240",
+        "boundaryEdition": "HydroBASINS v1c level 3",
+        "geographyNote": "Representative official city coordinate, not municipal service or water-network boundary. HydroBASINS level 3 is the uniquely enclosing contextual unit verified against the existing layer, not the study boundary.",
+        "geographyEvidenceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=IAKID&wbdisable=true",
+        "coordinateMeaning": "representative study-area point; independent contextual polygon"
+      },
+      {
+        "id": "water-system:bow-river-basin-alberta",
+        "name": "Bow River Basin, Alberta",
+        "systemType": "river basin",
+        "countries": [
+          "Canada"
+        ],
+        "latitude": 51.1722222,
+        "longitude": -115.5716667,
+        "hydrobasinId": "7030022240",
+        "boundaryEdition": "HydroBASINS v1c level 3",
+        "geographyNote": "Representative Environment Canada Bow River gauge at Banff; not full basin extent. HydroBASINS level 3 is the uniquely enclosing contextual unit verified against the existing layer, not the study boundary.",
+        "geographyEvidenceUrl": "https://wateroffice.ec.gc.ca/station_metadata/reference_index_e.html?stnNum=05BB001",
+        "coordinateMeaning": "representative study-area point; independent contextual polygon"
+      },
+      {
+        "id": "water-system:edmonton-municipal-water",
+        "name": "Edmonton Municipal Water System",
+        "systemType": "municipal water system",
+        "countries": [
+          "Canada"
+        ],
+        "latitude": 53.5344445,
+        "longitude": -113.4902778,
+        "hydrobasinId": "7030022240",
+        "boundaryEdition": "HydroBASINS v1c level 3",
+        "geographyNote": "Representative official city coordinate; not municipal service or water-network boundary. HydroBASINS level 3 is the uniquely enclosing contextual unit verified against the existing layer, not the study boundary.",
+        "geographyEvidenceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=IACMP",
+        "coordinateMeaning": "representative study-area point; independent contextual polygon"
       }
     ],
     "methods": [
@@ -2328,6 +2779,18 @@
         "name": "Information theory / hydrological monitoring design"
       },
       {
+        "id": "method:participatory-quantitative-system-dynamics",
+        "name": "Participatory quantitative system dynamics"
+      },
+      {
+        "id": "method:quantitative-lumped-system-dynamics",
+        "name": "Quantitative lumped system dynamics"
+      },
+      {
+        "id": "method:hybrid-system-dynamics-ann-and-regression",
+        "name": "Hybrid system dynamics, ANN and regression"
+      },
+      {
         "id": "method:system-dynamics-and-exploratory-modeling",
         "name": "System dynamics and exploratory modeling"
       },
@@ -2396,6 +2859,62 @@
         "name": "Western University · Department of Civil and Environmental Engineering",
         "location": "London, Ontario, Canada",
         "sourceUrl": "https://www.eng.uwo.ca/civil/faculty/simonovic_s/index.html",
+        "coordinateMeaning": "professional-context-not-research-geography"
+      },
+      {
+        "id": "affiliation:curated-elmira-hassanzadeh",
+        "name": "Polytechnique Montréal · Department of Civil, Geological and Mining Engineering",
+        "location": "Montreal, Canada",
+        "sourceUrl": "https://www.polymtl.ca/expertises/en/hassanzadeh-elmira",
+        "coordinateMeaning": "professional-context-not-research-geography"
+      },
+      {
+        "id": "affiliation:curated-allyson-beall-king",
+        "name": "Washington State University · School of the Environment",
+        "location": "Pullman, United States",
+        "sourceUrl": "https://cahnrs.wsu.edu/people-directory/people/wsu-profile/abeall/",
+        "coordinateMeaning": "professional-context-not-research-geography"
+      },
+      {
+        "id": "affiliation:curated-janez-susnik",
+        "name": "IHE Delft Institute for Water Education",
+        "location": "Delft, Netherlands",
+        "sourceUrl": "https://www.un-ihe.org/people/staff/janez-susnik",
+        "coordinateMeaning": "professional-context-not-research-geography"
+      },
+      {
+        "id": "affiliation:curated-oz-sahin",
+        "name": "University of Queensland · Business School",
+        "location": "Brisbane, Australia",
+        "sourceUrl": "https://business.uq.edu.au/profile/19482/oz-sahin",
+        "coordinateMeaning": "professional-context-not-research-geography"
+      },
+      {
+        "id": "affiliation:curated-patricia-gober",
+        "name": "Arizona State University · School of Geographical Sciences and Urban Planning",
+        "location": "United States",
+        "sourceUrl": "https://sgsup.asu.edu/student-life/graduate-experience/fellowships-funding/pat-gober-water-prize",
+        "coordinateMeaning": "professional-context-not-research-geography"
+      },
+      {
+        "id": "affiliation:curated-kasun-hewage",
+        "name": "University of British Columbia · Okanagan",
+        "location": "Kelowna, Canada",
+        "sourceUrl": "https://battery-innovation.ok.ubc.ca/about/research-team/kasun-hewage/",
+        "coordinateMeaning": "professional-context-not-research-geography"
+      },
+      {
+        "id": "affiliation:curated-rehan-sadiq",
+        "name": "Nazarbayev University",
+        "location": "Astana, Kazakhstan",
+        "sourceUrl": "https://nu.edu.kz/about/governance-strategy/administration/office-of-the-provost/",
+        "coordinateMeaning": "professional-context-not-research-geography"
+      },
+      {
+        "id": "affiliation:curated-evan-g-r-davies",
+        "name": "University of Alberta · Civil and Environmental Engineering",
+        "location": "Edmonton, Canada",
+        "sourceUrl": "https://apps.ualberta.ca/directory/person/edavies1",
         "coordinateMeaning": "professional-context-not-research-geography"
       }
     ]
@@ -2773,6 +3292,21 @@
         "relationship": "author"
       },
       {
+        "researcherId": "researcher:curated-elmira-hassanzadeh",
+        "studyId": "study:hassanzadeh-2012-urmia-decline",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:evidence-mahdi-zarghami",
+        "studyId": "study:hassanzadeh-2012-urmia-decline",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:evidence-yousef-hassanzadeh",
+        "studyId": "study:hassanzadeh-2012-urmia-decline",
+        "relationship": "author"
+      },
+      {
         "researcherId": "researcher:evidence-nathalia-giraldo",
         "studyId": "study:nino-2020-pance",
         "relationship": "author"
@@ -2893,7 +3427,7 @@
         "relationship": "author"
       },
       {
-        "researcherId": "researcher:evidence-janez-susnik",
+        "researcherId": "researcher:curated-janez-susnik",
         "studyId": "study:amorocho-daza-2024-lielupe",
         "relationship": "author"
       },
@@ -2908,12 +3442,12 @@
         "relationship": "author"
       },
       {
-        "researcherId": "researcher:evidence-janez-susnik",
+        "researcherId": "researcher:curated-janez-susnik",
         "studyId": "study:he-2026-inkomati",
         "relationship": "author"
       },
       {
-        "researcherId": "researcher:evidence-janez-susnik",
+        "researcherId": "researcher:curated-janez-susnik",
         "studyId": "study:susnik-2026-inkomati",
         "relationship": "author"
       },
@@ -3220,6 +3754,151 @@
       {
         "researcherId": "researcher:curated-steven-weijs",
         "studyId": "study:foroozand-2021-monitoring",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:evidence-stacy-langsdale",
+        "studyId": "study:langsdale-2009-okanagan",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:curated-allyson-beall-king",
+        "studyId": "study:langsdale-2009-okanagan",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:evidence-jeff-carmichael",
+        "studyId": "study:langsdale-2009-okanagan",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:evidence-stewart-cohen",
+        "studyId": "study:langsdale-2009-okanagan",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:evidence-craig-forster",
+        "studyId": "study:langsdale-2009-okanagan",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:evidence-tina-neale",
+        "studyId": "study:langsdale-2009-okanagan",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:curated-elmira-hassanzadeh",
+        "studyId": "study:hassanzadeh-2014-saskatchewan",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:evidence-amin-elshorbagy",
+        "studyId": "study:hassanzadeh-2014-saskatchewan",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:evidence-howard-wheater",
+        "studyId": "study:hassanzadeh-2014-saskatchewan",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:curated-patricia-gober",
+        "studyId": "study:hassanzadeh-2014-saskatchewan",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:curated-janez-susnik",
+        "studyId": "study:susnik-2012-kairouan",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:evidence-lydia-lyroudia",
+        "studyId": "study:susnik-2012-kairouan",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:evidence-dragan-savic",
+        "studyId": "study:susnik-2012-kairouan",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:evidence-zoran-kapelan",
+        "studyId": "study:susnik-2012-kairouan",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:curated-oz-sahin",
+        "studyId": "study:sahin-2016-seq-water-grid",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:evidence-siems-siems",
+        "studyId": "study:sahin-2016-seq-water-grid",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:evidence-rodney-stewart",
+        "studyId": "study:sahin-2016-seq-water-grid",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:evidence-michael-porter",
+        "studyId": "study:sahin-2016-seq-water-grid",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:evidence-gyan-shrestha",
+        "studyId": "study:chhipi-shrestha-2017-penticton-wec",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:curated-kasun-hewage",
+        "studyId": "study:chhipi-shrestha-2017-penticton-wec",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:curated-rehan-sadiq",
+        "studyId": "study:chhipi-shrestha-2017-penticton-wec",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:evidence-kai-wang",
+        "studyId": "study:wang-2018-calgary-water",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:curated-evan-g-r-davies",
+        "studyId": "study:wang-2018-calgary-water",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:evidence-kai-wang",
+        "studyId": "study:wang-2019-bow-brim",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:curated-evan-g-r-davies",
+        "studyId": "study:wang-2019-bow-brim",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:evidence-junguo-liu",
+        "studyId": "study:wang-2019-bow-brim",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:evidence-hanyu-liu",
+        "studyId": "study:liu-2025-edmonton-ewds",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:evidence-rui-xing",
+        "studyId": "study:liu-2025-edmonton-ewds",
+        "relationship": "author"
+      },
+      {
+        "researcherId": "researcher:curated-evan-g-r-davies",
+        "studyId": "study:liu-2025-edmonton-ewds",
         "relationship": "author"
       },
       {
@@ -3566,6 +4245,18 @@
         "boundaryEdition": "HydroBASINS v1c level 3",
         "evidenceText": "Case study examines agricultural expansion, snow drought and river inflows (1985–2020) in the Lake Urmia basin. This is adjacent hydrology, not a native SD study.",
         "evidenceUrl": "https://doi.org/10.1038/s41598-025-21735-7",
+        "reviewStatus": "publication-evidence",
+        "reviewedAt": "2026-12-31"
+      },
+      {
+        "studyId": "study:hassanzadeh-2012-urmia-decline",
+        "waterSystemId": "water-system:lake-urmia-basin",
+        "relationship": "studies",
+        "matchType": "source-named-system-with-representative-level-3-context",
+        "hydrobasinId": "2030068690",
+        "boundaryEdition": "HydroBASINS v1c level 3",
+        "evidenceText": "Examines model-attributed precipitation, inflow and dam impacts; modeled attribution is not observed causal certainty.",
+        "evidenceUrl": "https://publications.polymtl.ca/39726/",
         "reviewStatus": "publication-evidence",
         "reviewedAt": "2026-12-31"
       },
@@ -3957,6 +4648,118 @@
         "reviewStatus": "publication-evidence",
         "reviewedAt": "2026-12-31",
         "geographyEvidenceUrl": "https://waterqualitydata.epa.gov/provider/NWIS/USGS-TX/USGS-08096500/",
+        "coordinateMeaning": "representative study-area point; independent contextual polygon"
+      },
+      {
+        "studyId": "study:langsdale-2009-okanagan",
+        "waterSystemId": "water-system:okanagan-basin",
+        "relationship": "studies",
+        "matchType": "source-named-system-with-representative-level-3-context",
+        "hydrobasinId": "7030014930",
+        "boundaryEdition": "HydroBASINS v1c level 3",
+        "evidenceText": "Five workshops explored water-resource scenarios under changing climate and demand; scenarios do not establish predictive certainty.",
+        "evidenceUrl": "https://doi.org/10.1061/(ASCE)0733-9496(2009)135:5(373)",
+        "reviewStatus": "publication-evidence",
+        "reviewedAt": "2026-12-31",
+        "geographyEvidenceUrl": "https://wateroffice.ec.gc.ca/station_metadata/reference_index_e.html?stnNum=08NM083",
+        "coordinateMeaning": "representative study-area point; independent contextual polygon"
+      },
+      {
+        "studyId": "study:hassanzadeh-2014-saskatchewan",
+        "waterSystemId": "water-system:saskatchewan-river-basin",
+        "relationship": "studies",
+        "matchType": "source-named-system-with-representative-level-3-context",
+        "hydrobasinId": "7030022240",
+        "boundaryEdition": "HydroBASINS v1c level 3",
+        "evidenceText": "Emulates a water-allocation model and incorporates irrigation and economic sectors to explore integrated water management.",
+        "evidenceUrl": "https://publications.polymtl.ca/39721/",
+        "reviewStatus": "publication-evidence",
+        "reviewedAt": "2026-12-31",
+        "geographyEvidenceUrl": "https://wateroffice.ec.gc.ca/station_metadata/reference_index_e.html?stnNum=05HC001",
+        "coordinateMeaning": "representative study-area point; independent contextual polygon"
+      },
+      {
+        "studyId": "study:susnik-2012-kairouan",
+        "waterSystemId": "water-system:merguellil-kairouan",
+        "relationship": "studies",
+        "matchType": "source-named-system-with-representative-level-3-context",
+        "hydrobasinId": "1030029810",
+        "boundaryEdition": "HydroBASINS v1c level 3",
+        "evidenceText": "Models water demand, recharge and groundwater depletion, examining policy scenarios for regional scarcity.",
+        "evidenceUrl": "https://pubmed.ncbi.nlm.nih.gov/22721510/",
+        "reviewStatus": "publication-evidence",
+        "reviewedAt": "2026-12-31",
+        "geographyEvidenceUrl": "https://gnssn.iaea.org/main/NCP/Tunisia/LRAE/Documents/Publications/2007/Safouan%20ben%20ammmar%20et%20Zouari%202007.pdf#page=1",
+        "coordinateMeaning": "representative study-area point; independent contextual polygon"
+      },
+      {
+        "studyId": "study:sahin-2016-seq-water-grid",
+        "waterSystemId": "water-system:south-east-queensland-water-grid",
+        "relationship": "studies",
+        "matchType": "source-named-system-with-representative-level-3-context",
+        "hydrobasinId": "5030067860",
+        "boundaryEdition": "HydroBASINS v1c level 3",
+        "evidenceText": "Explores demand, water supply, infrastructure investment and scarcity pricing under drought scenarios.",
+        "evidenceUrl": "https://doi.org/10.1016/j.envsoft.2014.05.018",
+        "reviewStatus": "publication-evidence",
+        "reviewedAt": "2026-12-31",
+        "geographyEvidenceUrl": "https://spatial-gis.information.qld.gov.au/arcgis/rest/services/Location/QldPlaceNames/MapServer/0/query?where=REF_NO%3D37792&outFields=*&f=pjson",
+        "coordinateMeaning": "representative study-area point; independent contextual polygon"
+      },
+      {
+        "studyId": "study:chhipi-shrestha-2017-penticton-wec",
+        "waterSystemId": "water-system:penticton-urban-water",
+        "relationship": "studies",
+        "matchType": "source-named-system-with-representative-level-3-context",
+        "hydrobasinId": "7030014930",
+        "boundaryEdition": "HydroBASINS v1c level 3",
+        "evidenceText": "Validation against 2005–2014 municipal water and energy data; explores end-use interventions, consumption and emissions.",
+        "evidenceUrl": "https://doi.org/10.1061/(ASCE)WR.1943-5452.0000765",
+        "reviewStatus": "publication-evidence",
+        "reviewedAt": "2026-12-31",
+        "geographyEvidenceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=JCVCH",
+        "coordinateMeaning": "representative study-area point; independent contextual polygon"
+      },
+      {
+        "studyId": "study:wang-2018-calgary-water",
+        "waterSystemId": "water-system:calgary-municipal-water",
+        "relationship": "studies",
+        "matchType": "source-named-system-with-representative-level-3-context",
+        "hydrobasinId": "7030022240",
+        "boundaryEdition": "HydroBASINS v1c level 3",
+        "evidenceText": "Historical validation and weekly water demand across ten end uses to 2040 under climate, population and conservation scenarios.",
+        "evidenceUrl": "https://www.sciencedirect.com/science/article/pii/S136481521730556X",
+        "reviewStatus": "publication-evidence",
+        "reviewedAt": "2026-12-31",
+        "geographyEvidenceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=IAKID&wbdisable=true",
+        "coordinateMeaning": "representative study-area point; independent contextual polygon"
+      },
+      {
+        "studyId": "study:wang-2019-bow-brim",
+        "waterSystemId": "water-system:bow-river-basin-alberta",
+        "relationship": "studies",
+        "matchType": "source-named-system-with-representative-level-3-context",
+        "hydrobasinId": "7030022240",
+        "boundaryEdition": "HydroBASINS v1c level 3",
+        "evidenceText": "Explores water allocation across municipal, agricultural, power and environmental uses under alternative scenarios.",
+        "evidenceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S0959652619331129",
+        "reviewStatus": "publication-evidence",
+        "reviewedAt": "2026-12-31",
+        "geographyEvidenceUrl": "https://wateroffice.ec.gc.ca/station_metadata/reference_index_e.html?stnNum=05BB001",
+        "coordinateMeaning": "representative study-area point; independent contextual polygon"
+      },
+      {
+        "studyId": "study:liu-2025-edmonton-ewds",
+        "waterSystemId": "water-system:edmonton-municipal-water",
+        "relationship": "studies",
+        "matchType": "source-named-system-with-representative-level-3-context",
+        "hydrobasinId": "7030022240",
+        "boundaryEdition": "HydroBASINS v1c level 3",
+        "evidenceText": "Historical validation and weekly municipal water demand scenarios to 2100 under population, climate and conservation alternatives.",
+        "evidenceUrl": "https://www.sciencedirect.com/science/article/pii/S221067072500455X",
+        "reviewStatus": "publication-evidence",
+        "reviewedAt": "2026-12-31",
+        "geographyEvidenceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=IACMP",
         "coordinateMeaning": "representative study-area point; independent contextual polygon"
       }
     ],
@@ -4406,6 +5209,24 @@
         "evidenceStudyId": "study:shahbazi-2025-urmia-snow-drought"
       },
       {
+        "researcherId": "researcher:curated-elmira-hassanzadeh",
+        "methodId": "method:quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:hassanzadeh-2012-urmia-decline"
+      },
+      {
+        "researcherId": "researcher:evidence-mahdi-zarghami",
+        "methodId": "method:quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:hassanzadeh-2012-urmia-decline"
+      },
+      {
+        "researcherId": "researcher:evidence-yousef-hassanzadeh",
+        "methodId": "method:quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:hassanzadeh-2012-urmia-decline"
+      },
+      {
         "researcherId": "researcher:evidence-nathalia-giraldo",
         "methodId": "method:system-dynamics",
         "relationship": "uses-method",
@@ -4550,7 +5371,7 @@
         "evidenceStudyId": "study:amorocho-daza-2024-lielupe"
       },
       {
-        "researcherId": "researcher:evidence-janez-susnik",
+        "researcherId": "researcher:curated-janez-susnik",
         "methodId": "method:participatory-system-dynamics",
         "relationship": "uses-method",
         "evidenceStudyId": "study:amorocho-daza-2024-lielupe"
@@ -4568,13 +5389,13 @@
         "evidenceStudyId": "study:he-2026-inkomati"
       },
       {
-        "researcherId": "researcher:evidence-janez-susnik",
+        "researcherId": "researcher:curated-janez-susnik",
         "methodId": "method:participatory-system-dynamics",
         "relationship": "uses-method",
         "evidenceStudyId": "study:he-2026-inkomati"
       },
       {
-        "researcherId": "researcher:evidence-janez-susnik",
+        "researcherId": "researcher:curated-janez-susnik",
         "methodId": "method:system-dynamics-and-machine-learning",
         "relationship": "uses-method",
         "evidenceStudyId": "study:susnik-2026-inkomati"
@@ -4946,6 +5767,180 @@
         "evidenceStudyId": "study:foroozand-2021-monitoring"
       },
       {
+        "researcherId": "researcher:evidence-stacy-langsdale",
+        "methodId": "method:participatory-quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:langsdale-2009-okanagan"
+      },
+      {
+        "researcherId": "researcher:curated-allyson-beall-king",
+        "methodId": "method:participatory-quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:langsdale-2009-okanagan"
+      },
+      {
+        "researcherId": "researcher:evidence-jeff-carmichael",
+        "methodId": "method:participatory-quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:langsdale-2009-okanagan"
+      },
+      {
+        "researcherId": "researcher:evidence-stewart-cohen",
+        "methodId": "method:participatory-quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:langsdale-2009-okanagan"
+      },
+      {
+        "researcherId": "researcher:evidence-craig-forster",
+        "methodId": "method:participatory-quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:langsdale-2009-okanagan"
+      },
+      {
+        "researcherId": "researcher:evidence-tina-neale",
+        "methodId": "method:participatory-quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:langsdale-2009-okanagan"
+      },
+      {
+        "researcherId": "researcher:curated-elmira-hassanzadeh",
+        "methodId": "method:quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:hassanzadeh-2014-saskatchewan"
+      },
+      {
+        "researcherId": "researcher:evidence-amin-elshorbagy",
+        "methodId": "method:quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:hassanzadeh-2014-saskatchewan"
+      },
+      {
+        "researcherId": "researcher:evidence-howard-wheater",
+        "methodId": "method:quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:hassanzadeh-2014-saskatchewan"
+      },
+      {
+        "researcherId": "researcher:curated-patricia-gober",
+        "methodId": "method:quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:hassanzadeh-2014-saskatchewan"
+      },
+      {
+        "researcherId": "researcher:curated-janez-susnik",
+        "methodId": "method:quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:susnik-2012-kairouan"
+      },
+      {
+        "researcherId": "researcher:evidence-lydia-lyroudia",
+        "methodId": "method:quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:susnik-2012-kairouan"
+      },
+      {
+        "researcherId": "researcher:evidence-dragan-savic",
+        "methodId": "method:quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:susnik-2012-kairouan"
+      },
+      {
+        "researcherId": "researcher:evidence-zoran-kapelan",
+        "methodId": "method:quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:susnik-2012-kairouan"
+      },
+      {
+        "researcherId": "researcher:curated-oz-sahin",
+        "methodId": "method:quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:sahin-2016-seq-water-grid"
+      },
+      {
+        "researcherId": "researcher:evidence-siems-siems",
+        "methodId": "method:quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:sahin-2016-seq-water-grid"
+      },
+      {
+        "researcherId": "researcher:evidence-rodney-stewart",
+        "methodId": "method:quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:sahin-2016-seq-water-grid"
+      },
+      {
+        "researcherId": "researcher:evidence-michael-porter",
+        "methodId": "method:quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:sahin-2016-seq-water-grid"
+      },
+      {
+        "researcherId": "researcher:evidence-gyan-shrestha",
+        "methodId": "method:quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:chhipi-shrestha-2017-penticton-wec"
+      },
+      {
+        "researcherId": "researcher:curated-kasun-hewage",
+        "methodId": "method:quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:chhipi-shrestha-2017-penticton-wec"
+      },
+      {
+        "researcherId": "researcher:curated-rehan-sadiq",
+        "methodId": "method:quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:chhipi-shrestha-2017-penticton-wec"
+      },
+      {
+        "researcherId": "researcher:evidence-kai-wang",
+        "methodId": "method:quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:wang-2018-calgary-water"
+      },
+      {
+        "researcherId": "researcher:curated-evan-g-r-davies",
+        "methodId": "method:quantitative-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:wang-2018-calgary-water"
+      },
+      {
+        "researcherId": "researcher:evidence-kai-wang",
+        "methodId": "method:quantitative-lumped-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:wang-2019-bow-brim"
+      },
+      {
+        "researcherId": "researcher:curated-evan-g-r-davies",
+        "methodId": "method:quantitative-lumped-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:wang-2019-bow-brim"
+      },
+      {
+        "researcherId": "researcher:evidence-junguo-liu",
+        "methodId": "method:quantitative-lumped-system-dynamics",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:wang-2019-bow-brim"
+      },
+      {
+        "researcherId": "researcher:evidence-hanyu-liu",
+        "methodId": "method:hybrid-system-dynamics-ann-and-regression",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:liu-2025-edmonton-ewds"
+      },
+      {
+        "researcherId": "researcher:evidence-rui-xing",
+        "methodId": "method:hybrid-system-dynamics-ann-and-regression",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:liu-2025-edmonton-ewds"
+      },
+      {
+        "researcherId": "researcher:curated-evan-g-r-davies",
+        "methodId": "method:hybrid-system-dynamics-ann-and-regression",
+        "relationship": "uses-method",
+        "evidenceStudyId": "study:liu-2025-edmonton-ewds"
+      },
+      {
         "researcherId": "researcher:evidence-jefferson-rajah",
         "methodId": "method:participatory-system-dynamics",
         "relationship": "uses-method",
@@ -5106,6 +6101,46 @@
       {
         "researcherId": "researcher:curated-slobodan-p-simonovic",
         "affiliationId": "affiliation:curated-slobodan-p-simonovic",
+        "relationship": "curated-institutional-affiliation"
+      },
+      {
+        "researcherId": "researcher:curated-elmira-hassanzadeh",
+        "affiliationId": "affiliation:curated-elmira-hassanzadeh",
+        "relationship": "curated-institutional-affiliation"
+      },
+      {
+        "researcherId": "researcher:curated-allyson-beall-king",
+        "affiliationId": "affiliation:curated-allyson-beall-king",
+        "relationship": "curated-institutional-affiliation"
+      },
+      {
+        "researcherId": "researcher:curated-janez-susnik",
+        "affiliationId": "affiliation:curated-janez-susnik",
+        "relationship": "curated-institutional-affiliation"
+      },
+      {
+        "researcherId": "researcher:curated-oz-sahin",
+        "affiliationId": "affiliation:curated-oz-sahin",
+        "relationship": "curated-institutional-affiliation"
+      },
+      {
+        "researcherId": "researcher:curated-patricia-gober",
+        "affiliationId": "affiliation:curated-patricia-gober",
+        "relationship": "curated-institutional-affiliation"
+      },
+      {
+        "researcherId": "researcher:curated-kasun-hewage",
+        "affiliationId": "affiliation:curated-kasun-hewage",
+        "relationship": "curated-institutional-affiliation"
+      },
+      {
+        "researcherId": "researcher:curated-rehan-sadiq",
+        "affiliationId": "affiliation:curated-rehan-sadiq",
+        "relationship": "curated-institutional-affiliation"
+      },
+      {
+        "researcherId": "researcher:curated-evan-g-r-davies",
+        "affiliationId": "affiliation:curated-evan-g-r-davies",
         "relationship": "curated-institutional-affiliation"
       }
     ]

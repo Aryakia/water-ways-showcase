@@ -711,6 +711,32 @@
           ],
           "studyArea": "Lake Urmia Basin, Iran",
           "geographyStatus": "linked to existing representative Lake Urmia basin marker; exact study extent not verified"
+        },
+        {
+          "id": "hassanzadeh-2012-urmia-decline",
+          "title": "Determining the Main Factors in Declining the Urmia Lake Level by Using System Dynamics Modeling",
+          "year": 2012,
+          "venue": "Water Resources Management 26(1), 129–145",
+          "sourceType": "peer-reviewed journal",
+          "method": "Quantitative system dynamics",
+          "methodFamily": "direct-sd",
+          "evidence": "Examines model-attributed precipitation, inflow and dam impacts; modeled attribution is not observed causal certainty.",
+          "sourceUrl": "https://doi.org/10.1007/s11269-011-9909-8",
+          "authors": [
+            {
+              "name": "Elmira Hassanzadeh",
+              "profileUrl": "https://www.polymtl.ca/expertises/en/hassanzadeh-elmira"
+            },
+            {
+              "name": "Mahdi Zarghami"
+            },
+            {
+              "name": "Yousef Hassanzadeh"
+            }
+          ],
+          "studyArea": "Lake Urmia Basin, Iran",
+          "geographyStatus": "representative named study-area point mapped; model extent not verified",
+          "paperUrl": "https://publications.polymtl.ca/39726/"
         }
       ]
     },
@@ -1771,6 +1797,359 @@
           ],
           "studyArea": "Brazos River, Texas, United States (illustrative monitoring-network case)",
           "geographyStatus": "representative named study-area point mapped; model extent not verified"
+        }
+      ]
+    },
+    {
+      "id": "okanagan-basin",
+      "name": "Okanagan Basin",
+      "systemType": "river basin / watershed",
+      "countries": [
+        "Canada"
+      ],
+      "latitude": 49.8861111,
+      "longitude": -119.4994444,
+      "hydrobasinId": "7030014930",
+      "geographyNote": "Representative Environment Canada Okanagan Lake gauge at Kelowna; watershed anchor, not study extent. HydroBASINS level 3 is the uniquely enclosing contextual unit verified against the existing layer, not the study boundary.",
+      "geographySourceUrl": "https://wateroffice.ec.gc.ca/station_metadata/reference_index_e.html?stnNum=08NM083",
+      "coordinateMeaning": "representative study-area point; independent contextual polygon",
+      "studies": [
+        {
+          "id": "langsdale-2009-okanagan",
+          "title": "Exploring the Implications of Climate Change on Water Resources through Participatory Modeling: Case Study of the Okanagan Basin, British Columbia",
+          "year": 2009,
+          "venue": "Journal of Water Resources Planning and Management 135(5), 373–381",
+          "sourceType": "peer-reviewed journal",
+          "method": "Participatory quantitative system dynamics",
+          "methodFamily": "participatory",
+          "evidence": "Five workshops explored water-resource scenarios under changing climate and demand; scenarios do not establish predictive certainty.",
+          "sourceUrl": "https://doi.org/10.1061/(ASCE)0733-9496(2009)135:5(373)",
+          "authors": [
+            {
+              "name": "Stacy M. Langsdale"
+            },
+            {
+              "name": "Allyson Beall King",
+              "profileUrl": "https://cahnrs.wsu.edu/people-directory/people/wsu-profile/abeall/",
+              "asPublished": "Allyson Beall"
+            },
+            {
+              "name": "Jeff Carmichael"
+            },
+            {
+              "name": "Stewart J. Cohen"
+            },
+            {
+              "name": "Craig B. Forster"
+            },
+            {
+              "name": "Tina Neale"
+            }
+          ],
+          "studyArea": "Okanagan Basin, British Columbia, Canada",
+          "geographyStatus": "representative named study-area point mapped; model extent not verified",
+          "verificationSourceUrl": "https://www.obwb.ca/obwrid/docs/262_2006_Final_Report_OK_Basin.pdf#page=99"
+        }
+      ]
+    },
+    {
+      "id": "saskatchewan-river-basin",
+      "name": "Saskatchewan portion of Saskatchewan River Basin",
+      "systemType": "river basin",
+      "countries": [
+        "Canada"
+      ],
+      "latitude": 52.1405556,
+      "longitude": -106.6441667,
+      "hydrobasinId": "7030022240",
+      "geographyNote": "Representative Environment Canada river gauge in Saskatchewan, not entire basin extent. HydroBASINS level 3 is the uniquely enclosing contextual unit verified against the existing layer, not the study boundary.",
+      "geographySourceUrl": "https://wateroffice.ec.gc.ca/station_metadata/reference_index_e.html?stnNum=05HC001",
+      "coordinateMeaning": "representative study-area point; independent contextual polygon",
+      "studies": [
+        {
+          "id": "hassanzadeh-2014-saskatchewan",
+          "title": "Managing water in complex systems: An integrated water resources model for Saskatchewan, Canada",
+          "year": 2014,
+          "venue": "Environmental Modelling & Software 58, 12–26",
+          "sourceType": "peer-reviewed journal",
+          "method": "Quantitative system dynamics",
+          "methodFamily": "direct-sd",
+          "evidence": "Emulates a water-allocation model and incorporates irrigation and economic sectors to explore integrated water management.",
+          "sourceUrl": "https://doi.org/10.1016/j.envsoft.2014.03.015",
+          "authors": [
+            {
+              "name": "Elmira Hassanzadeh",
+              "profileUrl": "https://www.polymtl.ca/expertises/en/hassanzadeh-elmira"
+            },
+            {
+              "name": "Amin Elshorbagy"
+            },
+            {
+              "name": "Howard Wheater"
+            },
+            {
+              "name": "Patricia Gober",
+              "profileUrl": "https://sgsup.asu.edu/student-life/graduate-experience/fellowships-funding/pat-gober-water-prize"
+            }
+          ],
+          "studyArea": "Saskatchewan portion of the Saskatchewan River Basin, Canada",
+          "geographyStatus": "representative named study-area point mapped; model extent not verified",
+          "paperUrl": "https://publications.polymtl.ca/39721/"
+        }
+      ]
+    },
+    {
+      "id": "merguellil-kairouan",
+      "name": "Merguellil catchment / Kairouan aquifer",
+      "systemType": "catchment / aquifer",
+      "countries": [
+        "Tunisia"
+      ],
+      "latitude": 35.5833333,
+      "longitude": 9.75,
+      "hydrobasinId": "1030029810",
+      "geographyNote": "Named Merguellil catchment/Kairouan regional marker supported by IAEA-hosted hydrogeographic publication; not catchment or aquifer centroid. HydroBASINS level 3 is the uniquely enclosing contextual unit verified against the existing layer, not the study boundary.",
+      "geographySourceUrl": "https://gnssn.iaea.org/main/NCP/Tunisia/LRAE/Documents/Publications/2007/Safouan%20ben%20ammmar%20et%20Zouari%202007.pdf#page=1",
+      "coordinateMeaning": "representative study-area point; independent contextual polygon",
+      "studies": [
+        {
+          "id": "susnik-2012-kairouan",
+          "title": "Integrated System Dynamics Modelling for water scarcity assessment: Case study of the Kairouan region",
+          "year": 2012,
+          "venue": "Science of the Total Environment 440, 290–306",
+          "sourceType": "peer-reviewed journal",
+          "method": "Quantitative system dynamics",
+          "methodFamily": "direct-sd",
+          "evidence": "Models water demand, recharge and groundwater depletion, examining policy scenarios for regional scarcity.",
+          "sourceUrl": "https://doi.org/10.1016/j.scitotenv.2012.05.085",
+          "authors": [
+            {
+              "name": "Janez Sušnik",
+              "profileUrl": "https://www.un-ihe.org/people/staff/janez-susnik"
+            },
+            {
+              "name": "Lydia S. Vamvakeridou-Lyroudia"
+            },
+            {
+              "name": "Dragan A. Savić"
+            },
+            {
+              "name": "Zoran Kapelan"
+            }
+          ],
+          "studyArea": "Merguellil catchment / Kairouan region, Tunisia",
+          "geographyStatus": "representative named study-area point mapped; model extent not verified",
+          "paperUrl": "https://pubmed.ncbi.nlm.nih.gov/22721510/"
+        }
+      ]
+    },
+    {
+      "id": "south-east-queensland-water-grid",
+      "name": "South East Queensland bulk water supply system",
+      "systemType": "regional bulk water supply",
+      "countries": [
+        "Australia"
+      ],
+      "latitude": -27.25,
+      "longitude": 152.5166667,
+      "hydrobasinId": "5030067860",
+      "geographyNote": "Representative Lake Wivenhoe reservoir from official Queensland gazetteer; not network, watershed or grid extent. HydroBASINS level 3 is the uniquely enclosing contextual unit verified against the existing layer, not the study boundary.",
+      "geographySourceUrl": "https://spatial-gis.information.qld.gov.au/arcgis/rest/services/Location/QldPlaceNames/MapServer/0/query?where=REF_NO%3D37792&outFields=*&f=pjson",
+      "coordinateMeaning": "representative study-area point; independent contextual polygon",
+      "studies": [
+        {
+          "id": "sahin-2016-seq-water-grid",
+          "title": "Paradigm shift to enhanced water supply planning through augmented grids, scarcity pricing and adaptive factory water: A system dynamics approach",
+          "year": 2016,
+          "venue": "Environmental Modelling & Software 75, 348–361",
+          "sourceType": "peer-reviewed journal",
+          "method": "Quantitative system dynamics",
+          "methodFamily": "direct-sd",
+          "evidence": "Explores demand, water supply, infrastructure investment and scarcity pricing under drought scenarios.",
+          "sourceUrl": "https://doi.org/10.1016/j.envsoft.2014.05.018",
+          "authors": [
+            {
+              "name": "Oz Sahin",
+              "profileUrl": "https://business.uq.edu.au/profile/19482/oz-sahin"
+            },
+            {
+              "name": "R. S. Siems"
+            },
+            {
+              "name": "Rodney A. Stewart"
+            },
+            {
+              "name": "Michael G. Porter"
+            }
+          ],
+          "studyArea": "South East Queensland bulk water supply system, Australia",
+          "geographyStatus": "representative named study-area point mapped; model extent not verified",
+          "verificationSourceUrl": "https://www.unsw.edu.au/staff/oguz-sahin"
+        }
+      ]
+    },
+    {
+      "id": "penticton-urban-water",
+      "name": "Penticton urban water system",
+      "systemType": "municipal water system",
+      "countries": [
+        "Canada"
+      ],
+      "latitude": 49.500833,
+      "longitude": -119.593889,
+      "hydrobasinId": "7030014930",
+      "geographyNote": "Representative official city coordinate; distinct municipal case in the same contextual level-3 unit as Okanagan Basin; not service boundary. HydroBASINS level 3 is the uniquely enclosing contextual unit verified against the existing layer, not the study boundary.",
+      "geographySourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=JCVCH",
+      "coordinateMeaning": "representative study-area point; independent contextual polygon",
+      "studies": [
+        {
+          "id": "chhipi-shrestha-2017-penticton-wec",
+          "title": "Water–Energy–Carbon Nexus Modeling for Urban Water Systems: System Dynamics Approach",
+          "year": 2017,
+          "venue": "Journal of Water Resources Planning and Management 143(6), 04017016",
+          "sourceType": "peer-reviewed journal",
+          "method": "Quantitative system dynamics",
+          "methodFamily": "direct-sd",
+          "evidence": "Validation against 2005–2014 municipal water and energy data; explores end-use interventions, consumption and emissions.",
+          "sourceUrl": "https://doi.org/10.1061/(ASCE)WR.1943-5452.0000765",
+          "authors": [
+            {
+              "name": "Gyan Chhipi-Shrestha"
+            },
+            {
+              "name": "Kasun Hewage",
+              "profileUrl": "https://battery-innovation.ok.ubc.ca/about/research-team/kasun-hewage/"
+            },
+            {
+              "name": "Rehan Sadiq",
+              "profileUrl": "https://nu.edu.kz/about/governance-strategy/administration/office-of-the-provost/"
+            }
+          ],
+          "studyArea": "Penticton municipal water system, British Columbia, Canada",
+          "geographyStatus": "representative named study-area point mapped; model extent not verified"
+        }
+      ]
+    },
+    {
+      "id": "calgary-municipal-water",
+      "name": "Calgary Municipal Water System",
+      "systemType": "municipal water system",
+      "countries": [
+        "Canada"
+      ],
+      "latitude": 51.0458333,
+      "longitude": -114.0574999,
+      "hydrobasinId": "7030022240",
+      "geographyNote": "Representative official city coordinate, not municipal service or water-network boundary. HydroBASINS level 3 is the uniquely enclosing contextual unit verified against the existing layer, not the study boundary.",
+      "geographySourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=IAKID&wbdisable=true",
+      "coordinateMeaning": "representative study-area point; independent contextual polygon",
+      "studies": [
+        {
+          "id": "wang-2018-calgary-water",
+          "title": "Municipal water planning and management with an end-use based simulation model",
+          "year": 2018,
+          "venue": "Environmental Modelling & Software 101, 204–217",
+          "sourceType": "peer-reviewed journal",
+          "method": "Quantitative system dynamics",
+          "methodFamily": "direct-sd",
+          "evidence": "Historical validation and weekly water demand across ten end uses to 2040 under climate, population and conservation scenarios.",
+          "sourceUrl": "https://doi.org/10.1016/j.envsoft.2017.12.024",
+          "authors": [
+            {
+              "name": "Kai Wang"
+            },
+            {
+              "name": "Evan G.R. Davies",
+              "profileUrl": "https://apps.ualberta.ca/directory/person/edavies1"
+            }
+          ],
+          "studyArea": "Calgary municipal water system, Alberta, Canada",
+          "geographyStatus": "representative named study-area point mapped; model extent not verified",
+          "paperUrl": "https://www.sciencedirect.com/science/article/pii/S136481521730556X"
+        }
+      ]
+    },
+    {
+      "id": "bow-river-basin-alberta",
+      "name": "Bow River Basin, Alberta",
+      "systemType": "river basin",
+      "countries": [
+        "Canada"
+      ],
+      "latitude": 51.1722222,
+      "longitude": -115.5716667,
+      "hydrobasinId": "7030022240",
+      "geographyNote": "Representative Environment Canada Bow River gauge at Banff; not full basin extent. HydroBASINS level 3 is the uniquely enclosing contextual unit verified against the existing layer, not the study boundary.",
+      "geographySourceUrl": "https://wateroffice.ec.gc.ca/station_metadata/reference_index_e.html?stnNum=05BB001",
+      "coordinateMeaning": "representative study-area point; independent contextual polygon",
+      "studies": [
+        {
+          "id": "wang-2019-bow-brim",
+          "title": "Integrated water resources management and modeling: A case study of Bow river basin, Canada",
+          "year": 2019,
+          "venue": "Journal of Cleaner Production 240, 118242",
+          "sourceType": "peer-reviewed journal",
+          "method": "Quantitative lumped system dynamics",
+          "methodFamily": "direct-sd",
+          "evidence": "Explores water allocation across municipal, agricultural, power and environmental uses under alternative scenarios.",
+          "sourceUrl": "https://doi.org/10.1016/j.jclepro.2019.118242",
+          "authors": [
+            {
+              "name": "Kai Wang"
+            },
+            {
+              "name": "Evan G.R. Davies",
+              "profileUrl": "https://apps.ualberta.ca/directory/person/edavies1"
+            },
+            {
+              "name": "Junguo Liu"
+            }
+          ],
+          "studyArea": "Bow River Basin, Alberta, Canada",
+          "geographyStatus": "representative named study-area point mapped; model extent not verified",
+          "paperUrl": "https://www.sciencedirect.com/science/article/abs/pii/S0959652619331129"
+        }
+      ]
+    },
+    {
+      "id": "edmonton-municipal-water",
+      "name": "Edmonton Municipal Water System",
+      "systemType": "municipal water system",
+      "countries": [
+        "Canada"
+      ],
+      "latitude": 53.5344445,
+      "longitude": -113.4902778,
+      "hydrobasinId": "7030022240",
+      "geographyNote": "Representative official city coordinate; not municipal service or water-network boundary. HydroBASINS level 3 is the uniquely enclosing contextual unit verified against the existing layer, not the study boundary.",
+      "geographySourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=IACMP",
+      "coordinateMeaning": "representative study-area point; independent contextual polygon",
+      "studies": [
+        {
+          "id": "liu-2025-edmonton-ewds",
+          "title": "Forecasting municipal water demands: Evaluating the impacts of population growth, climate change, and conservation policies on water end-use",
+          "year": 2025,
+          "venue": "Sustainable Cities and Society 130, 106581",
+          "sourceType": "peer-reviewed journal",
+          "method": "Hybrid system dynamics, ANN and regression",
+          "methodFamily": "direct-sd",
+          "evidence": "Historical validation and weekly municipal water demand scenarios to 2100 under population, climate and conservation alternatives.",
+          "sourceUrl": "https://doi.org/10.1016/j.scs.2025.106581",
+          "authors": [
+            {
+              "name": "Hanyu Liu"
+            },
+            {
+              "name": "Rui Xing"
+            },
+            {
+              "name": "Evan G.R. Davies",
+              "profileUrl": "https://apps.ualberta.ca/directory/person/edavies1"
+            }
+          ],
+          "studyArea": "Edmonton municipal water system, Alberta, Canada",
+          "geographyStatus": "representative named study-area point mapped; model extent not verified",
+          "paperUrl": "https://www.sciencedirect.com/science/article/pii/S221067072500455X"
         }
       ]
     }

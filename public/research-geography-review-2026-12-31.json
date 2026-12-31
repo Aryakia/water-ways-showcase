@@ -158,9 +158,114 @@
       "hydrobasinId": "2030068690",
       "geographySourceUrl": "https://www.ramsar.org/sites/default/files/documents/library/sitelist.pdf#page=26",
       "studyIds": [
-        "shahbazi-2025-urmia-snow-drought"
+        "shahbazi-2025-urmia-snow-drought",
+        "hassanzadeh-2012-urmia-decline"
       ],
       "note": "Reuse existing Lake Urmia atlas record; new case study names the same basin. Ramsar lake point corroborates named geography, not exact extent."
+    },
+    {
+      "id": "okanagan-basin",
+      "point": [
+        -119.4994444,
+        49.8861111
+      ],
+      "hydrobasinId": "7030014930",
+      "geographySourceUrl": "https://wateroffice.ec.gc.ca/station_metadata/reference_index_e.html?stnNum=08NM083",
+      "studyIds": [
+        "langsdale-2009-okanagan"
+      ],
+      "note": "Representative Environment Canada Okanagan Lake gauge at Kelowna; watershed anchor, not study extent. HydroBASINS level 3 is the uniquely enclosing contextual unit verified against the existing layer, not the study boundary."
+    },
+    {
+      "id": "saskatchewan-river-basin",
+      "point": [
+        -106.6441667,
+        52.1405556
+      ],
+      "hydrobasinId": "7030022240",
+      "geographySourceUrl": "https://wateroffice.ec.gc.ca/station_metadata/reference_index_e.html?stnNum=05HC001",
+      "studyIds": [
+        "hassanzadeh-2014-saskatchewan"
+      ],
+      "note": "Representative Environment Canada river gauge in Saskatchewan, not entire basin extent. HydroBASINS level 3 is the uniquely enclosing contextual unit verified against the existing layer, not the study boundary."
+    },
+    {
+      "id": "merguellil-kairouan",
+      "point": [
+        9.75,
+        35.5833333
+      ],
+      "hydrobasinId": "1030029810",
+      "geographySourceUrl": "https://gnssn.iaea.org/main/NCP/Tunisia/LRAE/Documents/Publications/2007/Safouan%20ben%20ammmar%20et%20Zouari%202007.pdf#page=1",
+      "studyIds": [
+        "susnik-2012-kairouan"
+      ],
+      "note": "Named Merguellil catchment/Kairouan regional marker supported by IAEA-hosted hydrogeographic publication; not catchment or aquifer centroid. HydroBASINS level 3 is the uniquely enclosing contextual unit verified against the existing layer, not the study boundary."
+    },
+    {
+      "id": "south-east-queensland-water-grid",
+      "point": [
+        152.5166667,
+        -27.25
+      ],
+      "hydrobasinId": "5030067860",
+      "geographySourceUrl": "https://spatial-gis.information.qld.gov.au/arcgis/rest/services/Location/QldPlaceNames/MapServer/0/query?where=REF_NO%3D37792&outFields=*&f=pjson",
+      "studyIds": [
+        "sahin-2016-seq-water-grid"
+      ],
+      "note": "Representative Lake Wivenhoe reservoir from official Queensland gazetteer; not network, watershed or grid extent. HydroBASINS level 3 is the uniquely enclosing contextual unit verified against the existing layer, not the study boundary."
+    },
+    {
+      "id": "penticton-urban-water",
+      "point": [
+        -119.593889,
+        49.500833
+      ],
+      "hydrobasinId": "7030014930",
+      "geographySourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=JCVCH",
+      "studyIds": [
+        "chhipi-shrestha-2017-penticton-wec"
+      ],
+      "note": "Representative official city coordinate; distinct municipal case in the same contextual level-3 unit as Okanagan Basin; not service boundary. HydroBASINS level 3 is the uniquely enclosing contextual unit verified against the existing layer, not the study boundary."
+    },
+    {
+      "id": "calgary-municipal-water",
+      "point": [
+        -114.0574999,
+        51.0458333
+      ],
+      "hydrobasinId": "7030022240",
+      "geographySourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=IAKID&wbdisable=true",
+      "studyIds": [
+        "wang-2018-calgary-water"
+      ],
+      "note": "Representative official city coordinate, not municipal service or water-network boundary. HydroBASINS level 3 is the uniquely enclosing contextual unit verified against the existing layer, not the study boundary."
+    },
+    {
+      "id": "bow-river-basin-alberta",
+      "point": [
+        -115.5716667,
+        51.1722222
+      ],
+      "hydrobasinId": "7030022240",
+      "geographySourceUrl": "https://wateroffice.ec.gc.ca/station_metadata/reference_index_e.html?stnNum=05BB001",
+      "studyIds": [
+        "wang-2019-bow-brim"
+      ],
+      "note": "Representative Environment Canada Bow River gauge at Banff; not full basin extent. HydroBASINS level 3 is the uniquely enclosing contextual unit verified against the existing layer, not the study boundary."
+    },
+    {
+      "id": "edmonton-municipal-water",
+      "point": [
+        -113.4902778,
+        53.5344445
+      ],
+      "hydrobasinId": "7030022240",
+      "geographySourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=IACMP",
+      "studyIds": [
+        "liu-2025-edmonton-ewds"
+      ],
+      "note": "Representative official city coordinate; not municipal service or water-network boundary. HydroBASINS level 3 is the uniquely enclosing contextual unit verified against the existing layer, not the study boundary."
     }
   ],
   "unmapped": [
